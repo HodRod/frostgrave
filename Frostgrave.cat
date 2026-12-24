@@ -141,6 +141,7 @@
       <entryLinks>
         <entryLink name="Set Current Health" id="9f50-cd21-0bc4-c518" collective="false" hidden="false" import="true" sortIndex="1" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
         <entryLink name="Grimoire" id="9fe9-3bb7-e9ac-aadc" hidden="false" import="true" targetId="51fc-1de0-cb75-abed" type="selectionEntry"/>
+        <entryLink name="Scrolls" id="866f-bb09-5d3a-3860" defaultAmount="1" hidden="false" import="true" targetId="71f9-55ce-0c01-166d" type="selectionEntry"/>
       </entryLinks>
       <infoLinks>
         <infoLink name="&lt; Wizard" id="873c-0d2e-fcea-5a82" hidden="false" targetId="73ca-7258-11bf-94eb" type="profile"/>
@@ -35840,9 +35841,14 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="Grimoire" id="51fc-1de0-cb75-abed" defaultAmount="1" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Grimoires" id="51fc-1de0-cb75-abed" defaultAmount="1" hidden="false" import="true" type="upgrade">
       <entryLinks>
         <entryLink name="&gt; V- Grimoires &gt;" id="87df-7bf8-c5ab-7e61" hidden="false" import="true" targetId="148d-6ed6-5c3f-2b76" type="selectionEntryGroup"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry name="Scrolls" id="18f3-22b5-f31d-6b46" hidden="false" import="true" type="upgrade">
+      <entryLinks>
+        <entryLink name="&gt; V- Scrolls &gt;" id="2587-4ebf-ee3f-dc7d" hidden="false" import="true" targetId="8d7e-efd7-84de-64c8" type="selectionEntryGroup"/>
       </entryLinks>
     </selectionEntry>
   </sharedSelectionEntries>
