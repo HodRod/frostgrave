@@ -684,6 +684,7 @@
                 <entryLink name="Potion of Invisibilty" id="0363-34ee-5d09-11d3" collective="false" hidden="false" import="true" targetId="5613-48df-b510-6fde" type="selectionEntry"/>
                 <entryLink name="Potion of Invulnerability" id="bd03-b554-0a09-2a38" collective="false" hidden="false" import="true" targetId="a28b-2e5a-0583-72e1" type="selectionEntry"/>
                 <entryLink name="Potion of Teleportation" id="62df-0ecf-8b11-2b29" collective="false" hidden="false" import="true" targetId="1d67-5d46-923a-b315" type="selectionEntry"/>
+                <entryLink name="Bottle of Darkness" id="1cda-7b5b-acbb-f0f7" collective="false" hidden="false" import="true" targetId="4e09-c159-084b-9777" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Scrolls&gt;" id="0f20-b712-7e02-3ef8" collective="false" hidden="false" import="true">
@@ -34922,7 +34923,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
     </selectionEntry>
     <selectionEntry name="Set Current Health" id="417c-3fbc-944d-5cba" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
-        <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="14"/>
+        <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="20"/>
       </constraints>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -49027,6 +49028,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="Potion of Invisibilty" id="8523-4fb1-97b3-c8c9" collective="false" hidden="false" import="true" targetId="5613-48df-b510-6fde" type="selectionEntry"/>
             <entryLink name="Potion of Invulnerability" id="bbe7-7309-9f86-db03" collective="false" hidden="false" import="true" targetId="a28b-2e5a-0583-72e1" type="selectionEntry"/>
             <entryLink name="Potion of Teleportation" id="61cd-f7c5-a2e3-bc8b" collective="false" hidden="false" import="true" targetId="1d67-5d46-923a-b315" type="selectionEntry"/>
+            <entryLink name="Bottle of Darkness" id="b444-d9b8-7d38-4992" collective="false" hidden="false" import="true" targetId="4e09-c159-084b-9777" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="&lt; Magic Weapons and Armour &gt;" id="6f06-10f3-cf0f-755c" collective="false" hidden="false" import="true">
