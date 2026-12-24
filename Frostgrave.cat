@@ -35886,42 +35886,42 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
       <modifiers>
         <modifier field="4485-0866-b586-9fe3" type="increment" value="1">
           <repeats>
-            <repeat childId="c170-3af0-9b7f-946a" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+            <repeat childId="2678-9494-5808-5d38" childName="&gt; Obtained Bottle of Darkness" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
           </repeats>
         </modifier>
         <modifier field="4485-0866-b586-9fe3" type="decrement" value="1">
           <repeats>
-            <repeat childId="11f2-3fdd-5b0d-8ee0" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+            <repeat childId="feef-0ff5-896d-8b67" childName="&gt; Sell Bottle of Darkness" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
           </repeats>
         </modifier>
         <modifier field="4485-0866-b586-9fe3" type="increment" value="1">
           <repeats>
-            <repeat childId="6ab9-1965-c602-c126" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+            <repeat childId="aeda-7fe2-a9b0-8ee0" childName="&gt; Buy Bottle of Darkness" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
           </repeats>
         </modifier>
         <modifier field="4485-0866-b586-9fe3" type="decrement" value="1">
           <repeats>
-            <repeat childId="5199-1e81-5f57-272e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+            <repeat childId="b79c-f8b8-1875-86b7" childName="&gt; Lost Bottle of Darkness" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
           </repeats>
         </modifier>
         <modifier field="ea74-aa98-f490-69cf" type="decrement" value="1">
           <repeats>
-            <repeat childId="11f2-3fdd-5b0d-8ee0" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+            <repeat childId="feef-0ff5-896d-8b67" childName="&gt; Sell Bottle of Darkness" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
           </repeats>
         </modifier>
         <modifier field="ea74-aa98-f490-69cf" type="increment" value="1">
           <repeats>
-            <repeat childId="c170-3af0-9b7f-946a" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+            <repeat childId="2678-9494-5808-5d38" childName="&gt; Obtained Bottle of Darkness" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
           </repeats>
         </modifier>
         <modifier field="ea74-aa98-f490-69cf" type="increment" value="1">
           <repeats>
-            <repeat childId="6ab9-1965-c602-c126" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+            <repeat childId="aeda-7fe2-a9b0-8ee0" childName="&gt; Buy Bottle of Darkness" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
           </repeats>
         </modifier>
         <modifier field="ea74-aa98-f490-69cf" type="decrement" value="1">
           <repeats>
-            <repeat childId="5199-1e81-5f57-272e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+            <repeat childId="b79c-f8b8-1875-86b7" childName="&gt; Lost Bottle of Darkness" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
           </repeats>
         </modifier>
       </modifiers>
