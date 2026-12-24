@@ -142,6 +142,9 @@
         <entryLink name="Set Current Health" id="9f50-cd21-0bc4-c518" collective="false" hidden="false" import="true" sortIndex="1" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
         <entryLink name="Grimoire" id="9fe9-3bb7-e9ac-aadc" hidden="false" import="true" targetId="51fc-1de0-cb75-abed" type="selectionEntry"/>
         <entryLink name="Scrolls" id="866f-bb09-5d3a-3860" defaultAmount="1" hidden="false" import="true" targetId="71f9-55ce-0c01-166d" type="selectionEntry"/>
+        <entryLink name="Magic Items" id="a36b-16da-049e-fd4e" defaultAmount="1" hidden="false" import="true" targetId="52c5-09a1-1ec5-88b6" type="selectionEntry"/>
+        <entryLink name="Potions" id="424d-9b3a-2844-3d26" defaultAmount="1" hidden="false" import="true" targetId="be08-23ba-4e3d-1713" type="selectionEntry"/>
+        <entryLink name="Magic Weapons and Armour" id="8a9e-fd67-fe1b-977b" defaultAmount="1" hidden="false" import="true" targetId="6c11-2f6a-460a-49d6" type="selectionEntry"/>
       </entryLinks>
       <infoLinks>
         <infoLink name="&lt; Wizard" id="873c-0d2e-fcea-5a82" hidden="false" targetId="73ca-7258-11bf-94eb" type="profile"/>
