@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Frostgrave" id="4137-4672-dcbc-1c57" authorContact="Twitter:@Vescarea / Facebook: Euan Mace" authorName="Euan" authorUrl="https://github.com/BSData/frostgrave" battleScribeVersion="2.03" gameSystemId="a9da-82ef-3b8b-12ce" gameSystemRevision="8" library="false" revision="11" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Frostgrave" id="4137-4672-dcbc-1c57" authorContact="Twitter:@Vescarea / Facebook: Euan Mace" authorName="Euan" authorUrl="https://github.com/BSData/frostgrave" battleScribeVersion="2.03" gameSystemId="a9da-82ef-3b8b-12ce" gameSystemRevision="8" library="false" revision="12" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <selectionEntries>
     <selectionEntry name="&lt; Warband Information" id="0fd5-6e4d-ded2-9fef" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
@@ -42,7 +42,11 @@
         </selectionEntryGroup>
         <selectionEntryGroup name="1 &lt; Wizard Experience &gt;" id="af00-3fec-2e84-ceb5" collective="false" hidden="false" import="true">
           <entryLinks>
-            <entryLink name="&lt; Accomplishments" id="7b38-5941-7757-9ed7" collective="false" hidden="false" import="true" targetId="bb8e-2317-8baf-5a7b" type="selectionEntryGroup"/>
+            <entryLink name="&lt; Accomplishments" id="7b38-5941-7757-9ed7" collective="false" hidden="false" import="true" targetId="bb8e-2317-8baf-5a7b" type="selectionEntryGroup">
+              <entryLinks>
+                <entryLink name="Unsuccessfully cast spell by wizard or apprentice" id="fe68-cddb-ef26-7138" hidden="false" import="true" targetId="8f4b-a15a-2584-5c16" type="selectionEntry"/>
+              </entryLinks>
+            </entryLink>
             <entryLink name="Level Penalty" id="f457-ead0-0d38-7cb6" collective="false" hidden="false" import="true" targetId="27f5-2d50-106f-5b28" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
@@ -136,8 +140,7 @@
       </costs>
       <entryLinks>
         <entryLink name="Set Current Health" id="9f50-cd21-0bc4-c518" collective="false" hidden="false" import="true" sortIndex="1" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
-        <entryLink name="Successfuly cast spell by wizard or apprentice" id="6e3d-4747-7422-8a3d" collective="false" hidden="false" import="true" sortIndex="1" targetId="cd58-a102-ab51-93f2" type="selectionEntry"/>
-        <entryLink name="Unsuccessfully cast spell by wizard or apprentice" id="25c6-ec8f-eaf3-7d7e" collective="false" hidden="false" import="true" sortIndex="1" targetId="8f4b-a15a-2584-5c16" type="selectionEntry"/>
+        <entryLink name="Grimoire" id="9fe9-3bb7-e9ac-aadc" hidden="false" import="true" targetId="51fc-1de0-cb75-abed" type="selectionEntry"/>
       </entryLinks>
       <infoLinks>
         <infoLink name="&lt; Wizard" id="873c-0d2e-fcea-5a82" hidden="false" targetId="73ca-7258-11bf-94eb" type="profile"/>
@@ -154,6 +157,7 @@
           <entryLinks>
             <entryLink name="&lt; Wizard XP &gt;" id="60f5-c951-5bdb-1069" collective="false" hidden="false" import="true" targetId="64c7-35f2-2aeb-a9d1" type="selectionEntry"/>
             <entryLink name="&gt; Current Injury" id="100b-c18d-d8e4-0140" collective="false" hidden="false" import="true" targetId="fe8a-9a3a-047c-56a5" type="selectionEntry"/>
+            <entryLink name="&lt; Wizard Level &gt;" id="d99c-5a74-3384-a512" hidden="false" import="true" targetId="15e6-d69f-8f5d-c8dc" type="selectionEntry"/>
           </entryLinks>
           <selectionEntryGroups>
             <selectionEntryGroup name="2 &lt; School of Magic &gt;" id="d368-c302-e4fe-a4a8" collective="false" hidden="false" import="true">
@@ -438,7 +442,7 @@
                 <entryLink name="Scroll &quot;Leap&quot;" id="864b-ba41-8a50-0a9e" collective="false" hidden="false" import="true" targetId="c18d-076f-ce5c-12a7" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Mind Control&quot;" id="63c9-e683-8e25-bdd0" collective="false" hidden="false" import="true" targetId="53dd-eff7-0db7-41f2" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Miraculas Cure&quot;" id="2672-5c7b-fcfa-6f80" collective="false" hidden="false" import="true" targetId="330b-44e2-cdae-c417" type="selectionEntry"/>
-                <entryLink name="Scroll &quot;Monstrous Form&quot;" id="35fb-13fd-07f6-7c4f" collective="false" hidden="false" import="true" targetId="1d4d-7a30-e941-68c3" type="selectionEntry"/>
+                <entryLink name="Scroll &quot;Blink&quot;" id="35fb-13fd-07f6-7c4f" collective="false" hidden="false" import="true" targetId="1d4d-7a30-e941-68c3" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Mud&quot;" id="7fab-88c2-645a-2280" collective="false" hidden="false" import="true" targetId="40eb-adb5-c30e-a5b9" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Mud&quot;" id="ec69-860b-f25b-42dc" collective="false" hidden="false" import="true" targetId="40eb-adb5-c30e-a5b9" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Petrify&quot;" id="ecf3-0b4f-9790-6899" collective="false" hidden="false" import="true" targetId="3a4b-6139-4808-d137" type="selectionEntry"/>
@@ -451,7 +455,7 @@
                 <entryLink name="Scroll &quot;Power Word&quot;" id="71f4-cc41-7d46-e96f" collective="false" hidden="false" import="true" targetId="c285-78d7-597c-440a" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Push&quot;" id="2cd3-c7e7-1fe3-dd5d" collective="false" hidden="false" import="true" targetId="62f6-c9bf-6541-bda5" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Raise Zombie&quot;" id="09e5-b8a3-205e-6403" collective="false" hidden="false" import="true" targetId="7c9f-c6e0-4ebc-bba9" type="selectionEntry"/>
-                <entryLink name="Scroll &quot;Restore Life&quot;" id="6d4b-94d8-ef2c-3917" collective="false" hidden="false" import="true" targetId="1f56-80c1-30bf-bfae" type="selectionEntry"/>
+                <entryLink name="Scroll &quot;Destroy Undead&quot;" id="6d4b-94d8-ef2c-3917" collective="false" hidden="false" import="true" targetId="1f56-80c1-30bf-bfae" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Reveal Secret&quot;" id="554d-be82-58e6-0d21" collective="false" hidden="false" import="true" targetId="2f7a-465c-807f-1c23" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Animate Skull&quot;" id="f50e-7887-367e-00b1" collective="false" hidden="false" import="true" targetId="31e7-0fb9-193a-2bc4" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Suggestion&quot;" id="9907-c27a-acfd-a821" collective="false" hidden="false" import="true" targetId="5b1a-4e16-5780-dd2d" type="selectionEntry"/>
@@ -469,7 +473,7 @@
                 <entryLink name="Scroll &quot;Time Walk&quot;" id="f9fe-6907-197f-b095" collective="false" hidden="false" import="true" targetId="4a73-ea3d-4ec3-b1eb" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Transpose&quot;" id="02d6-3b4b-c842-be12" collective="false" hidden="false" import="true" targetId="09e6-7c3c-0066-7dc9" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Wall&quot;" id="1037-43c3-b9f6-80d9" collective="false" hidden="false" import="true" targetId="dc38-d003-9ce3-c704" type="selectionEntry"/>
-                <entryLink name="Scroll &quot;Will Power&quot;" id="53e8-2806-bd1f-91f4" collective="false" hidden="false" import="true" targetId="6607-ec68-31f6-6c5f" type="selectionEntry"/>
+                <entryLink name="Scroll &quot;True Sight&quot;" id="53e8-2806-bd1f-91f4" collective="false" hidden="false" import="true" targetId="6607-ec68-31f6-6c5f" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Wizard Eye&quot;" id="5ea0-52b0-45a4-f992" collective="false" hidden="false" import="true" targetId="ee07-fa5c-1978-896c" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Write Scroll&quot;" id="3eb7-857d-4c43-7cf7" collective="false" hidden="false" import="true" targetId="c687-000c-1d98-85d8" type="selectionEntry"/>
               </entryLinks>
@@ -751,7 +755,7 @@
                 <entryLink name="Scroll &quot;Power Word&quot;" id="6a27-0be6-4cb1-8b6a" collective="false" hidden="false" import="true" targetId="c285-78d7-597c-440a" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Push&quot;" id="a60f-e635-569e-5b3b" collective="false" hidden="false" import="true" targetId="62f6-c9bf-6541-bda5" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Raise Zombie&quot;" id="741c-a2ad-04c7-3ef0" collective="false" hidden="false" import="true" targetId="7c9f-c6e0-4ebc-bba9" type="selectionEntry"/>
-                <entryLink name="Scroll &quot;Restore Life&quot;" id="7e3b-1581-2645-a721" collective="false" hidden="false" import="true" targetId="1f56-80c1-30bf-bfae" type="selectionEntry"/>
+                <entryLink name="Scroll &quot;Destroy Undead&quot;" id="7e3b-1581-2645-a721" collective="false" hidden="false" import="true" targetId="1f56-80c1-30bf-bfae" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Reveal Secret&quot;" id="5026-3145-cefc-9717" collective="false" hidden="false" import="true" targetId="2f7a-465c-807f-1c23" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Animate Skull&quot;" id="6167-cc58-efe5-9464" collective="false" hidden="false" import="true" targetId="31e7-0fb9-193a-2bc4" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Suggestion&quot;" id="1547-6af7-edff-9db6" collective="false" hidden="false" import="true" targetId="5b1a-4e16-5780-dd2d" type="selectionEntry"/>
@@ -769,7 +773,7 @@
                 <entryLink name="Scroll &quot;Time Walk&quot;" id="582e-9cea-fd54-5980" collective="false" hidden="false" import="true" targetId="4a73-ea3d-4ec3-b1eb" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Transpose&quot;" id="76e4-5722-90fc-01dc" collective="false" hidden="false" import="true" targetId="09e6-7c3c-0066-7dc9" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Wall&quot;" id="4872-dcd5-cd33-afe5" collective="false" hidden="false" import="true" targetId="dc38-d003-9ce3-c704" type="selectionEntry"/>
-                <entryLink name="Scroll &quot;Will Power&quot;" id="54c3-417a-2865-3d5d" collective="false" hidden="false" import="true" targetId="6607-ec68-31f6-6c5f" type="selectionEntry"/>
+                <entryLink name="Scroll &quot;True Sight&quot;" id="54c3-417a-2865-3d5d" collective="false" hidden="false" import="true" targetId="6607-ec68-31f6-6c5f" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Wizard Eye&quot;" id="f321-034a-f607-a82f" collective="false" hidden="false" import="true" targetId="ee07-fa5c-1978-896c" type="selectionEntry"/>
                 <entryLink name="Scroll &quot;Write Scroll&quot;" id="c204-b7c5-1bb7-d1a8" collective="false" hidden="false" import="true" targetId="c687-000c-1d98-85d8" type="selectionEntry"/>
               </entryLinks>
@@ -15989,7 +15993,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Raise Zombie" id="6ddb-1b63-8425-d22d" collective="false" hidden="false" import="true" targetId="c787-556a-7199-0e53" type="selectionEntry"/>
                 <entryLink name="Bones of the Earth" id="7456-0b4b-9075-d31b" collective="false" hidden="false" import="true" targetId="c230-4c56-520b-82f1" type="selectionEntry"/>
                 <entryLink name="Control Undead" id="dfe3-c31a-fe12-5dbe" collective="false" hidden="false" import="true" targetId="1a3e-dea9-e8b1-7a8a" type="selectionEntry"/>
-                <entryLink name="Reveal Death" id="8562-7ee5-94a4-a711" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
+                <entryLink name="Animate Skull" id="8562-7ee5-94a4-a711" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
                 <entryLink name="Spell Eater" id="e4d7-9035-019d-5a40" collective="false" hidden="false" import="true" targetId="93ce-9144-17fa-d73c" type="selectionEntry"/>
                 <entryLink name="Steal Health" id="7162-78bc-c197-2f4a" collective="false" hidden="false" import="true" targetId="07da-1d3e-9f03-2a8b" type="selectionEntry"/>
                 <entryLink name="Strike Dead" id="958b-015b-6bbf-8784" collective="false" hidden="false" import="true" targetId="9f74-1512-e8f8-a641" type="selectionEntry"/>
@@ -16004,11 +16008,11 @@ example, if they have no open item slot).</description>
               <entryLinks>
                 <entryLink name="Awareness" id="c45a-1eac-4c40-cb85" collective="false" hidden="false" import="true" targetId="dda6-c401-5968-b976" type="selectionEntry"/>
                 <entryLink name="Combat Awareness" id="961f-a417-2c70-10ad" collective="false" hidden="false" import="true" targetId="4fa4-3612-82ea-72a3" type="selectionEntry"/>
-                <entryLink name="Forget Spell" id="b7b5-482b-21d0-6d1b" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
+                <entryLink name="Mind Lock" id="b7b5-482b-21d0-6d1b" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
                 <entryLink name="Mind Control" id="4b4d-482b-cc52-4c55" collective="false" hidden="false" import="true" targetId="d7c9-4567-54d5-375a" type="selectionEntry"/>
-                <entryLink name="Reveal Invisible" id="4f3a-eeeb-a6ba-1467" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
+                <entryLink name="Suggestion" id="4f3a-eeeb-a6ba-1467" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
                 <entryLink name="Reveal Secret" id="791f-558c-5901-ff80" collective="false" hidden="false" import="true" targetId="837e-1211-9e14-95ac" type="selectionEntry"/>
-                <entryLink name="Will Power" id="17ed-d048-0a32-04e7" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
+                <entryLink name="True Sight" id="17ed-d048-0a32-04e7" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
                 <entryLink name="Wizard Eye" id="e111-26b8-7b30-7499" collective="false" hidden="false" import="true" targetId="e9c9-8365-1ea9-5a5b" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -16029,7 +16033,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Glow" id="e200-a38d-2ae9-e607" collective="false" hidden="false" import="true" targetId="d251-fb71-262b-6eea" type="selectionEntry"/>
                 <entryLink name="Illusionary Soldier" id="f679-d099-7d93-de38" collective="false" hidden="false" import="true" targetId="3d89-e97e-c0d4-7319" type="selectionEntry"/>
                 <entryLink name="Invisibility" id="b0b2-edb6-8c6c-5f44" collective="false" hidden="false" import="true" targetId="2487-f970-d8d7-5fcc" type="selectionEntry"/>
-                <entryLink name="Monstrous Form" id="4385-952d-6eb2-3314" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
+                <entryLink name="Blink" id="4385-952d-6eb2-3314" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
                 <entryLink name="Teleport" id="6389-177b-2a4a-f6a4" collective="false" hidden="false" import="true" targetId="6537-cb57-fdff-a3e6" type="selectionEntry"/>
                 <entryLink name="Transpose" id="9954-c4a1-903c-ad53" collective="false" hidden="false" import="true" targetId="b9fe-1f13-2bea-1b64" type="selectionEntry"/>
               </entryLinks>
@@ -16040,7 +16044,7 @@ example, if they have no open item slot).</description>
               </constraints>
               <entryLinks>
                 <entryLink name="Absorbe Knowledge" id="49d5-9ae8-895a-8a18" collective="false" hidden="false" import="true" targetId="89bc-98af-69b7-f679" type="selectionEntry"/>
-                <entryLink name="Create Grimoire" id="55a8-9ed5-ef73-6182" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
+                <entryLink name="Bridge" id="55a8-9ed5-ef73-6182" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
                 <entryLink name="Draining Word" id="60b4-a3ed-f8b9-b563" collective="false" hidden="false" import="true" targetId="3fda-e3cc-b89a-2a6a" type="selectionEntry"/>
                 <entryLink name="Explosive Rune" id="bc46-94b6-5dfa-3e34" collective="false" hidden="false" import="true" targetId="d221-0494-d1eb-3031" type="selectionEntry"/>
                 <entryLink name="Furiouse Quill" id="3d45-48f4-93a9-d0ff" collective="false" hidden="false" import="true" targetId="713e-63b0-a68b-ade1" type="selectionEntry"/>
@@ -16075,7 +16079,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Dispel" id="b1ae-aa59-5689-8c5e" collective="false" hidden="false" import="true" targetId="cddf-4ca4-cd9a-a998" type="selectionEntry"/>
                 <entryLink name="Heal" id="b9e7-d445-09f2-9d1c" collective="false" hidden="false" import="true" targetId="2136-5036-584d-4532" type="selectionEntry"/>
                 <entryLink name="Miraculous Cure" id="e7b8-99b3-d72b-6b2e" collective="false" hidden="false" import="true" targetId="ec0d-3663-2535-745e" type="selectionEntry"/>
-                <entryLink name="Restore Life" id="55aa-ad71-44be-8a7f" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
+                <entryLink name="Destroy Undead" id="55aa-ad71-44be-8a7f" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
                 <entryLink name="Shield" id="54ec-98f9-78b5-6071" collective="false" hidden="false" import="true" targetId="d0e2-6e99-b361-63bb" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -16209,7 +16213,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Raise Zombie" id="df80-6931-1219-b302" collective="false" hidden="false" import="true" targetId="c787-556a-7199-0e53" type="selectionEntry"/>
                 <entryLink name="Bones of the Earth" id="d710-ab94-c06c-8875" collective="false" hidden="false" import="true" targetId="c230-4c56-520b-82f1" type="selectionEntry"/>
                 <entryLink name="Control Undead" id="70b8-a009-0683-85fb" collective="false" hidden="false" import="true" targetId="1a3e-dea9-e8b1-7a8a" type="selectionEntry"/>
-                <entryLink name="Reveal Death" id="838f-15f7-98d0-718c" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
+                <entryLink name="Animate Skull" id="838f-15f7-98d0-718c" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
                 <entryLink name="Spell Eater" id="8651-4b01-d7fe-cf9d" collective="false" hidden="false" import="true" targetId="93ce-9144-17fa-d73c" type="selectionEntry"/>
                 <entryLink name="Steal Health" id="8c6a-328b-6791-b9e4" collective="false" hidden="false" import="true" targetId="07da-1d3e-9f03-2a8b" type="selectionEntry"/>
                 <entryLink name="Strike Dead" id="fe1f-4057-92c6-32c5" collective="false" hidden="false" import="true" targetId="9f74-1512-e8f8-a641" type="selectionEntry"/>
@@ -16222,7 +16226,7 @@ example, if they have no open item slot).</description>
               </constraints>
               <entryLinks>
                 <entryLink name="Absorbe Knowledge" id="af48-c159-7d32-48a6" collective="false" hidden="false" import="true" targetId="89bc-98af-69b7-f679" type="selectionEntry"/>
-                <entryLink name="Create Grimoire" id="82ad-c4f8-e4fe-3695" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
+                <entryLink name="Bridge" id="82ad-c4f8-e4fe-3695" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
                 <entryLink name="Draining Word" id="3fc1-9460-9d1e-b8a1" collective="false" hidden="false" import="true" targetId="3fda-e3cc-b89a-2a6a" type="selectionEntry"/>
                 <entryLink name="Explosive Rune" id="865f-360c-3391-3001" collective="false" hidden="false" import="true" targetId="d221-0494-d1eb-3031" type="selectionEntry"/>
                 <entryLink name="Furiouse Quill" id="94a3-d545-41ac-898c" collective="false" hidden="false" import="true" targetId="713e-63b0-a68b-ade1" type="selectionEntry"/>
@@ -16238,11 +16242,11 @@ example, if they have no open item slot).</description>
               <entryLinks>
                 <entryLink name="Awareness" id="d223-d6a9-0128-c61f" collective="false" hidden="false" import="true" targetId="dda6-c401-5968-b976" type="selectionEntry"/>
                 <entryLink name="Combat Awareness" id="c462-c145-9704-1e62" collective="false" hidden="false" import="true" targetId="4fa4-3612-82ea-72a3" type="selectionEntry"/>
-                <entryLink name="Forget Spell" id="63c1-4103-9511-a251" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
+                <entryLink name="Mind Lock" id="63c1-4103-9511-a251" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
                 <entryLink name="Mind Control" id="c5c5-77f8-8dc3-e05a" collective="false" hidden="false" import="true" targetId="d7c9-4567-54d5-375a" type="selectionEntry"/>
-                <entryLink name="Reveal Invisible" id="f734-792a-a85c-f050" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
+                <entryLink name="Suggestion" id="f734-792a-a85c-f050" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
                 <entryLink name="Reveal Secret" id="840b-861d-5a23-0cf4" collective="false" hidden="false" import="true" targetId="837e-1211-9e14-95ac" type="selectionEntry"/>
-                <entryLink name="Will Power" id="e83a-6e14-0c28-4ff3" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
+                <entryLink name="True Sight" id="e83a-6e14-0c28-4ff3" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
                 <entryLink name="Wizard Eye" id="6958-b526-ff61-8834" collective="false" hidden="false" import="true" targetId="e9c9-8365-1ea9-5a5b" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -16257,7 +16261,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Dispel" id="bbe2-b4a5-a246-b231" collective="false" hidden="false" import="true" targetId="cddf-4ca4-cd9a-a998" type="selectionEntry"/>
                 <entryLink name="Heal" id="0596-4913-7bc5-0cd9" collective="false" hidden="false" import="true" targetId="2136-5036-584d-4532" type="selectionEntry"/>
                 <entryLink name="Miraculous Cure" id="8f2a-aee8-8473-a1b8" collective="false" hidden="false" import="true" targetId="ec0d-3663-2535-745e" type="selectionEntry"/>
-                <entryLink name="Restore Life" id="ae74-0d4b-ef13-30cf" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
+                <entryLink name="Destroy Undead" id="ae74-0d4b-ef13-30cf" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
                 <entryLink name="Shield" id="2fe7-2f04-b277-202a" collective="false" hidden="false" import="true" targetId="d0e2-6e99-b361-63bb" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -16290,7 +16294,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Glow" id="b6ce-0f22-8c44-79a9" collective="false" hidden="false" import="true" targetId="d251-fb71-262b-6eea" type="selectionEntry"/>
                 <entryLink name="Illusionary Soldier" id="dca6-7327-0837-ff2d" collective="false" hidden="false" import="true" targetId="3d89-e97e-c0d4-7319" type="selectionEntry"/>
                 <entryLink name="Invisibility" id="9d08-61be-93f9-2d67" collective="false" hidden="false" import="true" targetId="2487-f970-d8d7-5fcc" type="selectionEntry"/>
-                <entryLink name="Monstrous Form" id="c0e7-844e-fc60-9209" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
+                <entryLink name="Blink" id="c0e7-844e-fc60-9209" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
                 <entryLink name="Teleport" id="9a67-8aec-01dc-bc4c" collective="false" hidden="false" import="true" targetId="6537-cb57-fdff-a3e6" type="selectionEntry"/>
                 <entryLink name="Transpose" id="0b46-5f9f-fac7-5359" collective="false" hidden="false" import="true" targetId="b9fe-1f13-2bea-1b64" type="selectionEntry"/>
               </entryLinks>
@@ -16351,7 +16355,7 @@ example, if they have no open item slot).</description>
               </constraints>
               <entryLinks>
                 <entryLink name="Absorbe Knowledge" id="e332-44fe-dd99-eb85" collective="false" hidden="false" import="true" targetId="89bc-98af-69b7-f679" type="selectionEntry"/>
-                <entryLink name="Create Grimoire" id="6d75-8bbc-6ee4-920f" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
+                <entryLink name="Bridge" id="6d75-8bbc-6ee4-920f" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
                 <entryLink name="Draining Word" id="5b7d-460b-3f95-967e" collective="false" hidden="false" import="true" targetId="3fda-e3cc-b89a-2a6a" type="selectionEntry"/>
                 <entryLink name="Explosive Rune" id="bc12-5d4c-abab-06ea" collective="false" hidden="false" import="true" targetId="d221-0494-d1eb-3031" type="selectionEntry"/>
                 <entryLink name="Furiouse Quill" id="9b20-1f51-8f17-8d0a" collective="false" hidden="false" import="true" targetId="713e-63b0-a68b-ade1" type="selectionEntry"/>
@@ -16393,7 +16397,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Glow" id="fb14-63f3-2e9d-d84f" collective="false" hidden="false" import="true" targetId="d251-fb71-262b-6eea" type="selectionEntry"/>
                 <entryLink name="Illusionary Soldier" id="7e10-af83-2a85-f1b0" collective="false" hidden="false" import="true" targetId="3d89-e97e-c0d4-7319" type="selectionEntry"/>
                 <entryLink name="Invisibility" id="37d8-a050-f22b-1922" collective="false" hidden="false" import="true" targetId="2487-f970-d8d7-5fcc" type="selectionEntry"/>
-                <entryLink name="Monstrous Form" id="6576-a589-0a68-3b1f" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
+                <entryLink name="Blink" id="6576-a589-0a68-3b1f" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
                 <entryLink name="Teleport" id="13e0-79fc-711d-7579" collective="false" hidden="false" import="true" targetId="6537-cb57-fdff-a3e6" type="selectionEntry"/>
                 <entryLink name="Transpose" id="1e0d-ca5f-dfca-5142" collective="false" hidden="false" import="true" targetId="b9fe-1f13-2bea-1b64" type="selectionEntry"/>
               </entryLinks>
@@ -16406,7 +16410,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Raise Zombie" id="2d35-ccfa-4c82-ae24" collective="false" hidden="false" import="true" targetId="c787-556a-7199-0e53" type="selectionEntry"/>
                 <entryLink name="Bones of the Earth" id="0ea6-a9c3-4a2e-3a9f" collective="false" hidden="false" import="true" targetId="c230-4c56-520b-82f1" type="selectionEntry"/>
                 <entryLink name="Control Undead" id="c963-dfe5-522a-6228" collective="false" hidden="false" import="true" targetId="1a3e-dea9-e8b1-7a8a" type="selectionEntry"/>
-                <entryLink name="Reveal Death" id="93b6-f18b-d30d-686f" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
+                <entryLink name="Animate Skull" id="93b6-f18b-d30d-686f" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
                 <entryLink name="Spell Eater" id="54b2-9f48-3ebe-d15b" collective="false" hidden="false" import="true" targetId="93ce-9144-17fa-d73c" type="selectionEntry"/>
                 <entryLink name="Steal Health" id="5a22-f4c1-358c-5519" collective="false" hidden="false" import="true" targetId="07da-1d3e-9f03-2a8b" type="selectionEntry"/>
                 <entryLink name="Strike Dead" id="1d8d-2718-3240-d174" collective="false" hidden="false" import="true" targetId="9f74-1512-e8f8-a641" type="selectionEntry"/>
@@ -16420,11 +16424,11 @@ example, if they have no open item slot).</description>
               <entryLinks>
                 <entryLink name="Awareness" id="fdb6-22f6-58ee-d052" collective="false" hidden="false" import="true" targetId="dda6-c401-5968-b976" type="selectionEntry"/>
                 <entryLink name="Combat Awareness" id="d82f-d458-2ebb-c3fc" collective="false" hidden="false" import="true" targetId="4fa4-3612-82ea-72a3" type="selectionEntry"/>
-                <entryLink name="Forget Spell" id="89d9-9659-07f7-f993" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
+                <entryLink name="Mind Lock" id="89d9-9659-07f7-f993" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
                 <entryLink name="Mind Control" id="9876-5303-1811-2431" collective="false" hidden="false" import="true" targetId="d7c9-4567-54d5-375a" type="selectionEntry"/>
-                <entryLink name="Reveal Invisible" id="8fa6-bdd9-312f-2159" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
+                <entryLink name="Suggestion" id="8fa6-bdd9-312f-2159" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
                 <entryLink name="Reveal Secret" id="4b4f-d3af-dcfd-0428" collective="false" hidden="false" import="true" targetId="837e-1211-9e14-95ac" type="selectionEntry"/>
-                <entryLink name="Will Power" id="f6cf-1b3b-d2d0-ab2a" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
+                <entryLink name="True Sight" id="f6cf-1b3b-d2d0-ab2a" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
                 <entryLink name="Wizard Eye" id="457f-fc06-ea63-ea89" collective="false" hidden="false" import="true" targetId="e9c9-8365-1ea9-5a5b" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -16454,7 +16458,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Dispel" id="2f2e-2c7e-abe2-61e4" collective="false" hidden="false" import="true" targetId="cddf-4ca4-cd9a-a998" type="selectionEntry"/>
                 <entryLink name="Heal" id="d7a2-e375-90e4-cdea" collective="false" hidden="false" import="true" targetId="2136-5036-584d-4532" type="selectionEntry"/>
                 <entryLink name="Miraculous Cure" id="ae5b-f30c-ce91-54f2" collective="false" hidden="false" import="true" targetId="ec0d-3663-2535-745e" type="selectionEntry"/>
-                <entryLink name="Restore Life" id="e2d4-3a6f-eb2f-3772" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
+                <entryLink name="Destroy Undead" id="e2d4-3a6f-eb2f-3772" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
                 <entryLink name="Shield" id="3843-2c04-305a-656f" collective="false" hidden="false" import="true" targetId="d0e2-6e99-b361-63bb" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -16517,7 +16521,7 @@ example, if they have no open item slot).</description>
               </constraints>
               <entryLinks>
                 <entryLink name="Absorbe Knowledge" id="71a6-d1ab-ff9f-f24b" collective="false" hidden="false" import="true" targetId="89bc-98af-69b7-f679" type="selectionEntry"/>
-                <entryLink name="Create Grimoire" id="b4d2-8e95-3be7-c8d9" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
+                <entryLink name="Bridge" id="b4d2-8e95-3be7-c8d9" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
                 <entryLink name="Draining Word" id="26a1-2de7-f016-eab0" collective="false" hidden="false" import="true" targetId="3fda-e3cc-b89a-2a6a" type="selectionEntry"/>
                 <entryLink name="Explosive Rune" id="b9d0-2548-c967-615b" collective="false" hidden="false" import="true" targetId="d221-0494-d1eb-3031" type="selectionEntry"/>
                 <entryLink name="Furiouse Quill" id="c060-a191-4956-d901" collective="false" hidden="false" import="true" targetId="713e-63b0-a68b-ade1" type="selectionEntry"/>
@@ -16534,11 +16538,11 @@ example, if they have no open item slot).</description>
               <entryLinks>
                 <entryLink name="Awareness" id="ed67-c30f-134d-f586" collective="false" hidden="false" import="true" targetId="dda6-c401-5968-b976" type="selectionEntry"/>
                 <entryLink name="Combat Awareness" id="f917-368f-dcd3-5f54" collective="false" hidden="false" import="true" targetId="4fa4-3612-82ea-72a3" type="selectionEntry"/>
-                <entryLink name="Forget Spell" id="676d-a2c7-fa86-ed14" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
+                <entryLink name="Mind Lock" id="676d-a2c7-fa86-ed14" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
                 <entryLink name="Mind Control" id="f025-2874-9d87-9711" collective="false" hidden="false" import="true" targetId="d7c9-4567-54d5-375a" type="selectionEntry"/>
-                <entryLink name="Reveal Invisible" id="7995-a3a5-af99-0ab2" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
+                <entryLink name="Suggestion" id="7995-a3a5-af99-0ab2" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
                 <entryLink name="Reveal Secret" id="0d60-4e7b-56bb-005a" collective="false" hidden="false" import="true" targetId="837e-1211-9e14-95ac" type="selectionEntry"/>
-                <entryLink name="Will Power" id="d575-dda6-575d-4955" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
+                <entryLink name="True Sight" id="d575-dda6-575d-4955" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
                 <entryLink name="Wizard Eye" id="33db-d662-23e1-4cb3" collective="false" hidden="false" import="true" targetId="e9c9-8365-1ea9-5a5b" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -16554,7 +16558,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Dispel" id="8bf7-09d5-0083-1cd1" collective="false" hidden="false" import="true" targetId="cddf-4ca4-cd9a-a998" type="selectionEntry"/>
                 <entryLink name="Heal" id="de06-02de-cb54-aa46" collective="false" hidden="false" import="true" targetId="2136-5036-584d-4532" type="selectionEntry"/>
                 <entryLink name="Miraculous Cure" id="d12a-2d60-ed79-0680" collective="false" hidden="false" import="true" targetId="ec0d-3663-2535-745e" type="selectionEntry"/>
-                <entryLink name="Restore Life" id="fc22-4029-9d51-e3a6" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
+                <entryLink name="Destroy Undead" id="fc22-4029-9d51-e3a6" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
                 <entryLink name="Shield" id="1d1e-7758-4db3-a57f" collective="false" hidden="false" import="true" targetId="d0e2-6e99-b361-63bb" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -16603,7 +16607,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Raise Zombie" id="cbd6-6409-cce5-8e28" collective="false" hidden="false" import="true" targetId="c787-556a-7199-0e53" type="selectionEntry"/>
                 <entryLink name="Bones of the Earth" id="ae66-38ab-6470-4b4a" collective="false" hidden="false" import="true" targetId="c230-4c56-520b-82f1" type="selectionEntry"/>
                 <entryLink name="Control Undead" id="598a-1d2e-f8a8-ed63" collective="false" hidden="false" import="true" targetId="1a3e-dea9-e8b1-7a8a" type="selectionEntry"/>
-                <entryLink name="Reveal Death" id="b215-cacf-cf65-0866" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
+                <entryLink name="Animate Skull" id="b215-cacf-cf65-0866" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
                 <entryLink name="Spell Eater" id="02ab-a79a-7ac4-7fcf" collective="false" hidden="false" import="true" targetId="93ce-9144-17fa-d73c" type="selectionEntry"/>
                 <entryLink name="Steal Health" id="52bc-fb13-48ad-2852" collective="false" hidden="false" import="true" targetId="07da-1d3e-9f03-2a8b" type="selectionEntry"/>
                 <entryLink name="Strike Dead" id="eae5-4024-3d21-b3d5" collective="false" hidden="false" import="true" targetId="9f74-1512-e8f8-a641" type="selectionEntry"/>
@@ -16672,7 +16676,7 @@ example, if they have no open item slot).</description>
             <entryLink name="Glow" id="aca1-062b-8ed8-03bd" collective="false" hidden="false" import="true" targetId="d251-fb71-262b-6eea" type="selectionEntry"/>
             <entryLink name="Illusionary Soldier" id="7294-fd65-7501-7970" collective="false" hidden="false" import="true" targetId="3d89-e97e-c0d4-7319" type="selectionEntry"/>
             <entryLink name="Invisibility" id="8a6d-100e-8312-1e15" collective="false" hidden="false" import="true" targetId="2487-f970-d8d7-5fcc" type="selectionEntry"/>
-            <entryLink name="Monstrous Form" id="14cc-3941-3bd5-3ee0" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
+            <entryLink name="Blink" id="14cc-3941-3bd5-3ee0" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
             <entryLink name="Teleport" id="a951-0119-39e8-18f9" collective="false" hidden="false" import="true" targetId="6537-cb57-fdff-a3e6" type="selectionEntry"/>
             <entryLink name="Transpose" id="1572-67a2-3155-7a50" collective="false" hidden="false" import="true" targetId="b9fe-1f13-2bea-1b64" type="selectionEntry"/>
           </entryLinks>
@@ -16787,7 +16791,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Glow" id="3b3c-4ca4-570e-0c83" collective="false" hidden="false" import="true" targetId="d251-fb71-262b-6eea" type="selectionEntry"/>
                 <entryLink name="Illusionary Soldier" id="b15a-5a9d-552e-cf72" collective="false" hidden="false" import="true" targetId="3d89-e97e-c0d4-7319" type="selectionEntry"/>
                 <entryLink name="Invisibility" id="f55a-0111-d32d-e068" collective="false" hidden="false" import="true" targetId="2487-f970-d8d7-5fcc" type="selectionEntry"/>
-                <entryLink name="Monstrous Form" id="f5b9-9fa8-7b8f-ed33" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
+                <entryLink name="Blink" id="f5b9-9fa8-7b8f-ed33" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
                 <entryLink name="Teleport" id="6380-c710-07ba-355a" collective="false" hidden="false" import="true" targetId="6537-cb57-fdff-a3e6" type="selectionEntry"/>
                 <entryLink name="Transpose" id="5554-cbb9-2591-bac5" collective="false" hidden="false" import="true" targetId="b9fe-1f13-2bea-1b64" type="selectionEntry"/>
               </entryLinks>
@@ -16798,7 +16802,7 @@ example, if they have no open item slot).</description>
               </constraints>
               <entryLinks>
                 <entryLink name="Absorbe Knowledge" id="6776-4178-cb15-22e2" collective="false" hidden="false" import="true" targetId="89bc-98af-69b7-f679" type="selectionEntry"/>
-                <entryLink name="Create Grimoire" id="194b-245a-fd90-83db" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
+                <entryLink name="Bridge" id="194b-245a-fd90-83db" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
                 <entryLink name="Draining Word" id="12bb-c540-464a-f225" collective="false" hidden="false" import="true" targetId="3fda-e3cc-b89a-2a6a" type="selectionEntry"/>
                 <entryLink name="Explosive Rune" id="94be-0822-ed7c-d78f" collective="false" hidden="false" import="true" targetId="d221-0494-d1eb-3031" type="selectionEntry"/>
                 <entryLink name="Furiouse Quill" id="4377-5556-bc32-9a37" collective="false" hidden="false" import="true" targetId="713e-63b0-a68b-ade1" type="selectionEntry"/>
@@ -16814,11 +16818,11 @@ example, if they have no open item slot).</description>
               <entryLinks>
                 <entryLink name="Awareness" id="28eb-7c9a-bba1-386b" collective="false" hidden="false" import="true" targetId="dda6-c401-5968-b976" type="selectionEntry"/>
                 <entryLink name="Combat Awareness" id="e76c-2819-dcbe-6fe5" collective="false" hidden="false" import="true" targetId="4fa4-3612-82ea-72a3" type="selectionEntry"/>
-                <entryLink name="Forget Spell" id="d664-4dca-afda-942f" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
+                <entryLink name="Mind Lock" id="d664-4dca-afda-942f" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
                 <entryLink name="Mind Control" id="8e90-7c46-5da7-5d2e" collective="false" hidden="false" import="true" targetId="d7c9-4567-54d5-375a" type="selectionEntry"/>
-                <entryLink name="Reveal Invisible" id="8684-db2f-78b2-975f" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
+                <entryLink name="Suggestion" id="8684-db2f-78b2-975f" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
                 <entryLink name="Reveal Secret" id="8c62-fb84-6d00-ceb9" collective="false" hidden="false" import="true" targetId="837e-1211-9e14-95ac" type="selectionEntry"/>
-                <entryLink name="Will Power" id="ea05-07fd-1dc2-a673" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
+                <entryLink name="True Sight" id="ea05-07fd-1dc2-a673" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
                 <entryLink name="Wizard Eye" id="903d-43c3-79ab-4af3" collective="false" hidden="false" import="true" targetId="e9c9-8365-1ea9-5a5b" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -16837,7 +16841,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Dispel" id="1cb3-2f4b-7b5d-02d9" collective="false" hidden="false" import="true" targetId="cddf-4ca4-cd9a-a998" type="selectionEntry"/>
                 <entryLink name="Heal" id="fbb4-874c-8b8b-8517" collective="false" hidden="false" import="true" targetId="2136-5036-584d-4532" type="selectionEntry"/>
                 <entryLink name="Miraculous Cure" id="b163-d9a4-f2bb-bfb2" collective="false" hidden="false" import="true" targetId="ec0d-3663-2535-745e" type="selectionEntry"/>
-                <entryLink name="Restore Life" id="94b6-cbf0-60fe-b5bd" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
+                <entryLink name="Destroy Undead" id="94b6-cbf0-60fe-b5bd" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
                 <entryLink name="Shield" id="80c3-1a11-61d3-0139" collective="false" hidden="false" import="true" targetId="d0e2-6e99-b361-63bb" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -16852,7 +16856,7 @@ example, if they have no open item slot).</description>
             <entryLink name="Raise Zombie" id="ae50-7d87-d62e-58a2" collective="false" hidden="false" import="true" targetId="c787-556a-7199-0e53" type="selectionEntry"/>
             <entryLink name="Bones of the Earth" id="908c-a615-8016-cdda" collective="false" hidden="false" import="true" targetId="c230-4c56-520b-82f1" type="selectionEntry"/>
             <entryLink name="Control Undead" id="a57a-e6a6-b39c-9eb0" collective="false" hidden="false" import="true" targetId="1a3e-dea9-e8b1-7a8a" type="selectionEntry"/>
-            <entryLink name="Reveal Death" id="21ac-5cfc-af3d-22d6" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
+            <entryLink name="Animate Skull" id="21ac-5cfc-af3d-22d6" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
             <entryLink name="Spell Eater" id="6f7a-aa9f-0ca9-3cff" collective="false" hidden="false" import="true" targetId="93ce-9144-17fa-d73c" type="selectionEntry"/>
             <entryLink name="Steal Health" id="fe97-5977-946e-e925" collective="false" hidden="false" import="true" targetId="07da-1d3e-9f03-2a8b" type="selectionEntry"/>
             <entryLink name="Strike Dead" id="4e85-9607-1160-0285" collective="false" hidden="false" import="true" targetId="9f74-1512-e8f8-a641" type="selectionEntry"/>
@@ -16901,7 +16905,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Glow" id="9eac-9d69-362d-bd93" collective="false" hidden="false" import="true" targetId="d251-fb71-262b-6eea" type="selectionEntry"/>
                 <entryLink name="Illusionary Soldier" id="d699-076c-3674-e40f" collective="false" hidden="false" import="true" targetId="3d89-e97e-c0d4-7319" type="selectionEntry"/>
                 <entryLink name="Invisibility" id="8c59-775f-646f-2c3f" collective="false" hidden="false" import="true" targetId="2487-f970-d8d7-5fcc" type="selectionEntry"/>
-                <entryLink name="Monstrous Form" id="72d9-b3cd-7da6-83ac" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
+                <entryLink name="Blink" id="72d9-b3cd-7da6-83ac" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
                 <entryLink name="Teleport" id="32c4-47ca-7b54-b3c4" collective="false" hidden="false" import="true" targetId="6537-cb57-fdff-a3e6" type="selectionEntry"/>
                 <entryLink name="Transpose" id="3fc9-f555-4c7d-98bb" collective="false" hidden="false" import="true" targetId="b9fe-1f13-2bea-1b64" type="selectionEntry"/>
               </entryLinks>
@@ -16918,7 +16922,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Dispel" id="bb3b-45cc-f03e-a1b3" collective="false" hidden="false" import="true" targetId="cddf-4ca4-cd9a-a998" type="selectionEntry"/>
                 <entryLink name="Heal" id="c182-5c1d-accc-0d8d" collective="false" hidden="false" import="true" targetId="2136-5036-584d-4532" type="selectionEntry"/>
                 <entryLink name="Miraculous Cure" id="4c0a-fd7d-5138-acb9" collective="false" hidden="false" import="true" targetId="ec0d-3663-2535-745e" type="selectionEntry"/>
-                <entryLink name="Restore Life" id="d481-5348-a599-94d2" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
+                <entryLink name="Destroy Undead" id="d481-5348-a599-94d2" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
                 <entryLink name="Shield" id="20f3-d459-1514-7547" collective="false" hidden="false" import="true" targetId="d0e2-6e99-b361-63bb" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -16967,7 +16971,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Raise Zombie" id="b3af-c128-9971-c971" collective="false" hidden="false" import="true" targetId="c787-556a-7199-0e53" type="selectionEntry"/>
                 <entryLink name="Bones of the Earth" id="b203-88c7-8e76-365f" collective="false" hidden="false" import="true" targetId="c230-4c56-520b-82f1" type="selectionEntry"/>
                 <entryLink name="Control Undead" id="e4a6-e698-893f-9d1c" collective="false" hidden="false" import="true" targetId="1a3e-dea9-e8b1-7a8a" type="selectionEntry"/>
-                <entryLink name="Reveal Death" id="ebb3-6413-0cf3-de87" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
+                <entryLink name="Animate Skull" id="ebb3-6413-0cf3-de87" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
                 <entryLink name="Spell Eater" id="e551-aba0-b1fa-4018" collective="false" hidden="false" import="true" targetId="93ce-9144-17fa-d73c" type="selectionEntry"/>
                 <entryLink name="Steal Health" id="13f6-3d64-42f3-defc" collective="false" hidden="false" import="true" targetId="07da-1d3e-9f03-2a8b" type="selectionEntry"/>
                 <entryLink name="Strike Dead" id="0994-eaf5-7235-0a24" collective="false" hidden="false" import="true" targetId="9f74-1512-e8f8-a641" type="selectionEntry"/>
@@ -16981,11 +16985,11 @@ example, if they have no open item slot).</description>
               <entryLinks>
                 <entryLink name="Awareness" id="717c-81d2-dac3-2b6c" collective="false" hidden="false" import="true" targetId="dda6-c401-5968-b976" type="selectionEntry"/>
                 <entryLink name="Combat Awareness" id="6b55-abd4-ffce-2163" collective="false" hidden="false" import="true" targetId="4fa4-3612-82ea-72a3" type="selectionEntry"/>
-                <entryLink name="Forget Spell" id="f4a8-66c4-798a-1eeb" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
+                <entryLink name="Mind Lock" id="f4a8-66c4-798a-1eeb" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
                 <entryLink name="Mind Control" id="ad31-a3fc-2fc9-55c2" collective="false" hidden="false" import="true" targetId="d7c9-4567-54d5-375a" type="selectionEntry"/>
-                <entryLink name="Reveal Invisible" id="363a-ad2e-99ee-a43f" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
+                <entryLink name="Suggestion" id="363a-ad2e-99ee-a43f" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
                 <entryLink name="Reveal Secret" id="acbc-7d17-b434-9d50" collective="false" hidden="false" import="true" targetId="837e-1211-9e14-95ac" type="selectionEntry"/>
-                <entryLink name="Will Power" id="1932-5027-8b12-8c7c" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
+                <entryLink name="True Sight" id="1932-5027-8b12-8c7c" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
                 <entryLink name="Wizard Eye" id="67d0-ffff-a3ad-992a" collective="false" hidden="false" import="true" targetId="e9c9-8365-1ea9-5a5b" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -17032,7 +17036,7 @@ example, if they have no open item slot).</description>
           </constraints>
           <entryLinks>
             <entryLink name="Absorbe Knowledge" id="24ca-6852-62c8-3635" collective="false" hidden="false" import="true" targetId="89bc-98af-69b7-f679" type="selectionEntry"/>
-            <entryLink name="Create Grimoire" id="2798-b34f-e91a-7378" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
+            <entryLink name="Bridge" id="2798-b34f-e91a-7378" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
             <entryLink name="Draining Word" id="64a2-c44c-3617-e541" collective="false" hidden="false" import="true" targetId="3fda-e3cc-b89a-2a6a" type="selectionEntry"/>
             <entryLink name="Explosive Rune" id="a762-a197-5479-f43a" collective="false" hidden="false" import="true" targetId="d221-0494-d1eb-3031" type="selectionEntry"/>
             <entryLink name="Furiouse Quill" id="28df-1ef4-2278-5cbd" collective="false" hidden="false" import="true" targetId="713e-63b0-a68b-ade1" type="selectionEntry"/>
@@ -17083,7 +17087,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Glow" id="5523-b042-592f-48fd" collective="false" hidden="false" import="true" targetId="d251-fb71-262b-6eea" type="selectionEntry"/>
                 <entryLink name="Illusionary Soldier" id="b5ef-3971-3eb8-30c9" collective="false" hidden="false" import="true" targetId="3d89-e97e-c0d4-7319" type="selectionEntry"/>
                 <entryLink name="Invisibility" id="114a-2fb6-4fb8-2154" collective="false" hidden="false" import="true" targetId="2487-f970-d8d7-5fcc" type="selectionEntry"/>
-                <entryLink name="Monstrous Form" id="348b-48ac-379a-4ba6" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
+                <entryLink name="Blink" id="348b-48ac-379a-4ba6" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
                 <entryLink name="Teleport" id="b845-f0e5-f4c2-a521" collective="false" hidden="false" import="true" targetId="6537-cb57-fdff-a3e6" type="selectionEntry"/>
                 <entryLink name="Transpose" id="a063-ab12-07a4-b465" collective="false" hidden="false" import="true" targetId="b9fe-1f13-2bea-1b64" type="selectionEntry"/>
               </entryLinks>
@@ -17100,7 +17104,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Dispel" id="fcba-9e2e-743d-d6d1" collective="false" hidden="false" import="true" targetId="cddf-4ca4-cd9a-a998" type="selectionEntry"/>
                 <entryLink name="Heal" id="9107-199d-6141-3927" collective="false" hidden="false" import="true" targetId="2136-5036-584d-4532" type="selectionEntry"/>
                 <entryLink name="Miraculous Cure" id="d09a-ca3a-1cb8-ab87" collective="false" hidden="false" import="true" targetId="ec0d-3663-2535-745e" type="selectionEntry"/>
-                <entryLink name="Restore Life" id="727a-7310-5fb4-8868" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
+                <entryLink name="Destroy Undead" id="727a-7310-5fb4-8868" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
                 <entryLink name="Shield" id="286a-8989-daa9-e9d5" collective="false" hidden="false" import="true" targetId="d0e2-6e99-b361-63bb" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -17149,7 +17153,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Raise Zombie" id="2b38-2809-f69d-96a3" collective="false" hidden="false" import="true" targetId="c787-556a-7199-0e53" type="selectionEntry"/>
                 <entryLink name="Bones of the Earth" id="fbd6-1ebd-e54d-64b6" collective="false" hidden="false" import="true" targetId="c230-4c56-520b-82f1" type="selectionEntry"/>
                 <entryLink name="Control Undead" id="8497-b480-fbcd-8470" collective="false" hidden="false" import="true" targetId="1a3e-dea9-e8b1-7a8a" type="selectionEntry"/>
-                <entryLink name="Reveal Death" id="52ae-937d-90b9-20eb" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
+                <entryLink name="Animate Skull" id="52ae-937d-90b9-20eb" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
                 <entryLink name="Spell Eater" id="9571-d31d-9d9d-5013" collective="false" hidden="false" import="true" targetId="93ce-9144-17fa-d73c" type="selectionEntry"/>
                 <entryLink name="Steal Health" id="0b31-99fc-ea71-ea24" collective="false" hidden="false" import="true" targetId="07da-1d3e-9f03-2a8b" type="selectionEntry"/>
                 <entryLink name="Strike Dead" id="b5fc-bab3-4d55-e887" collective="false" hidden="false" import="true" targetId="9f74-1512-e8f8-a641" type="selectionEntry"/>
@@ -17162,7 +17166,7 @@ example, if they have no open item slot).</description>
               </constraints>
               <entryLinks>
                 <entryLink name="Absorbe Knowledge" id="2a3b-e0de-4a0a-081a" collective="false" hidden="false" import="true" targetId="89bc-98af-69b7-f679" type="selectionEntry"/>
-                <entryLink name="Create Grimoire" id="783c-46aa-6cdb-33dc" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
+                <entryLink name="Bridge" id="783c-46aa-6cdb-33dc" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
                 <entryLink name="Draining Word" id="a25b-f46e-dbf4-0d41" collective="false" hidden="false" import="true" targetId="3fda-e3cc-b89a-2a6a" type="selectionEntry"/>
                 <entryLink name="Explosive Rune" id="9a71-8230-856a-3f8e" collective="false" hidden="false" import="true" targetId="d221-0494-d1eb-3031" type="selectionEntry"/>
                 <entryLink name="Furiouse Quill" id="1218-8f89-9d5d-c452" collective="false" hidden="false" import="true" targetId="713e-63b0-a68b-ade1" type="selectionEntry"/>
@@ -17215,11 +17219,11 @@ example, if they have no open item slot).</description>
           <entryLinks>
             <entryLink name="Awareness" id="7d12-11f4-b17b-e431" collective="false" hidden="false" import="true" targetId="dda6-c401-5968-b976" type="selectionEntry"/>
             <entryLink name="Combat Awareness" id="cafc-a0a3-26b8-c3e6" collective="false" hidden="false" import="true" targetId="4fa4-3612-82ea-72a3" type="selectionEntry"/>
-            <entryLink name="Forget Spell" id="5ac8-5d3d-ebe3-e897" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
+            <entryLink name="Mind Lock" id="5ac8-5d3d-ebe3-e897" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
             <entryLink name="Mind Control" id="a0a2-b552-a3a4-9702" collective="false" hidden="false" import="true" targetId="d7c9-4567-54d5-375a" type="selectionEntry"/>
-            <entryLink name="Reveal Invisible" id="1b05-932e-cf87-e37c" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
+            <entryLink name="Suggestion" id="1b05-932e-cf87-e37c" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
             <entryLink name="Reveal Secret" id="82fc-0ea5-332a-b98d" collective="false" hidden="false" import="true" targetId="837e-1211-9e14-95ac" type="selectionEntry"/>
-            <entryLink name="Will Power" id="f48f-3876-6e2d-4ff2" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
+            <entryLink name="True Sight" id="f48f-3876-6e2d-4ff2" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
             <entryLink name="Wizard Eye" id="4837-68a8-eeb9-f72d" collective="false" hidden="false" import="true" targetId="e9c9-8365-1ea9-5a5b" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
@@ -17279,7 +17283,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Raise Zombie" id="c609-2aad-b9d8-c4b0" collective="false" hidden="false" import="true" targetId="c787-556a-7199-0e53" type="selectionEntry"/>
                 <entryLink name="Bones of the Earth" id="80f7-f8ab-4ea0-26ae" collective="false" hidden="false" import="true" targetId="c230-4c56-520b-82f1" type="selectionEntry"/>
                 <entryLink name="Control Undead" id="8c3f-20b9-9c51-1e95" collective="false" hidden="false" import="true" targetId="1a3e-dea9-e8b1-7a8a" type="selectionEntry"/>
-                <entryLink name="Reveal Death" id="cd84-4a8d-9498-5998" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
+                <entryLink name="Animate Skull" id="cd84-4a8d-9498-5998" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
                 <entryLink name="Spell Eater" id="bd43-e698-cc8e-b0ba" collective="false" hidden="false" import="true" targetId="93ce-9144-17fa-d73c" type="selectionEntry"/>
                 <entryLink name="Steal Health" id="03a8-3dee-d083-191a" collective="false" hidden="false" import="true" targetId="07da-1d3e-9f03-2a8b" type="selectionEntry"/>
                 <entryLink name="Strike Dead" id="4745-dbb3-d920-3268" collective="false" hidden="false" import="true" targetId="9f74-1512-e8f8-a641" type="selectionEntry"/>
@@ -17333,7 +17337,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Glow" id="5c7a-32da-0996-1325" collective="false" hidden="false" import="true" targetId="d251-fb71-262b-6eea" type="selectionEntry"/>
                 <entryLink name="Illusionary Soldier" id="227f-aac4-2bd1-958c" collective="false" hidden="false" import="true" targetId="3d89-e97e-c0d4-7319" type="selectionEntry"/>
                 <entryLink name="Invisibility" id="2f98-b65a-7aa2-ba35" collective="false" hidden="false" import="true" targetId="2487-f970-d8d7-5fcc" type="selectionEntry"/>
-                <entryLink name="Monstrous Form" id="26d7-eb88-04c1-9876" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
+                <entryLink name="Blink" id="26d7-eb88-04c1-9876" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
                 <entryLink name="Teleport" id="1df8-f852-cf9f-ed81" collective="false" hidden="false" import="true" targetId="6537-cb57-fdff-a3e6" type="selectionEntry"/>
                 <entryLink name="Transpose" id="305e-ef5c-41d5-b0a8" collective="false" hidden="false" import="true" targetId="b9fe-1f13-2bea-1b64" type="selectionEntry"/>
               </entryLinks>
@@ -17345,11 +17349,11 @@ example, if they have no open item slot).</description>
               <entryLinks>
                 <entryLink name="Awareness" id="8591-c8dc-0f21-36ec" collective="false" hidden="false" import="true" targetId="dda6-c401-5968-b976" type="selectionEntry"/>
                 <entryLink name="Combat Awareness" id="b63a-03aa-4c51-9cd4" collective="false" hidden="false" import="true" targetId="4fa4-3612-82ea-72a3" type="selectionEntry"/>
-                <entryLink name="Forget Spell" id="aba2-a2d3-3682-e5a8" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
+                <entryLink name="Mind Lock" id="aba2-a2d3-3682-e5a8" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
                 <entryLink name="Mind Control" id="076a-067d-f5d7-6b09" collective="false" hidden="false" import="true" targetId="d7c9-4567-54d5-375a" type="selectionEntry"/>
-                <entryLink name="Reveal Invisible" id="4b69-e50e-4eae-5417" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
+                <entryLink name="Suggestion" id="4b69-e50e-4eae-5417" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
                 <entryLink name="Reveal Secret" id="e028-53f4-7f67-ce20" collective="false" hidden="false" import="true" targetId="837e-1211-9e14-95ac" type="selectionEntry"/>
-                <entryLink name="Will Power" id="9800-5f79-ef13-195c" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
+                <entryLink name="True Sight" id="9800-5f79-ef13-195c" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
                 <entryLink name="Wizard Eye" id="e4af-cde1-50f7-91e3" collective="false" hidden="false" import="true" targetId="e9c9-8365-1ea9-5a5b" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -17364,7 +17368,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Dispel" id="7c62-30bc-0270-813b" collective="false" hidden="false" import="true" targetId="cddf-4ca4-cd9a-a998" type="selectionEntry"/>
                 <entryLink name="Heal" id="73bf-4748-5aad-f7e8" collective="false" hidden="false" import="true" targetId="2136-5036-584d-4532" type="selectionEntry"/>
                 <entryLink name="Miraculous Cure" id="12a9-76ea-d448-1151" collective="false" hidden="false" import="true" targetId="ec0d-3663-2535-745e" type="selectionEntry"/>
-                <entryLink name="Restore Life" id="2b73-29c5-bba4-459a" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
+                <entryLink name="Destroy Undead" id="2b73-29c5-bba4-459a" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
                 <entryLink name="Shield" id="008b-412c-fbe5-614f" collective="false" hidden="false" import="true" targetId="d0e2-6e99-b361-63bb" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -17378,7 +17382,7 @@ example, if they have no open item slot).</description>
               </constraints>
               <entryLinks>
                 <entryLink name="Absorbe Knowledge" id="6459-0504-4d22-d02a" collective="false" hidden="false" import="true" targetId="89bc-98af-69b7-f679" type="selectionEntry"/>
-                <entryLink name="Create Grimoire" id="08fc-2fe4-3509-f79c" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
+                <entryLink name="Bridge" id="08fc-2fe4-3509-f79c" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
                 <entryLink name="Draining Word" id="bcde-7bb5-48e2-7368" collective="false" hidden="false" import="true" targetId="3fda-e3cc-b89a-2a6a" type="selectionEntry"/>
                 <entryLink name="Explosive Rune" id="9a0f-fa69-cab2-fb3c" collective="false" hidden="false" import="true" targetId="d221-0494-d1eb-3031" type="selectionEntry"/>
                 <entryLink name="Furiouse Quill" id="33df-ba20-783d-b086" collective="false" hidden="false" import="true" targetId="713e-63b0-a68b-ade1" type="selectionEntry"/>
@@ -17431,7 +17435,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Glow" id="a684-0f06-eab2-268d" collective="false" hidden="false" import="true" targetId="d251-fb71-262b-6eea" type="selectionEntry"/>
                 <entryLink name="Illusionary Soldier" id="f705-e559-a235-edf7" collective="false" hidden="false" import="true" targetId="3d89-e97e-c0d4-7319" type="selectionEntry"/>
                 <entryLink name="Invisibility" id="2e7c-f9b6-b6c3-8ac3" collective="false" hidden="false" import="true" targetId="2487-f970-d8d7-5fcc" type="selectionEntry"/>
-                <entryLink name="Monstrous Form" id="ccac-5062-b17d-593c" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
+                <entryLink name="Blink" id="ccac-5062-b17d-593c" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
                 <entryLink name="Teleport" id="78e8-1dd9-4220-705d" collective="false" hidden="false" import="true" targetId="6537-cb57-fdff-a3e6" type="selectionEntry"/>
                 <entryLink name="Transpose" id="482b-99e9-5b7f-b33b" collective="false" hidden="false" import="true" targetId="b9fe-1f13-2bea-1b64" type="selectionEntry"/>
               </entryLinks>
@@ -17443,7 +17447,7 @@ example, if they have no open item slot).</description>
               </constraints>
               <entryLinks>
                 <entryLink name="Absorbe Knowledge" id="0369-819f-9689-72f6" collective="false" hidden="false" import="true" targetId="89bc-98af-69b7-f679" type="selectionEntry"/>
-                <entryLink name="Create Grimoire" id="ce92-90c3-fb36-917a" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
+                <entryLink name="Bridge" id="ce92-90c3-fb36-917a" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
                 <entryLink name="Draining Word" id="7de7-3372-1a0c-8521" collective="false" hidden="false" import="true" targetId="3fda-e3cc-b89a-2a6a" type="selectionEntry"/>
                 <entryLink name="Explosive Rune" id="2e50-90fd-f189-df21" collective="false" hidden="false" import="true" targetId="d221-0494-d1eb-3031" type="selectionEntry"/>
                 <entryLink name="Furiouse Quill" id="c630-17c8-501f-1ed0" collective="false" hidden="false" import="true" targetId="713e-63b0-a68b-ade1" type="selectionEntry"/>
@@ -17460,11 +17464,11 @@ example, if they have no open item slot).</description>
               <entryLinks>
                 <entryLink name="Awareness" id="2980-11e1-95b9-d4ff" collective="false" hidden="false" import="true" targetId="dda6-c401-5968-b976" type="selectionEntry"/>
                 <entryLink name="Combat Awareness" id="384b-7002-e625-6f53" collective="false" hidden="false" import="true" targetId="4fa4-3612-82ea-72a3" type="selectionEntry"/>
-                <entryLink name="Forget Spell" id="3f7d-fbde-a8db-f1aa" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
+                <entryLink name="Mind Lock" id="3f7d-fbde-a8db-f1aa" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
                 <entryLink name="Mind Control" id="bc2b-a48b-3f7b-53fb" collective="false" hidden="false" import="true" targetId="d7c9-4567-54d5-375a" type="selectionEntry"/>
-                <entryLink name="Reveal Invisible" id="c35b-301e-ca3a-950d" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
+                <entryLink name="Suggestion" id="c35b-301e-ca3a-950d" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
                 <entryLink name="Reveal Secret" id="1c13-dab4-0065-63bc" collective="false" hidden="false" import="true" targetId="837e-1211-9e14-95ac" type="selectionEntry"/>
-                <entryLink name="Will Power" id="03eb-45da-9165-9718" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
+                <entryLink name="True Sight" id="03eb-45da-9165-9718" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
                 <entryLink name="Wizard Eye" id="d37c-4473-a22a-f3b4" collective="false" hidden="false" import="true" targetId="e9c9-8365-1ea9-5a5b" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -17562,7 +17566,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Raise Zombie" id="0b5c-1b47-e258-e778" collective="false" hidden="false" import="true" targetId="c787-556a-7199-0e53" type="selectionEntry"/>
                 <entryLink name="Bones of the Earth" id="d2e7-690b-ad03-29de" collective="false" hidden="false" import="true" targetId="c230-4c56-520b-82f1" type="selectionEntry"/>
                 <entryLink name="Control Undead" id="6ce5-c4fa-869e-6e54" collective="false" hidden="false" import="true" targetId="1a3e-dea9-e8b1-7a8a" type="selectionEntry"/>
-                <entryLink name="Reveal Death" id="b3b4-bc69-b967-12f3" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
+                <entryLink name="Animate Skull" id="b3b4-bc69-b967-12f3" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
                 <entryLink name="Spell Eater" id="9f9f-a7f7-aa44-6d7c" collective="false" hidden="false" import="true" targetId="93ce-9144-17fa-d73c" type="selectionEntry"/>
                 <entryLink name="Steal Health" id="90e3-37ea-9089-815f" collective="false" hidden="false" import="true" targetId="07da-1d3e-9f03-2a8b" type="selectionEntry"/>
                 <entryLink name="Strike Dead" id="6346-8793-0dfa-416e" collective="false" hidden="false" import="true" targetId="9f74-1512-e8f8-a641" type="selectionEntry"/>
@@ -17583,7 +17587,7 @@ example, if they have no open item slot).</description>
             <entryLink name="Dispel" id="260c-dcfa-97f1-4389" collective="false" hidden="false" import="true" targetId="cddf-4ca4-cd9a-a998" type="selectionEntry"/>
             <entryLink name="Heal" id="44f2-8740-edad-2aee" collective="false" hidden="false" import="true" targetId="2136-5036-584d-4532" type="selectionEntry"/>
             <entryLink name="Miraculous Cure" id="87cf-6311-d5d4-1a34" collective="false" hidden="false" import="true" targetId="ec0d-3663-2535-745e" type="selectionEntry"/>
-            <entryLink name="Restore Life" id="4c3a-cdf4-e36d-9c52" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
+            <entryLink name="Destroy Undead" id="4c3a-cdf4-e36d-9c52" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
             <entryLink name="Shield" id="ba24-6087-6e39-8c4c" collective="false" hidden="false" import="true" targetId="d0e2-6e99-b361-63bb" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
@@ -17627,7 +17631,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Raise Zombie" id="e455-37b6-562f-e237" collective="false" hidden="false" import="true" targetId="c787-556a-7199-0e53" type="selectionEntry"/>
                 <entryLink name="Bones of the Earth" id="ba7c-a77c-6417-8dc5" collective="false" hidden="false" import="true" targetId="c230-4c56-520b-82f1" type="selectionEntry"/>
                 <entryLink name="Control Undead" id="159e-b5fd-4326-9c59" collective="false" hidden="false" import="true" targetId="1a3e-dea9-e8b1-7a8a" type="selectionEntry"/>
-                <entryLink name="Reveal Death" id="d07d-280a-4d6c-8fe1" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
+                <entryLink name="Animate Skull" id="d07d-280a-4d6c-8fe1" collective="false" hidden="false" import="true" targetId="6cec-a125-545b-0729" type="selectionEntry"/>
                 <entryLink name="Spell Eater" id="44ed-8405-739a-0c8b" collective="false" hidden="false" import="true" targetId="93ce-9144-17fa-d73c" type="selectionEntry"/>
                 <entryLink name="Steal Health" id="8c21-6f33-ac5d-8c4d" collective="false" hidden="false" import="true" targetId="07da-1d3e-9f03-2a8b" type="selectionEntry"/>
                 <entryLink name="Strike Dead" id="a4fc-f278-60ca-d394" collective="false" hidden="false" import="true" targetId="9f74-1512-e8f8-a641" type="selectionEntry"/>
@@ -17697,7 +17701,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Glow" id="9f15-db02-02f2-028b" collective="false" hidden="false" import="true" targetId="d251-fb71-262b-6eea" type="selectionEntry"/>
                 <entryLink name="Illusionary Soldier" id="592e-7102-fc4f-61b8" collective="false" hidden="false" import="true" targetId="3d89-e97e-c0d4-7319" type="selectionEntry"/>
                 <entryLink name="Invisibility" id="9a3c-e40c-3c06-b9ec" collective="false" hidden="false" import="true" targetId="2487-f970-d8d7-5fcc" type="selectionEntry"/>
-                <entryLink name="Monstrous Form" id="54c3-4189-6703-4680" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
+                <entryLink name="Blink" id="54c3-4189-6703-4680" collective="false" hidden="false" import="true" targetId="1c40-5233-667c-2ee3" type="selectionEntry"/>
                 <entryLink name="Teleport" id="6be7-67cc-845c-fee0" collective="false" hidden="false" import="true" targetId="6537-cb57-fdff-a3e6" type="selectionEntry"/>
                 <entryLink name="Transpose" id="f80e-6f7b-dc82-8fd0" collective="false" hidden="false" import="true" targetId="b9fe-1f13-2bea-1b64" type="selectionEntry"/>
               </entryLinks>
@@ -17708,7 +17712,7 @@ example, if they have no open item slot).</description>
               </constraints>
               <entryLinks>
                 <entryLink name="Absorbe Knowledge" id="4827-19d4-bd06-3640" collective="false" hidden="false" import="true" targetId="89bc-98af-69b7-f679" type="selectionEntry"/>
-                <entryLink name="Create Grimoire" id="224f-c440-6c74-35a1" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
+                <entryLink name="Bridge" id="224f-c440-6c74-35a1" collective="false" hidden="false" import="true" targetId="aab3-9e1d-2789-7300" type="selectionEntry"/>
                 <entryLink name="Draining Word" id="14dd-4bf6-58ea-1283" collective="false" hidden="false" import="true" targetId="3fda-e3cc-b89a-2a6a" type="selectionEntry"/>
                 <entryLink name="Explosive Rune" id="a57d-4fd9-71e8-5c2a" collective="false" hidden="false" import="true" targetId="d221-0494-d1eb-3031" type="selectionEntry"/>
                 <entryLink name="Furiouse Quill" id="f684-8eab-11a4-6a25" collective="false" hidden="false" import="true" targetId="713e-63b0-a68b-ade1" type="selectionEntry"/>
@@ -17728,7 +17732,7 @@ example, if they have no open item slot).</description>
                 <entryLink name="Dispel" id="5310-39be-6c2a-aa02" collective="false" hidden="false" import="true" targetId="cddf-4ca4-cd9a-a998" type="selectionEntry"/>
                 <entryLink name="Heal" id="fd9c-9acb-1e9d-18b2" collective="false" hidden="false" import="true" targetId="2136-5036-584d-4532" type="selectionEntry"/>
                 <entryLink name="Miraculous Cure" id="dce5-00d5-078c-4367" collective="false" hidden="false" import="true" targetId="ec0d-3663-2535-745e" type="selectionEntry"/>
-                <entryLink name="Restore Life" id="8b87-d793-1329-1757" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
+                <entryLink name="Destroy Undead" id="8b87-d793-1329-1757" collective="false" hidden="false" import="true" targetId="772a-8152-d588-6633" type="selectionEntry"/>
                 <entryLink name="Shield" id="afdb-e0d9-c695-0aef" collective="false" hidden="false" import="true" targetId="d0e2-6e99-b361-63bb" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -17743,11 +17747,11 @@ example, if they have no open item slot).</description>
               <entryLinks>
                 <entryLink name="Awareness" id="d398-2979-e01c-4591" collective="false" hidden="false" import="true" targetId="dda6-c401-5968-b976" type="selectionEntry"/>
                 <entryLink name="Combat Awareness" id="a50a-2409-2b98-ac24" collective="false" hidden="false" import="true" targetId="4fa4-3612-82ea-72a3" type="selectionEntry"/>
-                <entryLink name="Forget Spell" id="3b04-a8b2-c8d1-84ce" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
+                <entryLink name="Mind Lock" id="3b04-a8b2-c8d1-84ce" collective="false" hidden="false" import="true" targetId="fa67-b0f1-a750-594c" type="selectionEntry"/>
                 <entryLink name="Mind Control" id="f981-b02c-7b16-21f2" collective="false" hidden="false" import="true" targetId="d7c9-4567-54d5-375a" type="selectionEntry"/>
-                <entryLink name="Reveal Invisible" id="bc1d-02c7-2a5a-b3d5" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
+                <entryLink name="Suggestion" id="bc1d-02c7-2a5a-b3d5" collective="false" hidden="false" import="true" targetId="9d31-ceb4-0a07-3977" type="selectionEntry"/>
                 <entryLink name="Reveal Secret" id="bf9e-d3d0-b840-9744" collective="false" hidden="false" import="true" targetId="837e-1211-9e14-95ac" type="selectionEntry"/>
-                <entryLink name="Will Power" id="1347-d0fe-08a4-4412" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
+                <entryLink name="True Sight" id="1347-d0fe-08a4-4412" collective="false" hidden="false" import="true" targetId="d7c7-3980-511f-0414" type="selectionEntry"/>
                 <entryLink name="Wizard Eye" id="52ab-2321-fb2c-2d6e" collective="false" hidden="false" import="true" targetId="e9c9-8365-1ea9-5a5b" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
@@ -21064,7 +21068,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="Enemy apprentice taken out by wizard" id="eed3-d2d8-4fe3-0b93" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Wizard Participated in a Game" id="eed3-d2d8-4fe3-0b93" collective="false" hidden="false" import="true" type="upgrade">
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -21074,7 +21078,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="Enemy wizard taken out by wizard" id="a917-22f4-8825-4a93" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Uncontrolled Creature Killed by Wizard or their Warband" id="a917-22f4-8825-4a93" collective="false" hidden="false" import="true" type="upgrade">
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -25281,7 +25285,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <entryLink name="Improve Spell Casting (20)" id="6004-eaf4-0f9c-b01a" collective="false" hidden="false" import="true" targetId="0f65-b8db-1524-90e3" type="selectionEntry"/>
       </entryLinks>
       <infoLinks>
-        <infoLink name="8&lt; Restore Life" id="6f2e-5489-b81a-8d5c" hidden="false" targetId="cb32-41d8-23ea-f3fc" type="profile"/>
+        <infoLink name="8&lt; Destroy Undead" id="6f2e-5489-b81a-8d5c" hidden="false" targetId="cb32-41d8-23ea-f3fc" type="profile"/>
       </infoLinks>
       <modifiers>
         <modifier field="minSelections" type="increment" value="1">
@@ -25325,7 +25329,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <entryLink name="Improve Spell Casting (8)" id="a02d-cb18-b211-68a3" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
       </entryLinks>
       <infoLinks>
-        <infoLink name="6&lt; Reveal Invisible" id="43b0-b81b-fd95-9cb7" hidden="false" targetId="99b4-318c-f67b-d443" type="profile"/>
+        <infoLink name="6&lt; Suggestion" id="43b0-b81b-fd95-9cb7" hidden="false" targetId="99b4-318c-f67b-d443" type="profile"/>
       </infoLinks>
       <modifiers>
         <modifier field="minSelections" type="increment" value="1">
@@ -35777,7 +35781,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <entryLink name="Improve Spell Casting (10)" id="0e1e-e72b-a82a-57dc" collective="false" hidden="false" import="true" targetId="6ef4-b403-0861-cac6" type="selectionEntry"/>
       </entryLinks>
       <infoLinks>
-        <infoLink name="6&lt; Will Power" id="791e-1611-6d8a-57e1" hidden="false" targetId="264c-f048-2fc7-39d6" type="profile"/>
+        <infoLink name="6&lt; True Sight" id="791e-1611-6d8a-57e1" hidden="false" targetId="264c-f048-2fc7-39d6" type="profile"/>
       </infoLinks>
       <modifiers>
         <modifier field="minSelections" type="increment" value="1">
@@ -35836,6 +35840,11 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
+    <selectionEntry name="Grimoire" id="51fc-1de0-cb75-abed" hidden="false" import="true" type="upgrade">
+      <entryLinks>
+        <entryLink name="&lt; All Grimoire Spells &gt;" id="87df-7bf8-c5ab-7e61" hidden="false" import="true" targetId="f064-3cfd-502a-4874" type="selectionEntryGroup"/>
+      </entryLinks>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="&lt; Accomplishments" id="bb8e-2317-8baf-5a7b" collective="false" hidden="false" import="true">
@@ -35852,10 +35861,9 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
       <entryLinks>
         <entryLink name="Each treasure recovered by the warband" id="cacd-5022-c677-b3f8" collective="false" hidden="false" import="true" targetId="740a-93f0-64b7-63ef" type="selectionEntry"/>
         <entryLink name="Enemy apprentice taken out by wizard" id="4438-f9e4-2d99-73fd" collective="false" hidden="false" import="true" targetId="eed3-d2d8-4fe3-0b93" type="selectionEntry"/>
-        <entryLink name="Enemy soldier taken out by wizard" id="c08c-7254-bae6-a087" collective="false" hidden="false" import="true" targetId="1bcd-d03d-9b0b-06bd" type="selectionEntry"/>
         <entryLink name="Enemy wizard taken out by wizard" id="19e9-01e6-6c7d-4552" collective="false" hidden="false" import="true" targetId="a917-22f4-8825-4a93" type="selectionEntry"/>
         <entryLink name="Other experience gained" id="6bea-80cd-d5cf-0d79" collective="false" hidden="false" import="true" targetId="e1e4-9b4b-45cf-bd59" type="selectionEntry"/>
-        <entryLink name="Successfuly cast spell by wizard or apprentice" id="7198-9a85-2320-6486" collective="false" hidden="false" import="true" targetId="cd58-a102-ab51-93f2" type="selectionEntry"/>
+        <entryLink name="Successfully cast spell by wizard or apprentice" id="7198-9a85-2320-6486" collective="false" hidden="false" import="true" targetId="cd58-a102-ab51-93f2" type="selectionEntry"/>
       </entryLinks>
     </selectionEntryGroup>
     <selectionEntryGroup name="&lt; Apothecary Equipment &gt;" id="6c89-a6c7-8fbf-2d00" collective="false" hidden="false" import="true">
@@ -36517,7 +36525,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="1f0c-a89f-26a9-9131" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Create Grimoire" id="a91a-9cd1-8e46-f668" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
+                        <infoLink name="Scroll&lt; Bridge" id="a91a-9cd1-8e46-f668" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Draining Word" id="7be2-696a-6102-eb16" collective="false" hidden="false" import="true" type="upgrade">
@@ -36819,7 +36827,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="33af-5286-bf5f-00e3" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Monstrous Form" id="b7ac-9c7e-4e77-fb1e" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
+                        <infoLink name="Scroll&lt; Blink" id="b7ac-9c7e-4e77-fb1e" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Teleport" id="85f1-0b9a-3a4c-66a9" collective="false" hidden="false" import="true" type="upgrade">
@@ -36924,7 +36932,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="f4ab-0b2d-8849-1a7f" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Death" id="2346-9b6d-18b4-d781" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
+                        <infoLink name="Scroll&lt; Animate Skull" id="2346-9b6d-18b4-d781" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Spell Eater" id="a4b0-b629-b3c5-29b5" collective="false" hidden="false" import="true" type="upgrade">
@@ -37015,7 +37023,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="0983-6c33-12d7-cb5a" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Forget Spell" id="d815-fbf6-3087-e29e" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
+                        <infoLink name="Scroll&lt; Mind Lock" id="d815-fbf6-3087-e29e" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Mind Control" id="228c-a8f9-b199-79d7" collective="false" hidden="false" import="true" type="upgrade">
@@ -37043,7 +37051,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="e691-883a-d5a8-b7b5" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Invisible" id="49ff-d308-94cb-129e" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
+                        <infoLink name="Scroll&lt; Suggestion" id="49ff-d308-94cb-129e" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Reveal Secret" id="94b5-f8b1-d1e2-5721" collective="false" hidden="false" import="true" type="upgrade">
@@ -37071,7 +37079,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (10)" id="10ab-4efd-8c65-c410" collective="false" hidden="false" import="true" targetId="6ef4-b403-0861-cac6" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Will Power" id="8546-7f8b-4979-0091" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
+                        <infoLink name="Scroll&lt; True Sight" id="8546-7f8b-4979-0091" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Wizard Eye" id="741e-7a0c-fe68-b975" collective="false" hidden="false" import="true" type="upgrade">
@@ -37309,7 +37317,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (20)" id="0434-1d9c-1668-aca0" collective="false" hidden="false" import="true" targetId="0f65-b8db-1524-90e3" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Restore Life" id="903e-059b-1064-8ed1" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
+                        <infoLink name="Scroll&lt; Destroy Undead" id="903e-059b-1064-8ed1" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Shield" id="11a2-a0b0-60d6-51bd" collective="false" hidden="false" import="true" type="upgrade">
@@ -37750,7 +37758,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="b7dc-1548-4fcf-1fe4" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Forget Spell" id="075e-6e7e-daa4-8746" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
+                        <infoLink name="Scroll&lt; Mind Lock" id="075e-6e7e-daa4-8746" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Mind Control" id="96aa-31b0-96e1-88e6" collective="false" hidden="false" import="true" type="upgrade">
@@ -37778,7 +37786,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="b3b0-23e3-1d89-61fd" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Invisible" id="1341-dd0e-2779-df2d" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
+                        <infoLink name="Scroll&lt; Suggestion" id="1341-dd0e-2779-df2d" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Reveal Secret" id="716d-cd5c-44c1-f5ef" collective="false" hidden="false" import="true" type="upgrade">
@@ -37806,7 +37814,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (10)" id="4b65-483f-cfdf-8462" collective="false" hidden="false" import="true" targetId="6ef4-b403-0861-cac6" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Will Power" id="3453-0bd1-590f-f38d" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
+                        <infoLink name="Scroll&lt; True Sight" id="3453-0bd1-590f-f38d" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Wizard Eye" id="e442-b157-225e-02a9" collective="false" hidden="false" import="true" type="upgrade">
@@ -37898,7 +37906,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="f9df-9e27-c147-9644" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="4&lt; Reveal Death" id="30f8-0c63-c4c7-7a02" hidden="false" targetId="70c3-6e37-e6d8-67f0" type="profile"/>
+                        <infoLink name="4&lt; Animate Skull" id="30f8-0c63-c4c7-7a02" hidden="false" targetId="70c3-6e37-e6d8-67f0" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Spell Eater" id="5a68-606c-4546-8c34" collective="false" hidden="false" import="true" type="upgrade">
@@ -38038,7 +38046,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="3e80-5d58-de05-410a" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Monstrous Form" id="9580-150a-20d0-9cad" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
+                        <infoLink name="Scroll&lt; Blink" id="9580-150a-20d0-9cad" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Teleport" id="4fd3-f27d-a14e-96ac" collective="false" hidden="false" import="true" type="upgrade">
@@ -38101,7 +38109,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="4b48-20e1-3ba2-0321" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Create Grimoire" id="29f5-d9c2-888b-8093" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
+                        <infoLink name="Scroll&lt; Bridge" id="29f5-d9c2-888b-8093" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Draining Word" id="98e0-6837-b441-94d2" collective="false" hidden="false" import="true" type="upgrade">
@@ -38409,7 +38417,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (20)" id="2f0d-c5b3-a6b8-a6e6" collective="false" hidden="false" import="true" targetId="0f65-b8db-1524-90e3" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Restore Life" id="1802-3dea-259f-111d" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
+                        <infoLink name="Scroll&lt; Destroy Undead" id="1802-3dea-259f-111d" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Shield" id="ce7e-1571-8ef3-bebb" collective="false" hidden="false" import="true" type="upgrade">
@@ -38997,7 +39005,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="b4f7-649e-89f5-7019" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Death" id="045d-7540-b060-ba18" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
+                        <infoLink name="Scroll&lt; Animate Skull" id="045d-7540-b060-ba18" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Spell Eater" id="2091-3fea-9305-53be" collective="false" hidden="false" import="true" type="upgrade">
@@ -39495,7 +39503,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="40d7-f554-ec05-1148" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Monstrous Form" id="a694-627f-eeec-e7c9" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
+                        <infoLink name="Scroll&lt; Blink" id="a694-627f-eeec-e7c9" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Teleport" id="aaa3-4134-72f7-f8cc" collective="false" hidden="false" import="true" type="upgrade">
@@ -39558,7 +39566,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="239d-5850-ee52-ad07" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Create Grimoire" id="c7b8-cca8-a865-cae7" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
+                        <infoLink name="Scroll&lt; Bridge" id="c7b8-cca8-a865-cae7" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Draining Word" id="1aca-0249-0e4c-9f65" collective="false" hidden="false" import="true" type="upgrade">
@@ -39747,7 +39755,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (20)" id="480f-ae50-db5b-a7a2" collective="false" hidden="false" import="true" targetId="0f65-b8db-1524-90e3" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Restore Life" id="d54d-2dfc-1268-f032" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
+                        <infoLink name="Scroll&lt; Destroy Undead" id="d54d-2dfc-1268-f032" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Shield" id="e071-a53b-6d35-6d32" collective="false" hidden="false" import="true" type="upgrade">
@@ -39814,7 +39822,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="fdb0-5292-8612-0472" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Forget Spell" id="d4f4-3037-5403-00c7" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
+                        <infoLink name="Scroll&lt; Mind Lock" id="d4f4-3037-5403-00c7" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Mind Control" id="564c-c34a-b836-8030" collective="false" hidden="false" import="true" type="upgrade">
@@ -39842,7 +39850,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="a882-6b71-ba87-7196" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Invisible" id="929f-3031-8a6a-8ba3" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
+                        <infoLink name="Scroll&lt; Suggestion" id="929f-3031-8a6a-8ba3" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Reveal Secret" id="e0f1-bfd3-775a-9abe" collective="false" hidden="false" import="true" type="upgrade">
@@ -39870,7 +39878,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (10)" id="9e9c-8e63-d8ed-9f84" collective="false" hidden="false" import="true" targetId="6ef4-b403-0861-cac6" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Will Power" id="2ad5-313a-fa2e-1a63" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
+                        <infoLink name="Scroll&lt; True Sight" id="2ad5-313a-fa2e-1a63" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Wizard Eye" id="8a96-9460-c772-202b" collective="false" hidden="false" import="true" type="upgrade">
@@ -40216,7 +40224,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="c633-a7b8-72ea-6335" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Death" id="d87f-d69d-1fc6-5b72" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
+                        <infoLink name="Scroll&lt; Animate Skull" id="d87f-d69d-1fc6-5b72" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Spell Eater" id="8605-2665-03d1-8d33" collective="false" hidden="false" import="true" type="upgrade">
@@ -40714,7 +40722,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="6dac-4410-1c3d-170e" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Monstrous Form" id="2496-3c08-b7b8-3a5e" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
+                        <infoLink name="Scroll&lt; Blink" id="2496-3c08-b7b8-3a5e" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Teleport" id="5689-7fad-f8dd-fa29" collective="false" hidden="false" import="true" type="upgrade">
@@ -40791,7 +40799,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="b466-9b5f-36c7-1519" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Forget Spell" id="6e67-f7c5-c1cc-4966" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
+                        <infoLink name="Scroll&lt; Mind Lock" id="6e67-f7c5-c1cc-4966" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Mind Control" id="39e7-8c96-1891-1d34" collective="false" hidden="false" import="true" type="upgrade">
@@ -40819,7 +40827,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="9407-fb00-d3bd-fd12" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Invisible" id="a896-cd20-c429-d858" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
+                        <infoLink name="Scroll&lt; Suggestion" id="a896-cd20-c429-d858" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Reveal Secret" id="6813-0ced-1bd6-712c" collective="false" hidden="false" import="true" type="upgrade">
@@ -40847,7 +40855,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (10)" id="cdb3-1813-d724-de30" collective="false" hidden="false" import="true" targetId="6ef4-b403-0861-cac6" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Will Power" id="5c3d-7e6b-5ce4-6c85" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
+                        <infoLink name="Scroll&lt; True Sight" id="5c3d-7e6b-5ce4-6c85" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Wizard Eye" id="1d1b-28d8-84bc-d43f" collective="false" hidden="false" import="true" type="upgrade">
@@ -40966,7 +40974,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (20)" id="2d0d-e6e0-bad9-30cf" collective="false" hidden="false" import="true" targetId="0f65-b8db-1524-90e3" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Restore Life" id="2910-8ba5-469d-168a" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
+                        <infoLink name="Scroll&lt; Destroy Undead" id="2910-8ba5-469d-168a" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Shield" id="f7e9-ace5-e241-18c4" collective="false" hidden="false" import="true" type="upgrade">
@@ -41019,7 +41027,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="b280-70d1-34fc-f75d" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Create Grimoire" id="0962-5c0f-828f-81ce" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
+                        <infoLink name="Scroll&lt; Bridge" id="0962-5c0f-828f-81ce" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Draining Word" id="2fce-ce4b-652e-f4c5" collective="false" hidden="false" import="true" type="upgrade">
@@ -41681,7 +41689,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="8a90-80ad-3935-a976" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Death" id="561f-28ed-7254-e98f" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
+                        <infoLink name="Scroll&lt; Animate Skull" id="561f-28ed-7254-e98f" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Spell Eater" id="e5df-a6ec-8702-2d43" collective="false" hidden="false" import="true" type="upgrade">
@@ -41758,7 +41766,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="8ebc-2ac5-aaa1-89ab" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Create Grimoire" id="2cea-a70a-e4d2-e37b" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
+                        <infoLink name="Scroll&lt; Bridge" id="2cea-a70a-e4d2-e37b" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Draining Word" id="0d1f-1105-4385-c159" collective="false" hidden="false" import="true" type="upgrade">
@@ -41891,7 +41899,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="0d12-7488-a8b4-14e8" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Forget Spell" id="7133-d69f-939a-7bec" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
+                        <infoLink name="Scroll&lt; Mind Lock" id="7133-d69f-939a-7bec" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Mind Control" id="557f-3e5a-2ff3-bd84" collective="false" hidden="false" import="true" type="upgrade">
@@ -41919,7 +41927,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="0b1f-4636-0ff2-a41c" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Invisible" id="4e7f-c44e-f338-fa8b" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
+                        <infoLink name="Scroll&lt; Suggestion" id="4e7f-c44e-f338-fa8b" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Reveal Secret" id="e7b5-0438-d828-0c8e" collective="false" hidden="false" import="true" type="upgrade">
@@ -41947,7 +41955,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (10)" id="06d8-64e1-1afd-6ba8" collective="false" hidden="false" import="true" targetId="6ef4-b403-0861-cac6" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Will Power" id="d824-72e8-2bf3-4562" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
+                        <infoLink name="Scroll&lt; True Sight" id="d824-72e8-2bf3-4562" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Wizard Eye" id="34c8-09cb-f676-74e0" collective="false" hidden="false" import="true" type="upgrade">
@@ -42066,7 +42074,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (20)" id="91af-c21f-0f9e-934a" collective="false" hidden="false" import="true" targetId="0f65-b8db-1524-90e3" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Restore Life" id="83e8-4e74-33b7-0036" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
+                        <infoLink name="Scroll&lt; Destroy Undead" id="83e8-4e74-33b7-0036" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Shield" id="344e-c7fe-b600-e371" collective="false" hidden="false" import="true" type="upgrade">
@@ -42294,7 +42302,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="aac9-6f5b-8005-ea11" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Monstrous Form" id="498e-9d45-f765-6f6e" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
+                        <infoLink name="Scroll&lt; Blink" id="498e-9d45-f765-6f6e" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Teleport" id="17c0-ac39-3835-1e83" collective="false" hidden="false" import="true" type="upgrade">
@@ -42668,7 +42676,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="4763-317c-fff5-366b" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Monstrous Form" id="8ecc-f0bc-341e-70a5" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
+                        <infoLink name="Scroll&lt; Blink" id="8ecc-f0bc-341e-70a5" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Teleport" id="c294-56f5-c8d1-66dd" collective="false" hidden="false" import="true" type="upgrade">
@@ -42802,7 +42810,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (20)" id="7080-62ad-70c3-d888" collective="false" hidden="false" import="true" targetId="0f65-b8db-1524-90e3" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Restore Life" id="223f-0d6d-5bea-6e72" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
+                        <infoLink name="Scroll&lt; Destroy Undead" id="223f-0d6d-5bea-6e72" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Shield" id="b872-c6bc-1035-cbb4" collective="false" hidden="false" import="true" type="upgrade">
@@ -43138,7 +43146,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="96ae-9dbe-7fbf-74a2" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Death" id="b4b2-2c19-88f9-fbbc" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
+                        <infoLink name="Scroll&lt; Animate Skull" id="b4b2-2c19-88f9-fbbc" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Spell Eater" id="079d-a918-3714-8df5" collective="false" hidden="false" import="true" type="upgrade">
@@ -43229,7 +43237,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="c479-ebca-936d-c858" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Forget Spell" id="413a-d8e1-8399-28cf" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
+                        <infoLink name="Scroll&lt; Mind Lock" id="413a-d8e1-8399-28cf" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Mind Control" id="d117-c576-763a-2dbd" collective="false" hidden="false" import="true" type="upgrade">
@@ -43257,7 +43265,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="b199-f00f-0867-0c0f" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Invisible" id="241b-7389-be0d-2839" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
+                        <infoLink name="Scroll&lt; Suggestion" id="241b-7389-be0d-2839" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Reveal Secret" id="8564-3a74-a3aa-952f" collective="false" hidden="false" import="true" type="upgrade">
@@ -43285,7 +43293,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (10)" id="591b-fc25-6657-328d" collective="false" hidden="false" import="true" targetId="6ef4-b403-0861-cac6" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Will Power" id="82c5-e76f-f8de-22d7" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
+                        <infoLink name="Scroll&lt; True Sight" id="82c5-e76f-f8de-22d7" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Wizard Eye" id="d65f-ae68-5f62-63a2" collective="false" hidden="false" import="true" type="upgrade">
@@ -43579,7 +43587,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                     <entryLink name="Improve Spell Casting (12)" id="d09b-8d86-3f52-ab57" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                   </entryLinks>
                   <infoLinks>
-                    <infoLink name="Scroll&lt; Create Grimoire" id="dfb6-7276-2613-e0ad" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
+                    <infoLink name="Scroll&lt; Bridge" id="dfb6-7276-2613-e0ad" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
                   </infoLinks>
                 </selectionEntry>
                 <selectionEntry name="Draining Word" id="5a0a-4b26-7856-c7c4" collective="false" hidden="false" import="true" type="upgrade">
@@ -43711,7 +43719,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="aa6e-6cb9-3acd-ec72" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Create Grimoire" id="17f6-c7eb-1d8b-9790" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
+                        <infoLink name="Scroll&lt; Bridge" id="17f6-c7eb-1d8b-9790" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Draining Word" id="dc82-5816-7cbb-06ce" collective="false" hidden="false" import="true" type="upgrade">
@@ -43845,7 +43853,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="bf3a-1456-651b-fb03" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Forget Spell" id="ead1-c8f2-0e32-3624" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
+                        <infoLink name="Scroll&lt; Mind Lock" id="ead1-c8f2-0e32-3624" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Mind Control" id="8879-d826-6a01-f745" collective="false" hidden="false" import="true" type="upgrade">
@@ -43873,7 +43881,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="8abe-5441-c39c-5844" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Invisible" id="62ab-ddbe-3aef-2aa2" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
+                        <infoLink name="Scroll&lt; Suggestion" id="62ab-ddbe-3aef-2aa2" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Reveal Secret" id="e003-28f6-631b-6519" collective="false" hidden="false" import="true" type="upgrade">
@@ -43901,7 +43909,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (10)" id="3278-3dc7-0787-0a9b" collective="false" hidden="false" import="true" targetId="6ef4-b403-0861-cac6" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Will Power" id="23ab-4637-18a6-9ded" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
+                        <infoLink name="Scroll&lt; True Sight" id="23ab-4637-18a6-9ded" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Wizard Eye" id="c460-c3a6-98c6-6d0a" collective="false" hidden="false" import="true" type="upgrade">
@@ -44021,7 +44029,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (20)" id="7ba1-e3e1-d422-f28e" collective="false" hidden="false" import="true" targetId="0f65-b8db-1524-90e3" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Restore Life" id="8ba8-91d1-597a-3d15" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
+                        <infoLink name="Scroll&lt; Destroy Undead" id="8ba8-91d1-597a-3d15" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Shield" id="d9a8-5ddd-2a38-c4b7" collective="false" hidden="false" import="true" type="upgrade">
@@ -44357,7 +44365,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="f47b-f63c-93d1-7595" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Death" id="9efc-4be7-188e-75fb" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
+                        <infoLink name="Scroll&lt; Animate Skull" id="9efc-4be7-188e-75fb" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Spell Eater" id="ad2d-3e36-9215-6991" collective="false" hidden="false" import="true" type="upgrade">
@@ -44854,7 +44862,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                     <entryLink name="Improve Spell Casting (8)" id="75a8-8ffb-24e3-6dae" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                   </entryLinks>
                   <infoLinks>
-                    <infoLink name="Scroll&lt; Monstrous Form" id="cbb9-1a71-897e-1878" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
+                    <infoLink name="Scroll&lt; Blink" id="cbb9-1a71-897e-1878" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
                   </infoLinks>
                 </selectionEntry>
                 <selectionEntry name="Teleport" id="ce58-61c4-7c0b-ff9c" collective="false" hidden="false" import="true" type="upgrade">
@@ -45106,7 +45114,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="119e-253f-1832-222c" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Monstrous Form" id="2a83-fb69-6ca5-7be9" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
+                        <infoLink name="Scroll&lt; Blink" id="2a83-fb69-6ca5-7be9" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Teleport" id="e711-9e58-55d9-c5eb" collective="false" hidden="false" import="true" type="upgrade">
@@ -45240,7 +45248,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (20)" id="6cb4-40e2-90c5-9be6" collective="false" hidden="false" import="true" targetId="0f65-b8db-1524-90e3" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Restore Life" id="5c75-5b22-1e80-9e9b" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
+                        <infoLink name="Scroll&lt; Destroy Undead" id="5c75-5b22-1e80-9e9b" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Shield" id="92c4-0b20-f4d7-a142" collective="false" hidden="false" import="true" type="upgrade">
@@ -45576,7 +45584,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="675d-548f-614f-483d" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Death" id="1af7-f6fa-8de9-b2e5" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
+                        <infoLink name="Scroll&lt; Animate Skull" id="1af7-f6fa-8de9-b2e5" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Spell Eater" id="b762-b263-fc5e-0ba9" collective="false" hidden="false" import="true" type="upgrade">
@@ -45653,7 +45661,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="ceab-6edf-4150-45bd" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Create Grimoire" id="deb5-64f5-f9ac-4f67" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
+                        <infoLink name="Scroll&lt; Bridge" id="deb5-64f5-f9ac-4f67" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Draining Word" id="bbb0-58bf-28ee-9acd" collective="false" hidden="false" import="true" type="upgrade">
@@ -46031,7 +46039,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                     <entryLink name="Improve Spell Casting (12)" id="a9d8-77a3-018e-f9f1" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                   </entryLinks>
                   <infoLinks>
-                    <infoLink name="Scroll&lt; Forget Spell" id="8b8f-87b2-6304-5383" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
+                    <infoLink name="Scroll&lt; Mind Lock" id="8b8f-87b2-6304-5383" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
                   </infoLinks>
                 </selectionEntry>
                 <selectionEntry name="Mind Control" id="37d5-a6e5-0006-b75e" collective="false" hidden="false" import="true" type="upgrade">
@@ -46059,7 +46067,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                     <entryLink name="Improve Spell Casting (8)" id="09b0-8187-3bdf-56d2" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                   </entryLinks>
                   <infoLinks>
-                    <infoLink name="Scroll&lt; Reveal Invisible" id="29e5-6104-92a4-cb4e" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
+                    <infoLink name="Scroll&lt; Suggestion" id="29e5-6104-92a4-cb4e" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
                   </infoLinks>
                 </selectionEntry>
                 <selectionEntry name="Reveal Secret" id="6fad-1662-2b55-f93f" collective="false" hidden="false" import="true" type="upgrade">
@@ -46087,7 +46095,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                     <entryLink name="Improve Spell Casting (10)" id="76e7-3963-3408-93d2" collective="false" hidden="false" import="true" targetId="6ef4-b403-0861-cac6" type="selectionEntry"/>
                   </entryLinks>
                   <infoLinks>
-                    <infoLink name="Scroll&lt; Will Power" id="ea6b-49bd-1035-fe56" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
+                    <infoLink name="Scroll&lt; True Sight" id="ea6b-49bd-1035-fe56" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
                   </infoLinks>
                 </selectionEntry>
                 <selectionEntry name="Wizard Eye" id="c545-b652-c9fc-260e" collective="false" hidden="false" import="true" type="upgrade">
@@ -46204,7 +46212,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="c8e9-1241-1404-9d09" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Monstrous Form" id="19c7-e4b5-9274-e120" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
+                        <infoLink name="Scroll&lt; Blink" id="19c7-e4b5-9274-e120" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Teleport" id="ee25-ab50-f8f5-4bb6" collective="false" hidden="false" import="true" type="upgrade">
@@ -46267,7 +46275,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="1ea5-fbdb-7fb1-5387" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Create Grimoire" id="cb8d-fdb5-9deb-2ef9" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
+                        <infoLink name="Scroll&lt; Bridge" id="cb8d-fdb5-9deb-2ef9" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Draining Word" id="a5c7-b35e-d6c1-8190" collective="false" hidden="false" import="true" type="upgrade">
@@ -46400,7 +46408,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="0f44-1a9e-021a-ed6b" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Forget Spell" id="41b4-69d8-8dec-85b0" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
+                        <infoLink name="Scroll&lt; Mind Lock" id="41b4-69d8-8dec-85b0" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Mind Control" id="ece6-ba7e-44a7-e5ca" collective="false" hidden="false" import="true" type="upgrade">
@@ -46428,7 +46436,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="2ed8-d6e6-4590-56d9" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Invisible" id="3956-cd6e-91b7-b220" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
+                        <infoLink name="Scroll&lt; Suggestion" id="3956-cd6e-91b7-b220" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Reveal Secret" id="b241-eba5-f346-f06f" collective="false" hidden="false" import="true" type="upgrade">
@@ -46456,7 +46464,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (10)" id="6fd2-4b39-ea0d-bd4a" collective="false" hidden="false" import="true" targetId="6ef4-b403-0861-cac6" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Will Power" id="a69f-6dff-e9aa-0c85" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
+                        <infoLink name="Scroll&lt; True Sight" id="a69f-6dff-e9aa-0c85" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Wizard Eye" id="7f8f-1437-aaab-5ed6" collective="false" hidden="false" import="true" type="upgrade">
@@ -47153,7 +47161,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="8d0b-07a3-b8cb-3907" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Death" id="a034-c487-af13-1f83" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
+                        <infoLink name="Scroll&lt; Animate Skull" id="a034-c487-af13-1f83" hidden="false" targetId="b987-30da-f4c6-508b" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Spell Eater" id="7b0b-30b9-6db3-6235" collective="false" hidden="false" import="true" type="upgrade">
@@ -47303,7 +47311,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                     <entryLink name="Improve Spell Casting (20)" id="504c-43bd-2478-0319" collective="false" hidden="false" import="true" targetId="0f65-b8db-1524-90e3" type="selectionEntry"/>
                   </entryLinks>
                   <infoLinks>
-                    <infoLink name="Scroll&lt; Restore Life" id="2d65-7528-07b7-27d4" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
+                    <infoLink name="Scroll&lt; Destroy Undead" id="2d65-7528-07b7-27d4" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
                   </infoLinks>
                 </selectionEntry>
                 <selectionEntry name="Shield" id="3e9d-67d9-6117-5c0d" collective="false" hidden="false" import="true" type="upgrade">
@@ -47405,7 +47413,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                     <entryLink name="Improve Spell Casting (12)" id="9f2d-eec7-b15a-3b07" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                   </entryLinks>
                   <infoLinks>
-                    <infoLink name="4&lt; Reveal Death" id="9bf7-e349-f381-8e73" hidden="false" targetId="70c3-6e37-e6d8-67f0" type="profile"/>
+                    <infoLink name="4&lt; Animate Skull" id="9bf7-e349-f381-8e73" hidden="false" targetId="70c3-6e37-e6d8-67f0" type="profile"/>
                   </infoLinks>
                 </selectionEntry>
                 <selectionEntry name="Spell Eater" id="dd46-47c1-b515-d7b1" collective="false" hidden="false" import="true" type="upgrade">
@@ -48145,7 +48153,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="f790-d663-9b53-2599" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Monstrous Form" id="8df2-b8dd-0940-9bd8" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
+                        <infoLink name="Scroll&lt; Blink" id="8df2-b8dd-0940-9bd8" hidden="false" targetId="c235-9fee-9cf6-608e" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Teleport" id="580c-1e39-aa10-fe97" collective="false" hidden="false" import="true" type="upgrade">
@@ -48208,7 +48216,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="38dd-8e40-6a4a-3061" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Create Grimoire" id="c9c5-c017-c43d-6560" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
+                        <infoLink name="Scroll&lt; Bridge" id="c9c5-c017-c43d-6560" hidden="false" targetId="8c3f-2f22-d61d-7635" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Draining Word" id="e32d-6e78-7523-1f1f" collective="false" hidden="false" import="true" type="upgrade">
@@ -48341,7 +48349,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (12)" id="8ab9-df00-ab38-125f" collective="false" hidden="false" import="true" targetId="789f-c8da-a5af-163e" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Forget Spell" id="7993-3915-f990-f5a8" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
+                        <infoLink name="Scroll&lt; Mind Lock" id="7993-3915-f990-f5a8" hidden="false" targetId="bdc7-1325-347e-ece5" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Mind Control" id="a907-f19d-d593-470c" collective="false" hidden="false" import="true" type="upgrade">
@@ -48369,7 +48377,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (8)" id="bdc1-8e32-586d-2cd5" collective="false" hidden="false" import="true" targetId="49b7-39d2-4455-e053" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Reveal Invisible" id="d4a8-31ae-cef3-d5ab" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
+                        <infoLink name="Scroll&lt; Suggestion" id="d4a8-31ae-cef3-d5ab" hidden="false" targetId="0f21-1b85-8d9a-a24c" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Reveal Secret" id="34a2-e2d3-a3d1-9935" collective="false" hidden="false" import="true" type="upgrade">
@@ -48397,7 +48405,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (10)" id="5ac8-1064-ffdc-5df9" collective="false" hidden="false" import="true" targetId="6ef4-b403-0861-cac6" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Will Power" id="1089-1e51-3fb9-975c" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
+                        <infoLink name="Scroll&lt; True Sight" id="1089-1e51-3fb9-975c" hidden="false" targetId="04e5-b0b9-0c3c-cad3" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Wizard Eye" id="61f1-de81-9733-16e7" collective="false" hidden="false" import="true" type="upgrade">
@@ -48520,7 +48528,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
                         <entryLink name="Improve Spell Casting (20)" id="58b2-bb6c-0854-59d7" collective="false" hidden="false" import="true" targetId="0f65-b8db-1524-90e3" type="selectionEntry"/>
                       </entryLinks>
                       <infoLinks>
-                        <infoLink name="Scroll&lt; Restore Life" id="be53-8db7-fa97-36ad" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
+                        <infoLink name="Scroll&lt; Destroy Undead" id="be53-8db7-fa97-36ad" hidden="false" targetId="9afd-4a73-d5a1-9b81" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
                     <selectionEntry name="Shield" id="e682-84ef-f851-ca98" collective="false" hidden="false" import="true" type="upgrade">
@@ -49954,11 +49962,11 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Blink&quot;" id="a80e-115e-1ffa-68ce" collective="false" hidden="false" import="true">
               <entryLinks>
-                <entryLink name="0G 3 &gt; Learnt &quot;Monstrous Form&quot;" id="d781-34fb-90fe-578c" collective="false" hidden="false" import="true" targetId="31bd-b6dd-1e80-f3e4" type="selectionEntry"/>
-                <entryLink name="0G 3 &gt; Buy &quot;Monstrous Form&quot;" id="bbb2-8623-a9a8-5094" collective="false" hidden="false" import="true" targetId="e5d7-102c-1ad7-d6bb" type="selectionEntry"/>
-                <entryLink name="0G 3 &gt; Lost &quot;Monstrous Form&quot;" id="cd7a-7b37-78bb-e5a0" collective="false" hidden="false" import="true" targetId="6fcd-d4e0-5f63-6e8a" type="selectionEntry"/>
-                <entryLink name="0G 3 &gt; Obtained &quot;Monstrous Form&quot;" id="8515-f8f5-02e1-b3c1" collective="false" hidden="false" import="true" targetId="426b-0ca1-6a66-0382" type="selectionEntry"/>
-                <entryLink name="0G 3 &gt; Sell &quot;Monstrous Form&quot;" id="5a4e-9fd4-95bb-98df" collective="false" hidden="false" import="true" targetId="70bd-ac90-4469-087b" type="selectionEntry"/>
+                <entryLink name="0G 3 &gt; Learnt &quot;Blink&quot;" id="d781-34fb-90fe-578c" collective="false" hidden="false" import="true" targetId="31bd-b6dd-1e80-f3e4" type="selectionEntry"/>
+                <entryLink name="0G 3 &gt; Buy &quot;Blink&quot;" id="bbb2-8623-a9a8-5094" collective="false" hidden="false" import="true" targetId="e5d7-102c-1ad7-d6bb" type="selectionEntry"/>
+                <entryLink name="0G 3 &gt; Lost &quot;Blink&quot;" id="cd7a-7b37-78bb-e5a0" collective="false" hidden="false" import="true" targetId="6fcd-d4e0-5f63-6e8a" type="selectionEntry"/>
+                <entryLink name="0G 3 &gt; Obtained &quot;Blink&quot;" id="8515-f8f5-02e1-b3c1" collective="false" hidden="false" import="true" targetId="426b-0ca1-6a66-0382" type="selectionEntry"/>
+                <entryLink name="0G 3 &gt; Sell &quot;Blink&quot;" id="5a4e-9fd4-95bb-98df" collective="false" hidden="false" import="true" targetId="70bd-ac90-4469-087b" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Teleport&quot;" id="3c9a-923e-50bc-e0c3" collective="false" hidden="false" import="true">
@@ -50021,11 +50029,11 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Animate Skull&quot;" id="fc44-e784-820c-b53d" collective="false" hidden="false" import="true">
               <entryLinks>
-                <entryLink name="0G 4 &gt; Buy &quot;Reveal Death&quot;" id="6eae-ff78-699e-960e" collective="false" hidden="false" import="true" targetId="4329-71ea-657a-3b95" type="selectionEntry"/>
-                <entryLink name="0G 4 &gt; Learnt &quot;Reveal Death&quot;" id="562a-7c33-0a5c-14d6" collective="false" hidden="false" import="true" targetId="f99c-43f7-af24-798c" type="selectionEntry"/>
-                <entryLink name="0G 4 &gt; Lost &quot;Reveal Death&quot;" id="47b0-6523-52ab-c933" collective="false" hidden="false" import="true" targetId="4269-4646-1695-4a6b" type="selectionEntry"/>
-                <entryLink name="0G 4 &gt; Obtained &quot;Reveal Death&quot;" id="a66d-c1d2-2789-4358" collective="false" hidden="false" import="true" targetId="f1f5-25d5-5f1f-9456" type="selectionEntry"/>
-                <entryLink name="0G 4 &gt; Sell &quot;Reveal Death&quot;" id="3bd9-a1e6-0ada-b202" collective="false" hidden="false" import="true" targetId="42d8-b4b8-ac27-202a" type="selectionEntry"/>
+                <entryLink name="0G 4 &gt; Buy &quot;Animate Skull&quot;" id="6eae-ff78-699e-960e" collective="false" hidden="false" import="true" targetId="4329-71ea-657a-3b95" type="selectionEntry"/>
+                <entryLink name="0G 4 &gt; Learnt &quot;Animate Skull&quot;" id="562a-7c33-0a5c-14d6" collective="false" hidden="false" import="true" targetId="f99c-43f7-af24-798c" type="selectionEntry"/>
+                <entryLink name="0G 4 &gt; Lost &quot;Animate Skull&quot;" id="47b0-6523-52ab-c933" collective="false" hidden="false" import="true" targetId="4269-4646-1695-4a6b" type="selectionEntry"/>
+                <entryLink name="0G 4 &gt; Obtained &quot;Animate Skull&quot;" id="a66d-c1d2-2789-4358" collective="false" hidden="false" import="true" targetId="f1f5-25d5-5f1f-9456" type="selectionEntry"/>
+                <entryLink name="0G 4 &gt; Sell &quot;Animate Skull&quot;" id="3bd9-a1e6-0ada-b202" collective="false" hidden="false" import="true" targetId="42d8-b4b8-ac27-202a" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Spell Eater&quot;" id="5188-902f-a694-91a9" collective="false" hidden="false" import="true">
@@ -50191,11 +50199,11 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Destroy Undead&quot;" id="7339-d1bc-3877-1b05" collective="false" hidden="false" import="true">
               <entryLinks>
-                <entryLink name="0G 8 &gt; Buy &quot;Restore Life&quot;" id="fbe3-c31a-1c8f-af92" collective="false" hidden="false" import="true" targetId="042d-b166-5102-f0e6" type="selectionEntry"/>
-                <entryLink name="0G 8 &gt; Learnt &quot;Restore Life&quot;" id="555e-98a2-f76f-d04f" collective="false" hidden="false" import="true" targetId="d361-4ca5-0030-266f" type="selectionEntry"/>
-                <entryLink name="0G 8 &gt; Lost &quot;Restore Life&quot;" id="b313-1283-bf62-df03" collective="false" hidden="false" import="true" targetId="ca2b-520a-fede-a8ba" type="selectionEntry"/>
-                <entryLink name="0G 8 &gt; Obtained &quot;Restore Life&quot;" id="965a-ca73-725e-8f63" collective="false" hidden="false" import="true" targetId="7678-2d53-bfae-085b" type="selectionEntry"/>
-                <entryLink name="0G 8 &gt; Sell &quot;Restore Life&quot;" id="7a4d-87d9-c94e-64d0" collective="false" hidden="false" import="true" targetId="3b1c-6188-1323-4c0f" type="selectionEntry"/>
+                <entryLink name="0G 8 &gt; Buy &quot;Destroy Undead&quot;" id="fbe3-c31a-1c8f-af92" collective="false" hidden="false" import="true" targetId="042d-b166-5102-f0e6" type="selectionEntry"/>
+                <entryLink name="0G 8 &gt; Learnt &quot;Destroy Undead&quot;" id="555e-98a2-f76f-d04f" collective="false" hidden="false" import="true" targetId="d361-4ca5-0030-266f" type="selectionEntry"/>
+                <entryLink name="0G 8 &gt; Lost &quot;Destroy Undead&quot;" id="b313-1283-bf62-df03" collective="false" hidden="false" import="true" targetId="ca2b-520a-fede-a8ba" type="selectionEntry"/>
+                <entryLink name="0G 8 &gt; Obtained &quot;Destroy Undead&quot;" id="965a-ca73-725e-8f63" collective="false" hidden="false" import="true" targetId="7678-2d53-bfae-085b" type="selectionEntry"/>
+                <entryLink name="0G 8 &gt; Sell &quot;Destroy Undead&quot;" id="7a4d-87d9-c94e-64d0" collective="false" hidden="false" import="true" targetId="3b1c-6188-1323-4c0f" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -50213,11 +50221,11 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Bridge&quot;" id="aa87-a462-95cd-60d2" collective="false" hidden="false" import="true">
               <entryLinks>
-                <entryLink name="0G 5 &gt; Buy &quot;Create Grimoire&quot;" id="8fa3-5ad9-0bb6-aa20" collective="false" hidden="false" import="true" targetId="6bb1-98d8-50bb-e97e" type="selectionEntry"/>
-                <entryLink name="0G 5 &gt; Learnt &quot;Create Grimoire&quot;" id="2e38-63b9-9461-62b5" collective="false" hidden="false" import="true" targetId="6a98-57ce-db96-0cda" type="selectionEntry"/>
-                <entryLink name="0G 5 &gt; Lost &quot;Create Grimoire&quot;" id="5a71-681b-60a7-d3e6" collective="false" hidden="false" import="true" targetId="d268-6778-00ac-1842" type="selectionEntry"/>
-                <entryLink name="0G 5 &gt; Obtained &quot;Create Grimoire&quot;" id="46d7-8154-8f96-3684" collective="false" hidden="false" import="true" targetId="8400-1bb2-e990-7cd3" type="selectionEntry"/>
-                <entryLink name="0G 5 &gt; Sell &quot;Create Grimoire&quot;" id="0744-10a5-76e7-fa52" collective="false" hidden="false" import="true" targetId="fd52-6365-3568-f90e" type="selectionEntry"/>
+                <entryLink name="0G 5 &gt; Buy &quot;Bridge&quot;" id="8fa3-5ad9-0bb6-aa20" collective="false" hidden="false" import="true" targetId="6bb1-98d8-50bb-e97e" type="selectionEntry"/>
+                <entryLink name="0G 5 &gt; Learnt &quot;Bridge&quot;" id="2e38-63b9-9461-62b5" collective="false" hidden="false" import="true" targetId="6a98-57ce-db96-0cda" type="selectionEntry"/>
+                <entryLink name="0G 5 &gt; Lost &quot;Bridge&quot;" id="5a71-681b-60a7-d3e6" collective="false" hidden="false" import="true" targetId="d268-6778-00ac-1842" type="selectionEntry"/>
+                <entryLink name="0G 5 &gt; Obtained &quot;Bridge&quot;" id="46d7-8154-8f96-3684" collective="false" hidden="false" import="true" targetId="8400-1bb2-e990-7cd3" type="selectionEntry"/>
+                <entryLink name="0G 5 &gt; Sell &quot;Bridge&quot;" id="0744-10a5-76e7-fa52" collective="false" hidden="false" import="true" targetId="fd52-6365-3568-f90e" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Draining Word&quot;" id="c265-2344-9bda-9521" collective="false" hidden="false" import="true">
@@ -50298,11 +50306,11 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Mind Lock&quot;" id="2ddf-c005-10c6-c53e" collective="false" hidden="false" import="true">
               <entryLinks>
-                <entryLink name="0G 6 &gt; Buy &quot;Forget Spell&quot;" id="d4a0-b66e-1253-e6ab" collective="false" hidden="false" import="true" targetId="bcf0-64d5-c339-14a6" type="selectionEntry"/>
-                <entryLink name="0G 6 &gt; Learnt &quot;Forget Spell&quot;" id="532d-3b20-4379-05e8" collective="false" hidden="false" import="true" targetId="e473-e2e2-665d-0781" type="selectionEntry"/>
-                <entryLink name="0G 6 &gt; Lost &quot;Forget Spell&quot;" id="d052-4693-c5cb-7aa2" collective="false" hidden="false" import="true" targetId="9f91-a56f-e9e0-57bd" type="selectionEntry"/>
-                <entryLink name="0G 6 &gt; Obtained &quot;Forget Spell&quot;" id="57e8-bd08-51a2-4bea" collective="false" hidden="false" import="true" targetId="09dd-fc67-3968-921f" type="selectionEntry"/>
-                <entryLink name="0G 6 &gt; Sell &quot;Forget Spell&quot;" id="92c0-f9ae-2028-e6f2" collective="false" hidden="false" import="true" targetId="a4ac-b2d8-09f1-fe8e" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Buy &quot;Mind Lock&quot;" id="d4a0-b66e-1253-e6ab" collective="false" hidden="false" import="true" targetId="bcf0-64d5-c339-14a6" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Learnt &quot;Mind Lock&quot;" id="532d-3b20-4379-05e8" collective="false" hidden="false" import="true" targetId="e473-e2e2-665d-0781" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Lost &quot;Mind Lock&quot;" id="d052-4693-c5cb-7aa2" collective="false" hidden="false" import="true" targetId="9f91-a56f-e9e0-57bd" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Obtained &quot;Mind Lock&quot;" id="57e8-bd08-51a2-4bea" collective="false" hidden="false" import="true" targetId="09dd-fc67-3968-921f" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Sell &quot;Mind Lock&quot;" id="92c0-f9ae-2028-e6f2" collective="false" hidden="false" import="true" targetId="a4ac-b2d8-09f1-fe8e" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Mind Control&quot;" id="e3a8-a582-d327-5a0f" collective="false" hidden="false" import="true">
@@ -50316,11 +50324,11 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Suggestion&quot;" id="b577-48d5-af8a-8402" collective="false" hidden="false" import="true">
               <entryLinks>
-                <entryLink name="0G 6 &gt; Buy &quot;Reveal Invisible&quot;" id="05ef-4587-d65c-3595" collective="false" hidden="false" import="true" targetId="a7aa-c776-ddc4-e98f" type="selectionEntry"/>
-                <entryLink name="0G 6 &gt; Learnt &quot;Reveal Invisible&quot;" id="7140-5797-c46b-81e0" collective="false" hidden="false" import="true" targetId="b3a1-fba7-47fe-d87f" type="selectionEntry"/>
-                <entryLink name="0G 6 &gt; Lost &quot;Reveal Invisible&quot;" id="74ab-11d5-ce1a-8a1e" collective="false" hidden="false" import="true" targetId="91e5-3f1e-2a7c-636f" type="selectionEntry"/>
-                <entryLink name="0G 6 &gt; Obtained &quot;Reveal Invisible&quot;" id="911e-5ba3-b2e5-1ee2" collective="false" hidden="false" import="true" targetId="acf7-e68e-cae4-b65f" type="selectionEntry"/>
-                <entryLink name="0G 6 &gt; Sell &quot;Reveal Invisible&quot;" id="1465-f8ae-4c12-9f32" collective="false" hidden="false" import="true" targetId="c649-6e6c-66cd-fd9f" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Buy &quot;Suggestion&quot;" id="05ef-4587-d65c-3595" collective="false" hidden="false" import="true" targetId="a7aa-c776-ddc4-e98f" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Learnt &quot;Suggestion&quot;" id="7140-5797-c46b-81e0" collective="false" hidden="false" import="true" targetId="b3a1-fba7-47fe-d87f" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Lost &quot;Suggestion&quot;" id="74ab-11d5-ce1a-8a1e" collective="false" hidden="false" import="true" targetId="91e5-3f1e-2a7c-636f" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Obtained &quot;Suggestion&quot;" id="911e-5ba3-b2e5-1ee2" collective="false" hidden="false" import="true" targetId="acf7-e68e-cae4-b65f" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Sell &quot;Suggestion&quot;" id="1465-f8ae-4c12-9f32" collective="false" hidden="false" import="true" targetId="c649-6e6c-66cd-fd9f" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Reveal Secret&quot;" id="1e00-0fb5-d6e4-f23a" collective="false" hidden="false" import="true">
@@ -50334,11 +50342,11 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;True Sight&quot;" id="d4fa-9978-6cb3-fdde" collective="false" hidden="false" import="true">
               <entryLinks>
-                <entryLink name="0G 6 &gt; Buy &quot;Will Power&quot;" id="5c88-d86f-8aac-c1a1" collective="false" hidden="false" import="true" targetId="6689-fee1-da04-d6fa" type="selectionEntry"/>
-                <entryLink name="0G 6 &gt; Learnt &quot;Will Power&quot;" id="a908-db3e-86d4-eb5e" collective="false" hidden="false" import="true" targetId="79f4-c02b-6b23-def8" type="selectionEntry"/>
-                <entryLink name="0G 6 &gt; Lost &quot;Will Power&quot;" id="66c6-cf27-758e-6bc4" collective="false" hidden="false" import="true" targetId="1989-3ce2-29bd-edb8" type="selectionEntry"/>
-                <entryLink name="0G 6 &gt; Obtained &quot;Will Power&quot;" id="fc3f-c66e-58d9-4726" collective="false" hidden="false" import="true" targetId="30a8-75ef-901c-fd78" type="selectionEntry"/>
-                <entryLink name="0G 6 &gt; Sell &quot;Will Power&quot;" id="74eb-1533-7bda-a017" collective="false" hidden="false" import="true" targetId="748d-e21e-9ebb-0920" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Buy &quot;True Sight&quot;" id="5c88-d86f-8aac-c1a1" collective="false" hidden="false" import="true" targetId="6689-fee1-da04-d6fa" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Learnt &quot;True Sight&quot;" id="a908-db3e-86d4-eb5e" collective="false" hidden="false" import="true" targetId="79f4-c02b-6b23-def8" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Lost &quot;True Sight&quot;" id="66c6-cf27-758e-6bc4" collective="false" hidden="false" import="true" targetId="1989-3ce2-29bd-edb8" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Obtained &quot;True Sight&quot;" id="fc3f-c66e-58d9-4726" collective="false" hidden="false" import="true" targetId="30a8-75ef-901c-fd78" type="selectionEntry"/>
+                <entryLink name="0G 6 &gt; Sell &quot;True Sight&quot;" id="74eb-1533-7bda-a017" collective="false" hidden="false" import="true" targetId="748d-e21e-9ebb-0920" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Wizard Eye&quot;" id="0915-5bb3-e73d-3628" collective="false" hidden="false" import="true">
@@ -51073,12 +51081,12 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Blink&quot;" id="62d0-87de-7dc1-972a" collective="false" hidden="false" import="true">
               <entryLinks>
-                <entryLink name="S-Used &quot;Monstrous Form&quot;" id="f53b-2e99-cead-f6f1" collective="false" hidden="false" import="true" targetId="21cf-c8a5-ef4a-3010" type="selectionEntry"/>
-                <entryLink name="S-Sell &quot;Monstrous Form&quot;" id="c20e-7358-7916-7987" collective="false" hidden="false" import="true" targetId="dead-4f0e-0008-5ca6" type="selectionEntry"/>
-                <entryLink name="S-Obtained &quot;Monstrous Form&quot;" id="1a74-8a2c-1311-580a" collective="false" hidden="false" import="true" targetId="d618-30dc-a6ef-8b78" type="selectionEntry"/>
-                <entryLink name="S-Lost &quot;Monstrous Form&quot;" id="0473-ed10-b077-0948" collective="false" hidden="false" import="true" targetId="c115-b2ed-b5ec-a7bb" type="selectionEntry"/>
-                <entryLink name="S-Buy &quot;Monstrous Form&quot;" id="f33a-87ea-d6e5-c9fa" collective="false" hidden="false" import="true" targetId="65a5-3bdc-67d7-7e8b" type="selectionEntry"/>
-                <entryLink name="Scroll qty &quot;Monstrous Form&quot;" id="96ed-36c9-68b7-1d0d" collective="false" hidden="false" import="true" targetId="e383-b667-4117-5ab8" type="selectionEntry"/>
+                <entryLink name="S-Used &quot;Blink&quot;" id="f53b-2e99-cead-f6f1" collective="false" hidden="false" import="true" targetId="21cf-c8a5-ef4a-3010" type="selectionEntry"/>
+                <entryLink name="S-Sell &quot;Blink&quot;" id="c20e-7358-7916-7987" collective="false" hidden="false" import="true" targetId="dead-4f0e-0008-5ca6" type="selectionEntry"/>
+                <entryLink name="S-Obtained &quot;Blink&quot;" id="1a74-8a2c-1311-580a" collective="false" hidden="false" import="true" targetId="d618-30dc-a6ef-8b78" type="selectionEntry"/>
+                <entryLink name="S-Lost &quot;Blink&quot;" id="0473-ed10-b077-0948" collective="false" hidden="false" import="true" targetId="c115-b2ed-b5ec-a7bb" type="selectionEntry"/>
+                <entryLink name="S-Buy &quot;Blink&quot;" id="f33a-87ea-d6e5-c9fa" collective="false" hidden="false" import="true" targetId="65a5-3bdc-67d7-7e8b" type="selectionEntry"/>
+                <entryLink name="Scroll qty &quot;Blink&quot;" id="96ed-36c9-68b7-1d0d" collective="false" hidden="false" import="true" targetId="e383-b667-4117-5ab8" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Teleport&quot;" id="3d3a-1bbd-06b9-c267" collective="false" hidden="false" import="true">
@@ -51150,12 +51158,12 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Animate Skull&quot;" id="a154-1881-d470-312e" collective="false" hidden="false" import="true">
               <entryLinks>
-                <entryLink name="S-Used &quot;Reveal Death&quot;" id="2078-a958-2588-c35c" collective="false" hidden="false" import="true" targetId="b0fb-9b7a-1c84-bbad" type="selectionEntry"/>
-                <entryLink name="S-Sell &quot;Reveal Death&quot;" id="caf0-690b-27dd-5be5" collective="false" hidden="false" import="true" targetId="411c-28eb-faa4-31c1" type="selectionEntry"/>
-                <entryLink name="S-Obtained &quot;Reveal Death&quot;" id="386f-be63-b438-dded" collective="false" hidden="false" import="true" targetId="1382-c472-2d2c-54f1" type="selectionEntry"/>
-                <entryLink name="S-Lost &quot;Reveal Death&quot;" id="99dd-748d-d8d5-0620" collective="false" hidden="false" import="true" targetId="6185-55e4-948c-cb3b" type="selectionEntry"/>
-                <entryLink name="S-Buy &quot;Reveal Death&quot;" id="ce93-08b4-cc32-681f" collective="false" hidden="false" import="true" targetId="b798-d28e-5a09-0578" type="selectionEntry"/>
-                <entryLink name="Scroll qty &quot;Reveal Death&quot;" id="2471-e3a2-5ed7-b8a4" collective="false" hidden="false" import="true" targetId="c23b-62da-e800-7d4b" type="selectionEntry"/>
+                <entryLink name="S-Used &quot;Animate Skull&quot;" id="2078-a958-2588-c35c" collective="false" hidden="false" import="true" targetId="b0fb-9b7a-1c84-bbad" type="selectionEntry"/>
+                <entryLink name="S-Sell &quot;Animate Skull&quot;" id="caf0-690b-27dd-5be5" collective="false" hidden="false" import="true" targetId="411c-28eb-faa4-31c1" type="selectionEntry"/>
+                <entryLink name="S-Obtained &quot;Animate Skull&quot;" id="386f-be63-b438-dded" collective="false" hidden="false" import="true" targetId="1382-c472-2d2c-54f1" type="selectionEntry"/>
+                <entryLink name="S-Lost &quot;Animate Skull&quot;" id="99dd-748d-d8d5-0620" collective="false" hidden="false" import="true" targetId="6185-55e4-948c-cb3b" type="selectionEntry"/>
+                <entryLink name="S-Buy &quot;Animate Skull&quot;" id="ce93-08b4-cc32-681f" collective="false" hidden="false" import="true" targetId="b798-d28e-5a09-0578" type="selectionEntry"/>
+                <entryLink name="Scroll qty &quot;Animate Skull&quot;" id="2471-e3a2-5ed7-b8a4" collective="false" hidden="false" import="true" targetId="c23b-62da-e800-7d4b" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Spell Eater&quot;" id="59ab-24fa-16c6-6197" collective="false" hidden="false" import="true">
@@ -51203,12 +51211,12 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Bridge&quot;" id="59cc-b5c8-b336-7279" collective="false" hidden="false" import="true">
               <entryLinks>
-                <entryLink name="S-Used &quot;Create Grimoire&quot;" id="176f-cf6c-04f0-4afb" collective="false" hidden="false" import="true" targetId="7597-2dbd-c205-9fc0" type="selectionEntry"/>
-                <entryLink name="S-Sell &quot;Create Grimoire&quot;" id="f939-5624-023a-5bff" collective="false" hidden="false" import="true" targetId="a908-6b54-195b-0b4c" type="selectionEntry"/>
-                <entryLink name="S-Obtained &quot;Create Grimoire&quot;" id="21c4-5222-8005-0f8a" collective="false" hidden="false" import="true" targetId="32f3-078d-cbc7-7940" type="selectionEntry"/>
-                <entryLink name="S-Lost &quot;Create Grimoire&quot;" id="b8e3-4425-c108-bae7" collective="false" hidden="false" import="true" targetId="6afe-6925-f2c4-e7a9" type="selectionEntry"/>
-                <entryLink name="S-Buy &quot;Create Grimoire&quot;" id="e080-54c0-f40d-2b80" collective="false" hidden="false" import="true" targetId="3d09-0806-c0a9-5e55" type="selectionEntry"/>
-                <entryLink name="Scroll qty &quot;Create Grimoire&quot;" id="a111-9460-74d9-208b" collective="false" hidden="false" import="true" targetId="e7f8-147a-9986-4677" type="selectionEntry"/>
+                <entryLink name="S-Used &quot;Bridge&quot;" id="176f-cf6c-04f0-4afb" collective="false" hidden="false" import="true" targetId="7597-2dbd-c205-9fc0" type="selectionEntry"/>
+                <entryLink name="S-Sell &quot;Bridge&quot;" id="f939-5624-023a-5bff" collective="false" hidden="false" import="true" targetId="a908-6b54-195b-0b4c" type="selectionEntry"/>
+                <entryLink name="S-Obtained &quot;Bridge&quot;" id="21c4-5222-8005-0f8a" collective="false" hidden="false" import="true" targetId="32f3-078d-cbc7-7940" type="selectionEntry"/>
+                <entryLink name="S-Lost &quot;Bridge&quot;" id="b8e3-4425-c108-bae7" collective="false" hidden="false" import="true" targetId="6afe-6925-f2c4-e7a9" type="selectionEntry"/>
+                <entryLink name="S-Buy &quot;Bridge&quot;" id="e080-54c0-f40d-2b80" collective="false" hidden="false" import="true" targetId="3d09-0806-c0a9-5e55" type="selectionEntry"/>
+                <entryLink name="Scroll qty &quot;Bridge&quot;" id="a111-9460-74d9-208b" collective="false" hidden="false" import="true" targetId="e7f8-147a-9986-4677" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Draining Word&quot;" id="5010-7f04-640c-c015" collective="false" hidden="false" import="true">
@@ -51297,12 +51305,12 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Mind Lock&quot;" id="330c-3871-0a49-9491" collective="false" hidden="false" import="true">
               <entryLinks>
-                <entryLink name="S-Used &quot;Forget Spell&quot;" id="2513-de38-614d-6a9f" collective="false" hidden="false" import="true" targetId="2de7-1871-41ce-73a9" type="selectionEntry"/>
-                <entryLink name="S-Sell &quot;Forget Spell&quot;" id="acd9-392c-5feb-cc8c" collective="false" hidden="false" import="true" targetId="3f42-2f14-ecbb-197c" type="selectionEntry"/>
-                <entryLink name="S-Obtained &quot;Forget Spell&quot;" id="4ffa-5c93-db10-9599" collective="false" hidden="false" import="true" targetId="2bb4-ff48-0218-36b8" type="selectionEntry"/>
-                <entryLink name="S-Lost &quot;Forget Spell&quot;" id="f3be-fe64-6df3-e688" collective="false" hidden="false" import="true" targetId="db53-3bb4-c280-4779" type="selectionEntry"/>
-                <entryLink name="S-Buy &quot;Forget Spell&quot;" id="e53f-6e62-6344-164c" collective="false" hidden="false" import="true" targetId="004d-37ec-b280-7d9c" type="selectionEntry"/>
-                <entryLink name="Scroll qty &quot;Forget Spell&quot;" id="1449-a367-4a9b-04e2" collective="false" hidden="false" import="true" targetId="b73e-6eff-a956-e696" type="selectionEntry"/>
+                <entryLink name="S-Used &quot;Mind Lock&quot;" id="2513-de38-614d-6a9f" collective="false" hidden="false" import="true" targetId="2de7-1871-41ce-73a9" type="selectionEntry"/>
+                <entryLink name="S-Sell &quot;Mind Lock&quot;" id="acd9-392c-5feb-cc8c" collective="false" hidden="false" import="true" targetId="3f42-2f14-ecbb-197c" type="selectionEntry"/>
+                <entryLink name="S-Obtained &quot;Mind Lock&quot;" id="4ffa-5c93-db10-9599" collective="false" hidden="false" import="true" targetId="2bb4-ff48-0218-36b8" type="selectionEntry"/>
+                <entryLink name="S-Lost &quot;Mind Lock&quot;" id="f3be-fe64-6df3-e688" collective="false" hidden="false" import="true" targetId="db53-3bb4-c280-4779" type="selectionEntry"/>
+                <entryLink name="S-Buy &quot;Mind Lock&quot;" id="e53f-6e62-6344-164c" collective="false" hidden="false" import="true" targetId="004d-37ec-b280-7d9c" type="selectionEntry"/>
+                <entryLink name="Scroll qty &quot;Mind Lock&quot;" id="1449-a367-4a9b-04e2" collective="false" hidden="false" import="true" targetId="b73e-6eff-a956-e696" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Mind Control&quot;" id="8069-7b35-bf4f-3c82" collective="false" hidden="false" import="true">
@@ -51317,12 +51325,12 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Suggestion&quot;" id="ae83-7adb-ae32-fa7b" collective="false" hidden="false" import="true">
               <entryLinks>
-                <entryLink name="S-Used &quot;Reveal Invisible&quot;" id="cee1-b52a-5e78-f8b6" collective="false" hidden="false" import="true" targetId="0a2e-d4ad-ee38-b3a2" type="selectionEntry"/>
+                <entryLink name="S-Used &quot;Suggestion&quot;" id="cee1-b52a-5e78-f8b6" collective="false" hidden="false" import="true" targetId="0a2e-d4ad-ee38-b3a2" type="selectionEntry"/>
                 <entryLink name="S-Sell &quot;Reveal Invivsible&quot;" id="306e-830e-8a7a-56e4" collective="false" hidden="false" import="true" targetId="ff36-7df0-b5e3-dc6a" type="selectionEntry"/>
-                <entryLink name="S-Obtained &quot;Reveal Invisible&quot;" id="f6dc-12cd-122c-be2b" collective="false" hidden="false" import="true" targetId="a158-04c5-e824-a15f" type="selectionEntry"/>
-                <entryLink name="S-Lost &quot;Reveal Invisible&quot;" id="b7c2-079c-d3b3-3922" collective="false" hidden="false" import="true" targetId="a62e-0893-038b-ab0c" type="selectionEntry"/>
+                <entryLink name="S-Obtained &quot;Suggestion&quot;" id="f6dc-12cd-122c-be2b" collective="false" hidden="false" import="true" targetId="a158-04c5-e824-a15f" type="selectionEntry"/>
+                <entryLink name="S-Lost &quot;Suggestion&quot;" id="b7c2-079c-d3b3-3922" collective="false" hidden="false" import="true" targetId="a62e-0893-038b-ab0c" type="selectionEntry"/>
                 <entryLink name="S-Buy &quot;Reveal Invisisble&quot;" id="02a0-0990-8c77-f4ff" collective="false" hidden="false" import="true" targetId="8ce6-d7b7-e72d-35d6" type="selectionEntry"/>
-                <entryLink name="Scroll qty &quot;Reveal Invisible&quot;" id="6dcd-ad73-e2bc-2021" collective="false" hidden="false" import="true" targetId="2580-ffe7-4c5b-7ce1" type="selectionEntry"/>
+                <entryLink name="Scroll qty &quot;Suggestion&quot;" id="6dcd-ad73-e2bc-2021" collective="false" hidden="false" import="true" targetId="2580-ffe7-4c5b-7ce1" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Reveal Secret&quot;" id="eafc-be43-c35e-ddb5" collective="false" hidden="false" import="true">
@@ -51337,12 +51345,12 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;True Sight&quot;" id="5a75-20a4-ccee-7177" collective="false" hidden="false" import="true">
               <entryLinks>
-                <entryLink name="S-Used &quot;Will Power&quot;" id="3bcc-79e3-d3a7-028b" collective="false" hidden="false" import="true" targetId="604c-aee2-ff8d-555e" type="selectionEntry"/>
-                <entryLink name="S-Sell &quot;Will Power&quot;" id="fc70-818c-a050-4435" collective="false" hidden="false" import="true" targetId="6de2-1b25-8292-1bc6" type="selectionEntry"/>
-                <entryLink name="S-Obtained &quot;Will Power&quot;" id="ca9e-6aaf-ad9e-25da" collective="false" hidden="false" import="true" targetId="241c-89a2-4654-430c" type="selectionEntry"/>
-                <entryLink name="S-Lost &quot;Will Power&quot;" id="5a9a-fc8b-1447-5f67" collective="false" hidden="false" import="true" targetId="8738-1f6b-056b-a5e8" type="selectionEntry"/>
-                <entryLink name="S-Buy &quot;Will Power&quot;" id="651e-69fd-d152-dad0" collective="false" hidden="false" import="true" targetId="d615-1dbe-7552-15d6" type="selectionEntry"/>
-                <entryLink name="Scroll qty &quot;Will Power&quot;" id="b31b-0db3-623c-421a" collective="false" hidden="false" import="true" targetId="eac7-b8a5-b829-2115" type="selectionEntry"/>
+                <entryLink name="S-Used &quot;True Sight&quot;" id="3bcc-79e3-d3a7-028b" collective="false" hidden="false" import="true" targetId="604c-aee2-ff8d-555e" type="selectionEntry"/>
+                <entryLink name="S-Sell &quot;True Sight&quot;" id="fc70-818c-a050-4435" collective="false" hidden="false" import="true" targetId="6de2-1b25-8292-1bc6" type="selectionEntry"/>
+                <entryLink name="S-Obtained &quot;True Sight&quot;" id="ca9e-6aaf-ad9e-25da" collective="false" hidden="false" import="true" targetId="241c-89a2-4654-430c" type="selectionEntry"/>
+                <entryLink name="S-Lost &quot;True Sight&quot;" id="5a9a-fc8b-1447-5f67" collective="false" hidden="false" import="true" targetId="8738-1f6b-056b-a5e8" type="selectionEntry"/>
+                <entryLink name="S-Buy &quot;True Sight&quot;" id="651e-69fd-d152-dad0" collective="false" hidden="false" import="true" targetId="d615-1dbe-7552-15d6" type="selectionEntry"/>
+                <entryLink name="Scroll qty &quot;True Sight&quot;" id="b31b-0db3-623c-421a" collective="false" hidden="false" import="true" targetId="eac7-b8a5-b829-2115" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Wizard Eye&quot;" id="f841-0ef9-dc4e-5d7d" collective="false" hidden="false" import="true">
@@ -51505,12 +51513,12 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Destroy Undead&quot;" id="2684-7342-58db-1023" collective="false" hidden="false" import="true">
               <entryLinks>
-                <entryLink name="S-Used &quot;Restore Life&quot;" id="818e-f885-4d4c-c753" collective="false" hidden="false" import="true" targetId="5ecd-1875-673d-5f93" type="selectionEntry"/>
-                <entryLink name="S-Sell &quot;Restore Life&quot;" id="6dc0-11da-b69d-ba0f" collective="false" hidden="false" import="true" targetId="922d-1121-38e1-2005" type="selectionEntry"/>
-                <entryLink name="S-Obtained &quot;Restore Life&quot;" id="6144-5876-9d4d-324c" collective="false" hidden="false" import="true" targetId="cf96-8a6a-e9a0-ce68" type="selectionEntry"/>
-                <entryLink name="S-Lost &quot;Restore Life&quot;" id="8861-e649-f30a-c4f9" collective="false" hidden="false" import="true" targetId="9515-ab72-2858-5129" type="selectionEntry"/>
-                <entryLink name="S-Buy &quot;Restore Life&quot;" id="1776-b99a-33db-d6e8" collective="false" hidden="false" import="true" targetId="eff6-2c74-2922-bae2" type="selectionEntry"/>
-                <entryLink name="Scroll qty &quot;Restore Life&quot;" id="5154-94d0-744f-2517" collective="false" hidden="false" import="true" targetId="272c-1034-210e-1eea" type="selectionEntry"/>
+                <entryLink name="S-Used &quot;Destroy Undead&quot;" id="818e-f885-4d4c-c753" collective="false" hidden="false" import="true" targetId="5ecd-1875-673d-5f93" type="selectionEntry"/>
+                <entryLink name="S-Sell &quot;Destroy Undead&quot;" id="6dc0-11da-b69d-ba0f" collective="false" hidden="false" import="true" targetId="922d-1121-38e1-2005" type="selectionEntry"/>
+                <entryLink name="S-Obtained &quot;Destroy Undead&quot;" id="6144-5876-9d4d-324c" collective="false" hidden="false" import="true" targetId="cf96-8a6a-e9a0-ce68" type="selectionEntry"/>
+                <entryLink name="S-Lost &quot;Destroy Undead&quot;" id="8861-e649-f30a-c4f9" collective="false" hidden="false" import="true" targetId="9515-ab72-2858-5129" type="selectionEntry"/>
+                <entryLink name="S-Buy &quot;Destroy Undead&quot;" id="1776-b99a-33db-d6e8" collective="false" hidden="false" import="true" targetId="eff6-2c74-2922-bae2" type="selectionEntry"/>
+                <entryLink name="Scroll qty &quot;Destroy Undead&quot;" id="5154-94d0-744f-2517" collective="false" hidden="false" import="true" targetId="272c-1034-210e-1eea" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&quot;Shield&quot;" id="51ea-e361-ecf1-5181" collective="false" hidden="false" import="true">
@@ -51610,6 +51618,22 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
           </selectionEntryGroups>
         </selectionEntryGroup>
       </selectionEntryGroups>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="&lt; All Grimoire Spells &gt;" id="f064-3cfd-502a-4874" hidden="false">
+      <constraints>
+        <constraint id="8d83-bbf9-4ec5-9790" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+        <constraint id="228d-a2ce-8839-87c5" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Crumble" id="b96c-b5b6-911b-ffa8" hidden="false" import="true" targetId="e02a-edcc-4f9d-ca9e" type="selectionEntry"/>
+        <entryLink name="Decay" id="701f-b479-8834-a59a" hidden="false" import="true" targetId="9771-d352-12aa-e7fe" type="selectionEntry"/>
+        <entryLink name="Fast Act" id="e504-c437-0cd0-5d83" hidden="false" import="true" targetId="9d90-5d96-ec8d-c635" type="selectionEntry"/>
+        <entryLink name="Fleet Feet" id="ab11-1980-d80b-2dac" hidden="false" import="true" targetId="2aad-4467-0cf7-fd91" type="selectionEntry"/>
+        <entryLink name="Petrify" id="51a7-f30e-a00c-7f76" hidden="false" import="true" targetId="5ebd-0f10-4e87-948b" type="selectionEntry"/>
+        <entryLink name="Slow" id="668a-214e-3d92-bd0c" hidden="false" import="true" targetId="68dc-3cfe-9dc5-4658" type="selectionEntry"/>
+        <entryLink name="Time Store" id="e1e0-9220-78a2-7cde" hidden="false" import="true" targetId="50ca-d439-caec-c35d" type="selectionEntry"/>
+        <entryLink name="Time Walk" id="be29-f833-72b9-9c59" hidden="false" import="true" targetId="c6d2-2132-9cef-9944" type="selectionEntry"/>
+      </entryLinks>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>
