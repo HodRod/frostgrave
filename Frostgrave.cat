@@ -224,7 +224,6 @@
         <selectionEntryGroup name="Items" id="b9a8-621b-ac1b-03b0" collective="false" hidden="false" import="true">
           <constraints>
             <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="5"/>
-            <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
           </constraints>
           <modifiers>
             <modifier field="maxSelections" type="set" value="4">
@@ -4180,9 +4179,6 @@ They can also be thrown up to 10”.</description>
       <categoryLinks>
         <categoryLink name="Magic Items" id="52c5-09a1-1ec5-88b6-433d-8388-71a8-973e" hidden="false" primary="true" targetId="433d-8388-71a8-973e"/>
       </categoryLinks>
-      <constraints>
-        <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="10000000000"/>
-      </constraints>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -4194,9 +4190,6 @@ They can also be thrown up to 10”.</description>
       <categoryLinks>
         <categoryLink name="Magic Weapons and Armour" id="6c11-2f6a-460a-49d6-33d4-3817-59d1-3bed" hidden="false" primary="true" targetId="33d4-3817-59d1-3bed"/>
       </categoryLinks>
-      <constraints>
-        <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
-      </constraints>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -4576,9 +4569,6 @@ example, if they have no open item slot).</description>
       <categoryLinks>
         <categoryLink name="Potions" id="be08-23ba-4e3d-1713-f477-087f-8629-edd2" hidden="false" primary="true" targetId="f477-087f-8629-edd2"/>
       </categoryLinks>
-      <constraints>
-        <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
-      </constraints>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
