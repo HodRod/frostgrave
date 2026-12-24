@@ -385,6 +385,7 @@
                 <entryLink name="Potion of Teleportation" id="b7a3-fd7b-76d7-816f" collective="false" hidden="false" import="true" targetId="1d67-5d46-923a-b315" type="selectionEntry"/>
                 <entryLink name="Bottle of Darkness" id="08c3-613e-2b7e-4d5f" collective="false" hidden="false" import="true" targetId="4e09-c159-084b-9777" type="selectionEntry"/>
                 <entryLink name="Bottle of Null" id="3696-2d48-3b8a-8ec9" hidden="false" import="true" targetId="0262-7c04-fb84-234b" type="selectionEntry"/>
+                <entryLink name="Construct Oil" id="6fd0-c884-2472-7832" hidden="false" import="true" targetId="fa0e-abda-fa91-7264" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Scrolls&gt;" id="bac5-1ae4-5dac-7932" collective="false" hidden="false" import="true">
@@ -687,6 +688,7 @@
                 <entryLink name="Potion of Teleportation" id="62df-0ecf-8b11-2b29" collective="false" hidden="false" import="true" targetId="1d67-5d46-923a-b315" type="selectionEntry"/>
                 <entryLink name="Bottle of Darkness" id="1cda-7b5b-acbb-f0f7" collective="false" hidden="false" import="true" targetId="4e09-c159-084b-9777" type="selectionEntry"/>
                 <entryLink name="Bottle of Null" id="3bd7-dbe8-6cba-f387" hidden="false" import="true" targetId="0262-7c04-fb84-234b" type="selectionEntry"/>
+                <entryLink name="Construct Oil" id="5a33-7276-4b90-98ad" hidden="false" import="true" targetId="fa0e-abda-fa91-7264" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Scrolls&gt;" id="0f20-b712-7e02-3ef8" collective="false" hidden="false" import="true">
@@ -36056,6 +36058,125 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </modifier>
       </modifiers>
     </selectionEntry>
+    <selectionEntry name="&gt; Buy Construct Oil" id="6787-1226-9312-baa5" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="b34a-1581-2b51-ec57" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-200"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Construct Oil" id="bf92-0a02-040e-43d8" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="4fd3-65cc-5299-93cf" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Construct Oil" id="79b4-7a6f-43a1-7d98" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="5c2a-00ff-486c-d646" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Construct Oil" id="d0f7-b698-315b-414a" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="3411-f63b-77c5-e42c" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-200"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Construct Oil" id="e6f8-57a6-19ab-cfc8" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="685f-a17e-4a14-24ef" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Construct Oil" id="1c70-7329-ab13-e1af" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="b475-7bac-5d7b-8a23" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="8f71-a137-fc0e-0608" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="8f71-a137-fc0e-0608" type="increment" value="1">
+          <repeats>
+            <repeat childId="79b4-7a6f-43a1-7d98" childName="&gt; Obtained Construct Oil" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="8f71-a137-fc0e-0608" type="decrement" value="1">
+          <repeats>
+            <repeat childId="d0f7-b698-315b-414a" childName="&gt; Sell Construct Oil" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="8f71-a137-fc0e-0608" type="increment" value="1">
+          <repeats>
+            <repeat childId="6787-1226-9312-baa5" childName="&gt; Buy Construct Oil" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="8f71-a137-fc0e-0608" type="decrement" value="1">
+          <repeats>
+            <repeat childId="bf92-0a02-040e-43d8" childName="&gt; Lost Construct Oil" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="b475-7bac-5d7b-8a23" type="decrement" value="1">
+          <repeats>
+            <repeat childId="d0f7-b698-315b-414a" childName="&gt; Sell Construct Oil" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="b475-7bac-5d7b-8a23" type="increment" value="1">
+          <repeats>
+            <repeat childId="79b4-7a6f-43a1-7d98" childName="&gt; Obtained Construct Oil" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="b475-7bac-5d7b-8a23" type="increment" value="1">
+          <repeats>
+            <repeat childId="6787-1226-9312-baa5" childName="&gt; Buy Construct Oil" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="b475-7bac-5d7b-8a23" type="decrement" value="1">
+          <repeats>
+            <repeat childId="bf92-0a02-040e-43d8" childName="&gt; Lost Construct Oil" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Construct Oil" id="fa0e-abda-fa91-7264" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="fc1c-584e-f0c3-2e49" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="e643-4db2-7e86-0ce4" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="1c70-7329-ab13-e1af" childName="QTY Construct Oil" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="e643-4db2-7e86-0ce4" type="increment" value="1">
+          <repeats>
+            <repeat childId="1c70-7329-ab13-e1af" childName="QTY Construct Oil" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Construct Oil" id="92f6-213e-a3e2-3dee" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">After any game, a wizard may use this magic oil on one construct in their warband, giving it a permanent +1 to its Move stat. Each construct may only ever receive the benefit of construct oil once.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="&lt; Accomplishments" id="bb8e-2317-8baf-5a7b" collective="false" hidden="false" import="true">
@@ -49130,6 +49251,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="Potion of Teleportation" id="61cd-f7c5-a2e3-bc8b" collective="false" hidden="false" import="true" targetId="1d67-5d46-923a-b315" type="selectionEntry"/>
             <entryLink name="Bottle of Darkness" id="b444-d9b8-7d38-4992" collective="false" hidden="false" import="true" targetId="4e09-c159-084b-9777" type="selectionEntry"/>
             <entryLink name="Bottle of Null" id="eca4-68cb-21b5-737c" hidden="false" import="true" targetId="0262-7c04-fb84-234b" type="selectionEntry"/>
+            <entryLink name="Construct Oil" id="ff91-16e1-ac22-504a" hidden="false" import="true" targetId="fa0e-abda-fa91-7264" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="&lt; Magic Weapons and Armour &gt;" id="6f06-10f3-cf0f-755c" collective="false" hidden="false" import="true">
@@ -50987,8 +51109,18 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="&gt; Lost Bottle of Null" id="2581-a241-416b-e240" hidden="false" import="true" targetId="0371-3322-4886-606c" type="selectionEntry"/>
             <entryLink name="&gt; Obtained Bottle of Null" id="13d0-337f-e1f3-79b3" hidden="false" import="true" targetId="4ec2-393e-4f05-f9be" type="selectionEntry"/>
             <entryLink name="&gt; Sell Bottle of Null" id="d0ab-a62d-cc86-4e5c" hidden="false" import="true" targetId="8696-7a89-1714-fa18" type="selectionEntry"/>
-            <entryLink name="&gt; Buy Bottle of Null" id="454f-2a96-19a7-8a0c" hidden="false" import="true" targetId="da99-711e-d73a-b2a2" type="selectionEntry"/>
             <entryLink name="QTY Bottle of Null" id="4dde-e842-71a8-ec35" hidden="false" import="true" targetId="f508-d7f3-e905-eb21" type="selectionEntry"/>
+            <entryLink name="&gt; Used Bottle of Null" id="73e3-98c6-aa21-8e64" hidden="false" import="true" targetId="42b5-d701-e2f2-9545" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Construct Oil" id="fd0d-aa66-0869-56e3" hidden="false">
+          <entryLinks>
+            <entryLink name="&gt; Buy Construct Oil" id="267a-f318-dde5-22b3" hidden="false" import="true" targetId="6787-1226-9312-baa5" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Construct Oil" id="78d8-dc56-1250-cec1" hidden="false" import="true" targetId="bf92-0a02-040e-43d8" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Construct Oil" id="e98e-b6ba-197a-6624" hidden="false" import="true" targetId="79b4-7a6f-43a1-7d98" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Construct Oil" id="d5b6-7160-8b84-38ca" hidden="false" import="true" targetId="d0f7-b698-315b-414a" type="selectionEntry"/>
+            <entryLink name="&gt; Used Construct Oil" id="d5e8-b391-50ab-b8dc" hidden="false" import="true" targetId="e6f8-57a6-19ab-cfc8" type="selectionEntry"/>
+            <entryLink name="QTY Construct Oil" id="1848-2a43-611e-ed9b" hidden="false" import="true" targetId="1c70-7329-ab13-e1af" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
