@@ -384,6 +384,7 @@
                 <entryLink name="Potion of Invulnerability" id="454a-f621-1b01-8ce1" collective="false" hidden="false" import="true" targetId="a28b-2e5a-0583-72e1" type="selectionEntry"/>
                 <entryLink name="Potion of Teleportation" id="b7a3-fd7b-76d7-816f" collective="false" hidden="false" import="true" targetId="1d67-5d46-923a-b315" type="selectionEntry"/>
                 <entryLink name="Bottle of Darkness" id="08c3-613e-2b7e-4d5f" collective="false" hidden="false" import="true" targetId="4e09-c159-084b-9777" type="selectionEntry"/>
+                <entryLink name="Bottle of Null" id="3696-2d48-3b8a-8ec9" hidden="false" import="true" targetId="0262-7c04-fb84-234b" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Scrolls&gt;" id="bac5-1ae4-5dac-7932" collective="false" hidden="false" import="true">
@@ -685,6 +686,7 @@
                 <entryLink name="Potion of Invulnerability" id="bd03-b554-0a09-2a38" collective="false" hidden="false" import="true" targetId="a28b-2e5a-0583-72e1" type="selectionEntry"/>
                 <entryLink name="Potion of Teleportation" id="62df-0ecf-8b11-2b29" collective="false" hidden="false" import="true" targetId="1d67-5d46-923a-b315" type="selectionEntry"/>
                 <entryLink name="Bottle of Darkness" id="1cda-7b5b-acbb-f0f7" collective="false" hidden="false" import="true" targetId="4e09-c159-084b-9777" type="selectionEntry"/>
+                <entryLink name="Bottle of Null" id="3bd7-dbe8-6cba-f387" hidden="false" import="true" targetId="0262-7c04-fb84-234b" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Scrolls&gt;" id="0f20-b712-7e02-3ef8" collective="false" hidden="false" import="true">
@@ -4167,17 +4169,6 @@ They can also be thrown up to 10”.</description>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntry>
-    <selectionEntry name="Magic Items" id="52c5-09a1-1ec5-88b6" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Magic Items" id="52c5-09a1-1ec5-88b6-433d-8388-71a8-973e" hidden="false" primary="true" targetId="433d-8388-71a8-973e"/>
-      </categoryLinks>
-      <costs>
-        <cost name="pts" typeId="points" value="0"/>
-      </costs>
-      <entryLinks>
-        <entryLink name="&gt; V-  Magic Items &gt;" id="27d0-a4a5-0d9c-0916" collective="false" hidden="false" import="true" targetId="cd08-c844-aed3-65fd" type="selectionEntryGroup"/>
-      </entryLinks>
     </selectionEntry>
     <selectionEntry name="Magic Weapons and Armour" id="6c11-2f6a-460a-49d6" collective="false" hidden="false" import="true" type="upgrade">
       <categoryLinks>
@@ -35827,16 +35818,6 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="Grimoires" id="51fc-1de0-cb75-abed" defaultAmount="1" hidden="false" import="true" type="upgrade">
-      <entryLinks>
-        <entryLink name="&gt; V- Grimoires &gt;" id="87df-7bf8-c5ab-7e61" hidden="false" import="true" targetId="148d-6ed6-5c3f-2b76" type="selectionEntryGroup"/>
-      </entryLinks>
-    </selectionEntry>
-    <selectionEntry name="Scrolls" id="18f3-22b5-f31d-6b46" hidden="false" import="true" type="upgrade">
-      <entryLinks>
-        <entryLink name="&gt; V- Scrolls &gt;" id="2587-4ebf-ee3f-dc7d" hidden="false" import="true" targetId="8d7e-efd7-84de-64c8" type="selectionEntryGroup"/>
-      </entryLinks>
-    </selectionEntry>
     <selectionEntry name="&gt; Buy Bottle of Darkness" id="aeda-7fe2-a9b0-8ee0" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="cc22-04da-8231-1ce4" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
@@ -35955,6 +35936,125 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
           </characteristics>
         </profile>
       </profiles>
+    </selectionEntry>
+    <selectionEntry name="Bottle of Null" id="0262-7c04-fb84-234b" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="4bda-553f-2f0e-373f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="f002-015b-5b67-9d9e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="f508-d7f3-e905-eb21" childName="QTY Bottle of Null" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="f002-015b-5b67-9d9e" type="increment" value="1">
+          <repeats>
+            <repeat childId="f508-d7f3-e905-eb21" childName="QTY Bottle of Null" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Bottle of Null" id="eea0-d8b0-3132-2f25" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">All spells in play are immediately canceled. This will not unsummon creatures but will cancel control spells including the Control Demon spell. Furthermore, all spellcasters must make a Will Roll (TN14) or suffer 1 point of damage.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Bottle of Null" id="da99-711e-d73a-b2a2" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="947f-a81f-36e4-df8d" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-200"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Bottle of Null" id="0371-3322-4886-606c" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="ed70-25b6-7854-5472" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Bottle of Null" id="4ec2-393e-4f05-f9be" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="f4c4-891d-e786-2c47" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Bottle of Null" id="8696-7a89-1714-fa18" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="abf6-e997-99d4-9b52" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-200"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Bottle of Null" id="42b5-d701-e2f2-9545" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="0d0e-1bd5-cba8-d1b2" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Bottle of Null" id="f508-d7f3-e905-eb21" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="027a-9f55-3cce-ddf8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="974e-f1c0-3f69-6938" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="974e-f1c0-3f69-6938" type="increment" value="1">
+          <repeats>
+            <repeat childId="4ec2-393e-4f05-f9be" childName="&gt; Obtained Bottle of Null" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="974e-f1c0-3f69-6938" type="decrement" value="1">
+          <repeats>
+            <repeat childId="8696-7a89-1714-fa18" childName="&gt; Sell Bottle of Null" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="974e-f1c0-3f69-6938" type="increment" value="1">
+          <repeats>
+            <repeat childId="da99-711e-d73a-b2a2" childName="&gt; Buy Bottle of Null" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="974e-f1c0-3f69-6938" type="decrement" value="1">
+          <repeats>
+            <repeat childId="0371-3322-4886-606c" childName="&gt; Lost Bottle of Null" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="027a-9f55-3cce-ddf8" type="decrement" value="1">
+          <repeats>
+            <repeat childId="8696-7a89-1714-fa18" childName="&gt; Sell Bottle of Null" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="027a-9f55-3cce-ddf8" type="increment" value="1">
+          <repeats>
+            <repeat childId="4ec2-393e-4f05-f9be" childName="&gt; Obtained Bottle of Null" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="027a-9f55-3cce-ddf8" type="increment" value="1">
+          <repeats>
+            <repeat childId="da99-711e-d73a-b2a2" childName="&gt; Buy Bottle of Null" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="027a-9f55-3cce-ddf8" type="decrement" value="1">
+          <repeats>
+            <repeat childId="0371-3322-4886-606c" childName="&gt; Lost Bottle of Null" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
@@ -49029,6 +49129,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="Potion of Invulnerability" id="bbe7-7309-9f86-db03" collective="false" hidden="false" import="true" targetId="a28b-2e5a-0583-72e1" type="selectionEntry"/>
             <entryLink name="Potion of Teleportation" id="61cd-f7c5-a2e3-bc8b" collective="false" hidden="false" import="true" targetId="1d67-5d46-923a-b315" type="selectionEntry"/>
             <entryLink name="Bottle of Darkness" id="b444-d9b8-7d38-4992" collective="false" hidden="false" import="true" targetId="4e09-c159-084b-9777" type="selectionEntry"/>
+            <entryLink name="Bottle of Null" id="eca4-68cb-21b5-737c" hidden="false" import="true" targetId="0262-7c04-fb84-234b" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="&lt; Magic Weapons and Armour &gt;" id="6f06-10f3-cf0f-755c" collective="false" hidden="false" import="true">
@@ -50878,6 +50979,16 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="&gt; Sell Bottle of Darkness" id="3338-d2ae-f08d-2868" hidden="false" import="true" targetId="feef-0ff5-896d-8b67" type="selectionEntry"/>
             <entryLink name="&gt; Used Bottle of Darkness" id="7cf3-23ee-a6ce-f6e6" hidden="false" import="true" targetId="c73b-bde5-ab5b-da90" type="selectionEntry"/>
             <entryLink name="QTY Bottle of Darkness" id="4905-fa4e-58eb-d119" hidden="false" import="true" targetId="71c3-6830-192b-cb06" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Bottle of Null" id="450f-5f97-4359-c7f5" hidden="false">
+          <entryLinks>
+            <entryLink name="&gt; Buy Bottle of Null" id="8909-026a-d559-ce61" hidden="false" import="true" targetId="da99-711e-d73a-b2a2" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Bottle of Null" id="2581-a241-416b-e240" hidden="false" import="true" targetId="0371-3322-4886-606c" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Bottle of Null" id="13d0-337f-e1f3-79b3" hidden="false" import="true" targetId="4ec2-393e-4f05-f9be" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Bottle of Null" id="d0ab-a62d-cc86-4e5c" hidden="false" import="true" targetId="8696-7a89-1714-fa18" type="selectionEntry"/>
+            <entryLink name="&gt; Buy Bottle of Null" id="454f-2a96-19a7-8a0c" hidden="false" import="true" targetId="da99-711e-d73a-b2a2" type="selectionEntry"/>
+            <entryLink name="QTY Bottle of Null" id="4dde-e842-71a8-ec35" hidden="false" import="true" targetId="f508-d7f3-e905-eb21" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
