@@ -17970,7 +17970,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="-300"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Buy Demon in a Bottle" id="6ab9-1965-c602-c126" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Buy Bottle of Burrowing" id="6ab9-1965-c602-c126" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -18484,7 +18484,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Lost Demon in a Bottle" id="5199-1e81-5f57-272e" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Lost Bottle of Burrowing" id="5199-1e81-5f57-272e" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -18881,7 +18881,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Obtained Demon in a Bottle" id="c170-3af0-9b7f-946a" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Obtained Bottle of Burrowing" id="c170-3af0-9b7f-946a" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -19278,7 +19278,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="150"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Sell Demon in a Bottle" id="11f2-3fdd-5b0d-8ee0" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Sell Bottle of Burrowing" id="11f2-3fdd-5b0d-8ee0" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -19571,7 +19571,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="150"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Used Demon in a Bottle" id="c00b-81c2-6784-e4f8" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Used Bottle of Burrowing" id="c00b-81c2-6784-e4f8" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -23254,7 +23254,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="QTY Demon in a Bottle" id="fe29-59c3-7609-79be" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="QTY Bottle of Burrowing" id="fe29-59c3-7609-79be" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
@@ -35834,6 +35834,97 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
       <entryLinks>
         <entryLink name="&gt; V- Scrolls &gt;" id="2587-4ebf-ee3f-dc7d" hidden="false" import="true" targetId="8d7e-efd7-84de-64c8" type="selectionEntryGroup"/>
       </entryLinks>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Bottle of Darkness" id="aeda-7fe2-a9b0-8ee0" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="cc22-04da-8231-1ce4" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-200"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Bottle of Darkness" id="b79c-f8b8-1875-86b7" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="c8fa-7511-daea-7f0c" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Bottle of Darkness" id="2678-9494-5808-5d38" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="a6df-3e42-b360-bca1" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Bottle of Darkness" id="feef-0ff5-896d-8b67" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="bfef-9813-8718-12c5" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-200"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Bottle of Darkness" id="c73b-bde5-ab5b-da90" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="dbc6-6956-f8e4-5c02" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Bottle of Darkness" id="71c3-6830-192b-cb06" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="ea74-aa98-f490-69cf" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="4485-0866-b586-9fe3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="4485-0866-b586-9fe3" type="increment" value="1">
+          <repeats>
+            <repeat childId="c170-3af0-9b7f-946a" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="4485-0866-b586-9fe3" type="decrement" value="1">
+          <repeats>
+            <repeat childId="11f2-3fdd-5b0d-8ee0" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="4485-0866-b586-9fe3" type="increment" value="1">
+          <repeats>
+            <repeat childId="6ab9-1965-c602-c126" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="4485-0866-b586-9fe3" type="decrement" value="1">
+          <repeats>
+            <repeat childId="5199-1e81-5f57-272e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="ea74-aa98-f490-69cf" type="decrement" value="1">
+          <repeats>
+            <repeat childId="11f2-3fdd-5b0d-8ee0" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="ea74-aa98-f490-69cf" type="increment" value="1">
+          <repeats>
+            <repeat childId="c170-3af0-9b7f-946a" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="ea74-aa98-f490-69cf" type="increment" value="1">
+          <repeats>
+            <repeat childId="6ab9-1965-c602-c126" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="ea74-aa98-f490-69cf" type="decrement" value="1">
+          <repeats>
+            <repeat childId="5199-1e81-5f57-272e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
@@ -50735,7 +50826,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="QTY Elixir of Life" id="ec4f-76cb-2e83-8bc8" collective="false" hidden="false" import="true" targetId="b260-3000-5801-c54d" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Demon in a Bottle" id="0d85-8435-b4e0-8755" collective="false" hidden="false" import="true">
+        <selectionEntryGroup name="Bottle of Burrowing" id="0d85-8435-b4e0-8755" collective="false" hidden="false" import="true">
           <constraints>
             <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
           </constraints>
@@ -50745,7 +50836,17 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="&gt; Obtained Demon in a Bottle" id="e589-fff6-6f77-c112" collective="false" hidden="false" import="true" targetId="c170-3af0-9b7f-946a" type="selectionEntry"/>
             <entryLink name="&gt; Buy Demon in a Bottle" id="5173-50eb-768d-755c" collective="false" hidden="false" import="true" targetId="6ab9-1965-c602-c126" type="selectionEntry"/>
             <entryLink name="&gt; Lost Demon in a Bottle" id="494e-df8d-46d4-4d81" collective="false" hidden="false" import="true" targetId="5199-1e81-5f57-272e" type="selectionEntry"/>
-            <entryLink name="QTY Demon in a Bottle" id="263c-96a2-0408-7a60" collective="false" hidden="false" import="true" targetId="fe29-59c3-7609-79be" type="selectionEntry"/>
+            <entryLink name="QTY Bottle of Burrowing" id="263c-96a2-0408-7a60" collective="false" hidden="false" import="true" targetId="fe29-59c3-7609-79be" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Bottle of Darkness" id="d642-8eb5-042e-12df" hidden="false">
+          <entryLinks>
+            <entryLink name="&gt; Buy Bottle of Darkness" id="94fc-682f-337c-03d9" hidden="false" import="true" targetId="aeda-7fe2-a9b0-8ee0" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Bottle of Darkness" id="2c75-c637-2915-aca0" hidden="false" import="true" targetId="b79c-f8b8-1875-86b7" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Bottle of Darkness" id="afad-73db-5189-31a6" hidden="false" import="true" targetId="2678-9494-5808-5d38" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Bottle of Darkness" id="3338-d2ae-f08d-2868" hidden="false" import="true" targetId="feef-0ff5-896d-8b67" type="selectionEntry"/>
+            <entryLink name="&gt; Used Bottle of Darkness" id="7cf3-23ee-a6ce-f6e6" hidden="false" import="true" targetId="c73b-bde5-ab5b-da90" type="selectionEntry"/>
+            <entryLink name="QTY Bottle of Darkness" id="4905-fa4e-58eb-d119" hidden="false" import="true" targetId="71c3-6830-192b-cb06" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
