@@ -15,15 +15,6 @@
         <selectionEntryGroup name="2 &lt; Gold &gt;" id="eb1f-6226-c5af-e1be" collective="false" hidden="false" import="true">
           <entryLinks>
             <entryLink name="Gc Total Gained" id="d65c-b357-a03b-63f9" collective="false" hidden="false" import="true" targetId="2761-d2af-6dee-2ab5" type="selectionEntry"/>
-            <entryLink name="100Gc" id="aacf-339a-ed98-5623" collective="false" hidden="false" import="true" targetId="7549-1a52-0fdb-a6bf" type="selectionEntry"/>
-            <entryLink name="10Gc" id="c02b-008f-aaea-4ba6" collective="false" hidden="false" import="true" targetId="9089-f70d-3c2e-b238" type="selectionEntry"/>
-            <entryLink name="1Gc" id="cd13-f96c-e734-9e67" collective="false" hidden="false" import="true" targetId="e52a-7f7c-22b5-c581" type="selectionEntry"/>
-            <entryLink name="20Gc" id="2d8a-e2be-7497-c474" collective="false" hidden="false" import="true" targetId="02a1-f882-1c31-1de7" type="selectionEntry"/>
-            <entryLink name="50Gc" id="3127-7449-9a7a-2298" collective="false" hidden="false" import="true" targetId="dd91-52fe-d031-ded5" type="selectionEntry"/>
-            <entryLink name="5Gc" id="0d6b-336a-aaa7-2e92" collective="false" hidden="false" import="true" targetId="32a9-659f-1fe9-aabf" type="selectionEntry"/>
-            <entryLink name="150Gc" id="ab86-460d-0d28-0bb0" collective="false" hidden="false" import="true" targetId="eeb0-f20e-e13d-1576" type="selectionEntry"/>
-            <entryLink name="200Gc" id="4f02-1118-1f06-00ab" collective="false" hidden="false" import="true" targetId="41b7-95a3-4cde-68dd" type="selectionEntry"/>
-            <entryLink name="250Gc" id="570c-e8e8-d387-d15e" collective="false" hidden="false" import="true" targetId="2c58-955a-ae57-bdfd" type="selectionEntry"/>
             <entryLink name="Bounty - Werewolf Head" id="40fb-8e5d-c2a8-6ecb" collective="false" hidden="false" import="true" targetId="731b-93aa-1a26-1acb" type="selectionEntry"/>
           </entryLinks>
           <selectionEntries>
@@ -48,6 +39,11 @@
               </entryLinks>
             </entryLink>
             <entryLink name="Level Penalty" id="f457-ead0-0d38-7cb6" collective="false" hidden="false" import="true" targetId="27f5-2d50-106f-5b28" type="selectionEntry"/>
+            <entryLink name="Scrolls" id="b392-38b2-6d43-46b7" hidden="false" import="true" targetId="18f3-22b5-f31d-6b46" type="selectionEntry"/>
+            <entryLink name="Grimoires" id="e419-40a8-57c5-73b8" hidden="false" import="true" targetId="51fc-1de0-cb75-abed" type="selectionEntry"/>
+            <entryLink name="Potions" id="1e25-40f4-0170-58f8" hidden="false" import="true" targetId="be08-23ba-4e3d-1713" type="selectionEntry"/>
+            <entryLink name="Magic Items" id="ca5c-65ef-b408-0322" hidden="false" import="true" targetId="52c5-09a1-1ec5-88b6" type="selectionEntry"/>
+            <entryLink name="Magic Weapons and Armour" id="4a53-f8b5-0ad4-3e8e" hidden="false" import="true" targetId="6c11-2f6a-460a-49d6" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="3 &lt; Captain Experience and Share of Gold &gt;" id="5df5-7f17-85a8-11d7" collective="false" hidden="false" import="true">
@@ -140,11 +136,6 @@
       </costs>
       <entryLinks>
         <entryLink name="Set Current Health" id="9f50-cd21-0bc4-c518" collective="false" hidden="false" import="true" sortIndex="1" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
-        <entryLink name="Grimoire" id="9fe9-3bb7-e9ac-aadc" hidden="false" import="true" targetId="51fc-1de0-cb75-abed" type="selectionEntry"/>
-        <entryLink name="Scrolls" id="866f-bb09-5d3a-3860" defaultAmount="1" hidden="false" import="true" targetId="71f9-55ce-0c01-166d" type="selectionEntry"/>
-        <entryLink name="Magic Items" id="a36b-16da-049e-fd4e" defaultAmount="1" hidden="false" import="true" targetId="52c5-09a1-1ec5-88b6" type="selectionEntry"/>
-        <entryLink name="Potions" id="424d-9b3a-2844-3d26" defaultAmount="1" hidden="false" import="true" targetId="be08-23ba-4e3d-1713" type="selectionEntry"/>
-        <entryLink name="Magic Weapons and Armour" id="8a9e-fd67-fe1b-977b" defaultAmount="1" hidden="false" import="true" targetId="6c11-2f6a-460a-49d6" type="selectionEntry"/>
       </entryLinks>
       <infoLinks>
         <infoLink name="&lt; Wizard" id="873c-0d2e-fcea-5a82" hidden="false" targetId="73ca-7258-11bf-94eb" type="profile"/>
