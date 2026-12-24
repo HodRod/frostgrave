@@ -39,12 +39,11 @@
               </entryLinks>
             </entryLink>
             <entryLink name="Level Penalty" id="f457-ead0-0d38-7cb6" collective="false" hidden="false" import="true" targetId="27f5-2d50-106f-5b28" type="selectionEntry"/>
-            <entryLink name="Scrolls" id="b392-38b2-6d43-46b7" hidden="false" import="true" targetId="18f3-22b5-f31d-6b46" type="selectionEntry"/>
-            <entryLink name="Grimoires" id="e419-40a8-57c5-73b8" hidden="false" import="true" targetId="51fc-1de0-cb75-abed" type="selectionEntry"/>
-            <entryLink name="Potions" id="1e25-40f4-0170-58f8" hidden="false" import="true" targetId="be08-23ba-4e3d-1713" type="selectionEntry"/>
-            <entryLink name="Magic Items" id="ca5c-65ef-b408-0322" hidden="false" import="true" targetId="52c5-09a1-1ec5-88b6" type="selectionEntry"/>
-            <entryLink name="Magic Weapons and Armour" id="4a53-f8b5-0ad4-3e8e" hidden="false" import="true" targetId="6c11-2f6a-460a-49d6" type="selectionEntry"/>
             <entryLink name="&gt; V- Grimoires &gt;" id="7265-1dba-fd74-1d03" hidden="false" import="true" targetId="148d-6ed6-5c3f-2b76" type="selectionEntryGroup"/>
+            <entryLink name="&gt; V-  Magic Items &gt;" id="095a-9c0e-fcd7-64cd" hidden="false" import="true" targetId="cd08-c844-aed3-65fd" type="selectionEntryGroup"/>
+            <entryLink name="&gt; V- Magic Weapons and Armour &gt;" id="e03f-f134-73ca-2dcd" hidden="false" import="true" targetId="a680-42b5-aa8b-389c" type="selectionEntryGroup"/>
+            <entryLink name="&gt; V- Potions &gt;" id="c9c4-9370-439b-8a6d" hidden="false" import="true" targetId="b6d4-44e9-8949-ee84" type="selectionEntryGroup"/>
+            <entryLink name="&gt; V- Scrolls &gt;" id="15c5-bc1b-c69d-d7eb" hidden="false" import="true" targetId="8d7e-efd7-84de-64c8" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="3 &lt; Captain Experience and Share of Gold &gt;" id="5df5-7f17-85a8-11d7" collective="false" hidden="false" import="true">
