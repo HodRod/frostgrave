@@ -35840,7 +35840,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="Grimoire" id="51fc-1de0-cb75-abed" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Grimoire" id="51fc-1de0-cb75-abed" defaultAmount="1" hidden="false" import="true" type="upgrade">
       <entryLinks>
         <entryLink name="&lt; All Grimoire Spells &gt;" id="87df-7bf8-c5ab-7e61" hidden="false" import="true" targetId="f064-3cfd-502a-4874" type="selectionEntryGroup"/>
       </entryLinks>
