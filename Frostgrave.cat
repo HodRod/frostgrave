@@ -35842,7 +35842,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
     </selectionEntry>
     <selectionEntry name="Grimoire" id="51fc-1de0-cb75-abed" defaultAmount="1" hidden="false" import="true" type="upgrade">
       <entryLinks>
-        <entryLink name="&lt; All Grimoire Spells &gt;" id="87df-7bf8-c5ab-7e61" hidden="false" import="true" targetId="f064-3cfd-502a-4874" type="selectionEntryGroup"/>
+        <entryLink name="&gt; V- Scrolls &gt;" id="87df-7bf8-c5ab-7e61" hidden="false" import="true" targetId="8d7e-efd7-84de-64c8" type="selectionEntryGroup"/>
       </entryLinks>
     </selectionEntry>
   </sharedSelectionEntries>
@@ -51619,7 +51619,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntryGroup>
-    <selectionEntryGroup name="&lt; All Grimoire Spells &gt;" id="f064-3cfd-502a-4874" hidden="false">
+    <selectionEntryGroup name="&lt; All Spells &gt;" id="f064-3cfd-502a-4874" hidden="false">
       <constraints>
         <constraint id="8d83-bbf9-4ec5-9790" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
         <constraint id="228d-a2ce-8839-87c5" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
