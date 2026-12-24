@@ -35842,7 +35842,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
     </selectionEntry>
     <selectionEntry name="Grimoire" id="51fc-1de0-cb75-abed" defaultAmount="1" hidden="false" import="true" type="upgrade">
       <entryLinks>
-        <entryLink name="&gt; V- Scrolls &gt;" id="87df-7bf8-c5ab-7e61" hidden="false" import="true" targetId="8d7e-efd7-84de-64c8" type="selectionEntryGroup"/>
+        <entryLink name="&gt; V- Grimoires &gt;" id="87df-7bf8-c5ab-7e61" hidden="false" import="true" targetId="148d-6ed6-5c3f-2b76" type="selectionEntryGroup"/>
       </entryLinks>
     </selectionEntry>
   </sharedSelectionEntries>
@@ -51618,22 +51618,6 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
           </selectionEntryGroups>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntryGroup>
-    <selectionEntryGroup name="&lt; All Spells &gt;" id="f064-3cfd-502a-4874" hidden="false">
-      <constraints>
-        <constraint id="8d83-bbf9-4ec5-9790" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
-        <constraint id="228d-a2ce-8839-87c5" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Crumble" id="b96c-b5b6-911b-ffa8" hidden="false" import="true" targetId="e02a-edcc-4f9d-ca9e" type="selectionEntry"/>
-        <entryLink name="Decay" id="701f-b479-8834-a59a" hidden="false" import="true" targetId="9771-d352-12aa-e7fe" type="selectionEntry"/>
-        <entryLink name="Fast Act" id="e504-c437-0cd0-5d83" hidden="false" import="true" targetId="9d90-5d96-ec8d-c635" type="selectionEntry"/>
-        <entryLink name="Fleet Feet" id="ab11-1980-d80b-2dac" hidden="false" import="true" targetId="2aad-4467-0cf7-fd91" type="selectionEntry"/>
-        <entryLink name="Petrify" id="51a7-f30e-a00c-7f76" hidden="false" import="true" targetId="5ebd-0f10-4e87-948b" type="selectionEntry"/>
-        <entryLink name="Slow" id="668a-214e-3d92-bd0c" hidden="false" import="true" targetId="68dc-3cfe-9dc5-4658" type="selectionEntry"/>
-        <entryLink name="Time Store" id="e1e0-9220-78a2-7cde" hidden="false" import="true" targetId="50ca-d439-caec-c35d" type="selectionEntry"/>
-        <entryLink name="Time Walk" id="be29-f833-72b9-9c59" hidden="false" import="true" targetId="c6d2-2132-9cef-9944" type="selectionEntry"/>
-      </entryLinks>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>
