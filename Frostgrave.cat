@@ -386,6 +386,9 @@
                 <entryLink name="Bottle of Darkness" id="08c3-613e-2b7e-4d5f" collective="false" hidden="false" import="true" targetId="4e09-c159-084b-9777" type="selectionEntry"/>
                 <entryLink name="Bottle of Null" id="3696-2d48-3b8a-8ec9" hidden="false" import="true" targetId="0262-7c04-fb84-234b" type="selectionEntry"/>
                 <entryLink name="Construct Oil" id="6fd0-c884-2472-7832" hidden="false" import="true" targetId="fa0e-abda-fa91-7264" type="selectionEntry"/>
+                <entryLink name="Cordial of Clearsight" id="e3c9-c81e-9671-aff2" hidden="false" import="true" targetId="e23b-6f57-5fb9-a190" type="selectionEntry"/>
+                <entryLink name="Cordial of Empowerment" id="6d84-01f1-91b7-6696" hidden="false" import="true" targetId="1f63-e951-64b7-ca32" type="selectionEntry"/>
+                <entryLink name="Elixir of the Chameleon" id="7b70-31f3-ed66-0adc" hidden="false" import="true" targetId="2084-143c-9a06-2a5c" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Scrolls&gt;" id="bac5-1ae4-5dac-7932" collective="false" hidden="false" import="true">
@@ -689,6 +692,9 @@
                 <entryLink name="Bottle of Darkness" id="1cda-7b5b-acbb-f0f7" collective="false" hidden="false" import="true" targetId="4e09-c159-084b-9777" type="selectionEntry"/>
                 <entryLink name="Bottle of Null" id="3bd7-dbe8-6cba-f387" hidden="false" import="true" targetId="0262-7c04-fb84-234b" type="selectionEntry"/>
                 <entryLink name="Construct Oil" id="5a33-7276-4b90-98ad" hidden="false" import="true" targetId="fa0e-abda-fa91-7264" type="selectionEntry"/>
+                <entryLink name="Cordial of Clearsight" id="2db9-863e-8c62-2573" hidden="false" import="true" targetId="e23b-6f57-5fb9-a190" type="selectionEntry"/>
+                <entryLink name="Cordial of Empowerment" id="772e-6e7f-ab9d-9ba9" hidden="false" import="true" targetId="1f63-e951-64b7-ca32" type="selectionEntry"/>
+                <entryLink name="Elixir of the Chameleon" id="30d0-41db-60b5-e002" hidden="false" import="true" targetId="2084-143c-9a06-2a5c" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Scrolls&gt;" id="0f20-b712-7e02-3ef8" collective="false" hidden="false" import="true">
@@ -20915,7 +20921,7 @@ example, if they have no open item slot).</description>
       <profiles>
         <profile name="Elixir of Life" id="d905-485f-1281-6f92" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
           <characteristics>
-            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">As a Restore Life spell, no casting roll needed</characteristic>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">If used after a game, one figure that died during that game is brought back to life. The figure suffers no ill effects from death and may take part in the next game.</characteristic>
           </characteristics>
           <modifiers>
             <modifier field="hidden" type="set" value="false">
@@ -20950,7 +20956,7 @@ example, if they have no open item slot).</description>
       <profiles>
         <profile name="Elixir of Speed" id="9d60-766f-50c8-77cf" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
           <characteristics>
-            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">+1 Move for the rest of the game</characteristic>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">+2 Move for the rest of the game. This may not take a figure&apos;s Move above 9.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -36177,6 +36183,373 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </profile>
       </profiles>
     </selectionEntry>
+    <selectionEntry name="&gt; Buy Cordial of Clearsight" id="997d-9743-b7e3-0034" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="f76f-d163-6c7a-e62b" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-200"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Cordial of Clearsight" id="9bc1-b7ef-420a-6052" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="f3eb-a00f-29a8-409b" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Cordial of Clearsight" id="b546-1900-d959-130d" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="4c4a-f986-6cf9-1b7e" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Cordial of Clearsight" id="b4a5-e6eb-597e-a618" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="278e-b5b3-6dff-56d1" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-200"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Cordial of Clearsight" id="064c-c06f-d233-46d0" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="40be-31cb-2d1f-08f3" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Cordial of Clearsight" id="a347-223f-c1a3-1678" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="1d90-0c18-5b9b-53e2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="cc6f-3e9a-12ab-e0f9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="cc6f-3e9a-12ab-e0f9" type="increment" value="1">
+          <repeats>
+            <repeat childId="b546-1900-d959-130d" childName="&gt; Obtained Cordial of Clearsight" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="cc6f-3e9a-12ab-e0f9" type="decrement" value="1">
+          <repeats>
+            <repeat childId="b4a5-e6eb-597e-a618" childName="&gt; Sell Cordial of Clearsight" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="cc6f-3e9a-12ab-e0f9" type="increment" value="1">
+          <repeats>
+            <repeat childId="997d-9743-b7e3-0034" childName="&gt; Buy Cordial of Clearsight" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="cc6f-3e9a-12ab-e0f9" type="decrement" value="1">
+          <repeats>
+            <repeat childId="9bc1-b7ef-420a-6052" childName="&gt; Lost Cordial of Clearsight" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1d90-0c18-5b9b-53e2" type="decrement" value="1">
+          <repeats>
+            <repeat childId="b4a5-e6eb-597e-a618" childName="&gt; Sell Cordial of Clearsight" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1d90-0c18-5b9b-53e2" type="increment" value="1">
+          <repeats>
+            <repeat childId="b546-1900-d959-130d" childName="&gt; Obtained Cordial of Clearsight" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1d90-0c18-5b9b-53e2" type="increment" value="1">
+          <repeats>
+            <repeat childId="997d-9743-b7e3-0034" childName="&gt; Buy Cordial of Clearsight" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1d90-0c18-5b9b-53e2" type="decrement" value="1">
+          <repeats>
+            <repeat childId="9bc1-b7ef-420a-6052" childName="&gt; Lost Cordial of Clearsight" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Cordial of Clearsight" id="e23b-6f57-5fb9-a190" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="e1e2-895a-28d9-2a35" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="8079-3e9e-5921-1a71" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="a347-223f-c1a3-1678" childName="QTY Cordial of Clearsight" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="8079-3e9e-5921-1a71" type="increment" value="1">
+          <repeats>
+            <repeat childId="a347-223f-c1a3-1678" childName="QTY Cordial of Clearsight" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Cordial of Clearsight" id="6885-0110-685f-9a54" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">A figure that drinks this potion ignores the effects of Beauty and Invisibility spells for the rest of game. Furthermore, if this figure moves into combat with an Illusionary Soldier, the Illusionary Soldier is immediately removed from the table.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Cordial of Empowerment" id="d442-4e4d-a9b7-4b4d" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="a0bc-5827-7880-237b" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-200"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Cordial of Empowerment" id="3171-e822-044a-dddd" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="69cc-e2b7-895a-32dc" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Cordial of Empowerment" id="3679-1901-fd92-c9b7" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="39d4-aed3-5969-660f" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Cordial of Empowerment" id="7469-d38b-7941-9e3b" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="a992-a910-8b81-a4c6" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-200"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Cordial of Empowerment" id="64d3-f803-43ef-66cc" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="da6a-dad1-7779-0389" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Cordial of Empowerment" id="6c21-94a6-6f84-7dcf" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="023c-a915-95a2-9a6b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="1c32-5afe-0e7c-1d5b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="1c32-5afe-0e7c-1d5b" type="increment" value="1">
+          <repeats>
+            <repeat childId="3679-1901-fd92-c9b7" childName="&gt; Obtained Cordial of Empowerment" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1c32-5afe-0e7c-1d5b" type="decrement" value="1">
+          <repeats>
+            <repeat childId="7469-d38b-7941-9e3b" childName="&gt; Sell Cordial of Empowerment" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1c32-5afe-0e7c-1d5b" type="increment" value="1">
+          <repeats>
+            <repeat childId="d442-4e4d-a9b7-4b4d" childName="&gt; Buy Cordial of Empowerment" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1c32-5afe-0e7c-1d5b" type="decrement" value="1">
+          <repeats>
+            <repeat childId="3171-e822-044a-dddd" childName="&gt; Lost Cordial of Empowerment" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="023c-a915-95a2-9a6b" type="decrement" value="1">
+          <repeats>
+            <repeat childId="7469-d38b-7941-9e3b" childName="&gt; Sell Cordial of Empowerment" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="023c-a915-95a2-9a6b" type="increment" value="1">
+          <repeats>
+            <repeat childId="3679-1901-fd92-c9b7" childName="&gt; Obtained Cordial of Empowerment" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="023c-a915-95a2-9a6b" type="increment" value="1">
+          <repeats>
+            <repeat childId="d442-4e4d-a9b7-4b4d" childName="&gt; Buy Cordial of Empowerment" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="023c-a915-95a2-9a6b" type="decrement" value="1">
+          <repeats>
+            <repeat childId="3171-e822-044a-dddd" childName="&gt; Lost Cordial of Empowerment" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Cordial of Empowerment" id="1f63-e951-64b7-ca32" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="53f9-558d-0ff0-cec6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="ad69-8d71-f92d-f785" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="6c21-94a6-6f84-7dcf" childName="QTY Cordial of Empowerment" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="ad69-8d71-f92d-f785" type="increment" value="1">
+          <repeats>
+            <repeat childId="6c21-94a6-6f84-7dcf" childName="QTY Cordial of Empowerment" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Cordial of Empowerment" id="b753-38af-5525-1efd" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">The next time a spellcaster casts a spell after drinking this potion, they add +4 to their Casting Roll but suffer 2 damage, in addition to any other effects of casting the spell. A spellcaster may only use one cordial of empowerment per game. This potion may not be used to cast Out of Game spells.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Elixir of the Chameleon" id="fd5c-339c-fb1f-3a31" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="ebd8-6294-4edf-5499" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-50"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Elixir of the Chameleon" id="8296-f315-c0c5-9e6d" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="c46a-8225-e1df-9ee7" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Elixir of the Chameleon" id="eed2-7504-64f4-1556" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="4acd-4fb5-0ad8-d43c" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Elixir of the Chameleon" id="8d1b-e54f-7a9a-bf56" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="88a3-9e5b-e29e-1df1" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Elixir of the Chameleon" id="e4f0-1e51-a566-2211" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="f89e-6324-e4c7-3d52" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Elixir of the Chameleon" id="f602-829e-2708-fe92" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="99df-b101-27ed-c193" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="4a67-9900-82b5-3975" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="4a67-9900-82b5-3975" type="increment" value="1">
+          <repeats>
+            <repeat childId="eed2-7504-64f4-1556" childName="&gt; Obtained Elixir of the Chameleon" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="4a67-9900-82b5-3975" type="decrement" value="1">
+          <repeats>
+            <repeat childId="8d1b-e54f-7a9a-bf56" childName="&gt; Sell Elixir of the Chameleon" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="4a67-9900-82b5-3975" type="increment" value="1">
+          <repeats>
+            <repeat childId="fd5c-339c-fb1f-3a31" childName="&gt; Buy Elixir of the Chameleon" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="4a67-9900-82b5-3975" type="decrement" value="1">
+          <repeats>
+            <repeat childId="8296-f315-c0c5-9e6d" childName="&gt; Lost Elixir of the Chameleon" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="99df-b101-27ed-c193" type="decrement" value="1">
+          <repeats>
+            <repeat childId="8d1b-e54f-7a9a-bf56" childName="&gt; Sell Elixir of the Chameleon" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="99df-b101-27ed-c193" type="increment" value="1">
+          <repeats>
+            <repeat childId="eed2-7504-64f4-1556" childName="&gt; Obtained Elixir of the Chameleon" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="99df-b101-27ed-c193" type="increment" value="1">
+          <repeats>
+            <repeat childId="fd5c-339c-fb1f-3a31" childName="&gt; Buy Elixir of the Chameleon" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="99df-b101-27ed-c193" type="decrement" value="1">
+          <repeats>
+            <repeat childId="8296-f315-c0c5-9e6d" childName="&gt; Lost Elixir of the Chameleon" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="99df-b101-27ed-c193" type="decrement" value="1">
+          <repeats>
+            <repeat childId="e4f0-1e51-a566-2211" childName="&gt; Used Elixir of the Chameleon" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="4a67-9900-82b5-3975" type="decrement" value="1">
+          <repeats>
+            <repeat childId="e4f0-1e51-a566-2211" childName="&gt; Used Elixir of the Chameleon" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Elixir of the Chameleon" id="2084-143c-9a06-2a5c" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="2a6e-8ac0-2a6d-371b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="859b-6729-a0bf-1d0c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="50"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="f602-829e-2708-fe92" childName="QTY Elixir of the Chameleon" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="859b-6729-a0bf-1d0c" type="increment" value="1">
+          <repeats>
+            <repeat childId="f602-829e-2708-fe92" childName="QTY Elixir of the Chameleon" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Elixir of the Chameleon" id="eb5b-64df-4a34-c73a" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">No other figure may draw line of sight to this figure if they are more than 12&quot; away. Thus, this figure may only be targeted by an attack or a spell from another figure that is within 12&quot;.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="&lt; Accomplishments" id="bb8e-2317-8baf-5a7b" collective="false" hidden="false" import="true">
@@ -49252,6 +49625,9 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="Bottle of Darkness" id="b444-d9b8-7d38-4992" collective="false" hidden="false" import="true" targetId="4e09-c159-084b-9777" type="selectionEntry"/>
             <entryLink name="Bottle of Null" id="eca4-68cb-21b5-737c" hidden="false" import="true" targetId="0262-7c04-fb84-234b" type="selectionEntry"/>
             <entryLink name="Construct Oil" id="ff91-16e1-ac22-504a" hidden="false" import="true" targetId="fa0e-abda-fa91-7264" type="selectionEntry"/>
+            <entryLink name="Cordial of Clearsight" id="067e-b2e4-31e9-184c" hidden="false" import="true" targetId="e23b-6f57-5fb9-a190" type="selectionEntry"/>
+            <entryLink name="Cordial of Empowerment" id="527f-d677-921e-d152" hidden="false" import="true" targetId="1f63-e951-64b7-ca32" type="selectionEntry"/>
+            <entryLink name="Elixir of the Chameleon" id="8dbc-841e-a5aa-a468" hidden="false" import="true" targetId="2084-143c-9a06-2a5c" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="&lt; Magic Weapons and Armour &gt;" id="6f06-10f3-cf0f-755c" collective="false" hidden="false" import="true">
@@ -51094,6 +51470,9 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="Bottle of Darkness" id="d642-8eb5-042e-12df" hidden="false">
+          <constraints>
+            <constraint id="b449-cff5-3435-d204" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
           <entryLinks>
             <entryLink name="&gt; Buy Bottle of Darkness" id="94fc-682f-337c-03d9" hidden="false" import="true" targetId="aeda-7fe2-a9b0-8ee0" type="selectionEntry"/>
             <entryLink name="&gt; Lost Bottle of Darkness" id="2c75-c637-2915-aca0" hidden="false" import="true" targetId="b79c-f8b8-1875-86b7" type="selectionEntry"/>
@@ -51104,6 +51483,9 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="Bottle of Null" id="450f-5f97-4359-c7f5" hidden="false">
+          <constraints>
+            <constraint id="3275-4e24-560a-d0bd" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
           <entryLinks>
             <entryLink name="&gt; Buy Bottle of Null" id="8909-026a-d559-ce61" hidden="false" import="true" targetId="da99-711e-d73a-b2a2" type="selectionEntry"/>
             <entryLink name="&gt; Lost Bottle of Null" id="2581-a241-416b-e240" hidden="false" import="true" targetId="0371-3322-4886-606c" type="selectionEntry"/>
@@ -51114,6 +51496,9 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="Construct Oil" id="fd0d-aa66-0869-56e3" hidden="false">
+          <constraints>
+            <constraint id="2efd-d1a0-e9e1-4886" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
           <entryLinks>
             <entryLink name="&gt; Buy Construct Oil" id="267a-f318-dde5-22b3" hidden="false" import="true" targetId="6787-1226-9312-baa5" type="selectionEntry"/>
             <entryLink name="&gt; Lost Construct Oil" id="78d8-dc56-1250-cec1" hidden="false" import="true" targetId="bf92-0a02-040e-43d8" type="selectionEntry"/>
@@ -51121,6 +51506,39 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="&gt; Sell Construct Oil" id="d5b6-7160-8b84-38ca" hidden="false" import="true" targetId="d0f7-b698-315b-414a" type="selectionEntry"/>
             <entryLink name="&gt; Used Construct Oil" id="d5e8-b391-50ab-b8dc" hidden="false" import="true" targetId="e6f8-57a6-19ab-cfc8" type="selectionEntry"/>
             <entryLink name="QTY Construct Oil" id="1848-2a43-611e-ed9b" hidden="false" import="true" targetId="1c70-7329-ab13-e1af" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Cordial of Clearsight" id="6a0c-221a-b556-6506" hidden="false">
+          <entryLinks>
+            <entryLink name="&gt; Buy Cordial of Clearsight" id="c914-e367-4c94-3e0c" hidden="false" import="true" targetId="997d-9743-b7e3-0034" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Cordial of Clearsight" id="27c9-4eea-d242-0af0" hidden="false" import="true" targetId="9bc1-b7ef-420a-6052" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Cordial of Clearsight" id="7a3c-ab16-875d-ae1b" hidden="false" import="true" targetId="b546-1900-d959-130d" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Cordial of Clearsight" id="08e6-ae98-7efa-db40" hidden="false" import="true" targetId="b4a5-e6eb-597e-a618" type="selectionEntry"/>
+            <entryLink name="&gt; Used Cordial of Clearsight" id="6b73-f391-cf73-ef72" hidden="false" import="true" targetId="064c-c06f-d233-46d0" type="selectionEntry"/>
+            <entryLink name="QTY Cordial of Clearsight" id="dc70-1b77-bf1e-8ccf" hidden="false" import="true" targetId="a347-223f-c1a3-1678" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Cordial of Empowerment" id="67ea-6cfd-7314-c961" hidden="false">
+          <entryLinks>
+            <entryLink name="&gt; Buy Cordial of Empowerment" id="7d79-1ed4-fdf0-0082" hidden="false" import="true" targetId="d442-4e4d-a9b7-4b4d" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Cordial of Empowerment" id="e332-0dd9-7f9f-9b02" hidden="false" import="true" targetId="3171-e822-044a-dddd" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Cordial of Empowerment" id="8bdd-2505-993e-339c" hidden="false" import="true" targetId="3679-1901-fd92-c9b7" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Cordial of Empowerment" id="e535-a9fa-3d75-2019" hidden="false" import="true" targetId="7469-d38b-7941-9e3b" type="selectionEntry"/>
+            <entryLink name="&gt; Used Cordial of Empowerment" id="848d-e016-d18d-49eb" hidden="false" import="true" targetId="64d3-f803-43ef-66cc" type="selectionEntry"/>
+            <entryLink name="QTY Cordial of Empowerment" id="ba86-f764-c814-a6cc" hidden="false" import="true" targetId="6c21-94a6-6f84-7dcf" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Elixir of the Chameleon" id="2104-7207-e635-85f0" hidden="false">
+          <constraints>
+            <constraint id="5815-3ed9-43b1-82f3" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Buy Elixir of the Chameleon" id="4d01-e76b-3e9e-183d" hidden="false" import="true" targetId="fd5c-339c-fb1f-3a31" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Elixir of the Chameleon" id="e155-2ac5-292a-5e6d" hidden="false" import="true" targetId="8296-f315-c0c5-9e6d" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Elixir of the Chameleon" id="84d3-397d-a2da-b9c8" hidden="false" import="true" targetId="eed2-7504-64f4-1556" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Elixir of the Chameleon" id="fe9c-553c-1686-106c" hidden="false" import="true" targetId="8d1b-e54f-7a9a-bf56" type="selectionEntry"/>
+            <entryLink name="&gt; Used Elixir of the Chameleon" id="e9df-5855-618b-3647" hidden="false" import="true" targetId="e4f0-1e51-a566-2211" type="selectionEntry"/>
+            <entryLink name="QTY Elixir of the Chameleon" id="3b63-17d9-7c93-e30b" hidden="false" import="true" targetId="f602-829e-2708-fe92" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
