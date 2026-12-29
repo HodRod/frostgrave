@@ -6380,6 +6380,11 @@ example, if they have no open item slot).</description>
       <infoLinks>
         <infoLink name="Zombie" id="c46a-b526-e255-50a5" hidden="false" targetId="c72a-426a-1d62-9c12" type="profile"/>
       </infoLinks>
+      <rules>
+        <rule name="Zombie" id="e766-4bc1-08d0-42dc" hidden="false">
+          <description>Undead</description>
+        </rule>
+      </rules>
     </selectionEntry>
     <selectionEntry name="Imp" id="da5b-1107-a0ec-8218" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
@@ -6503,11 +6508,6 @@ example, if they have no open item slot).</description>
           <conditions>
             <condition childId="6d6e-db56-9151-7d85" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
           </conditions>
-        </modifier>
-        <modifier field="2364-f26b-88ce-c406" type="decrement" value="1">
-          <repeats>
-            <repeat childId="6ef4-b403-0861-cac6" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
-          </repeats>
         </modifier>
         <modifier field="3c9c-cd2b-ce11-adaf" type="set" value="-">
           <conditions>
@@ -20623,7 +20623,15 @@ example, if they have no open item slot).</description>
         <entryLink name="Improve Spell Casting (10)" id="a2ac-927c-9fc3-b96f" collective="false" hidden="false" import="true" targetId="6ef4-b403-0861-cac6" type="selectionEntry"/>
       </entryLinks>
       <infoLinks>
-        <infoLink name="0&lt; Crumble" id="75e9-636c-a58d-4e0a" hidden="false" targetId="7445-d3f6-7043-313d" type="profile"/>
+        <infoLink name="0&lt; Crumble" id="75e9-636c-a58d-4e0a" hidden="false" targetId="7445-d3f6-7043-313d" type="profile">
+          <modifiers>
+            <modifier field="2364-f26b-88ce-c406" type="decrement" value="1">
+              <repeats>
+                <repeat childId="6ef4-b403-0861-cac6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+          </modifiers>
+        </infoLink>
       </infoLinks>
       <modifiers>
         <modifier field="minSelections" type="increment" value="1">
