@@ -10823,27 +10823,27 @@ example, if they have no open item slot).</description>
         </modifier>
         <modifier field="2948-8793-6e64-1838" type="set" value="+3">
           <conditions>
-            <condition childId="d735-853c-8950-8e73" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
+            <condition childId="d735-853c-8950-8e73" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
           </conditions>
         </modifier>
         <modifier field="2948-8793-6e64-1838" type="set" value="+4">
           <conditions>
-            <condition childId="d735-853c-8950-8e73" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="2"/>
+            <condition childId="d735-853c-8950-8e73" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="2"/>
           </conditions>
         </modifier>
         <modifier field="2948-8793-6e64-1838" type="set" value="+5">
           <conditions>
-            <condition childId="d735-853c-8950-8e73" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="3"/>
+            <condition childId="d735-853c-8950-8e73" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="3"/>
           </conditions>
         </modifier>
         <modifier field="2948-8793-6e64-1838" type="set" value="+6">
           <conditions>
-            <condition childId="d735-853c-8950-8e73" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="4"/>
+            <condition childId="d735-853c-8950-8e73" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="4"/>
           </conditions>
         </modifier>
         <modifier field="2948-8793-6e64-1838" type="set" value="+7">
           <conditions>
-            <condition childId="d735-853c-8950-8e73" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="5"/>
+            <condition childId="d735-853c-8950-8e73" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="5"/>
           </conditions>
         </modifier>
         <modifier field="5899-9b3e-1c57-5f6e" type="set" value="+1">
