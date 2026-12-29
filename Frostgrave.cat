@@ -6506,7 +6506,7 @@ example, if they have no open item slot).</description>
         </modifier>
         <modifier field="2364-f26b-88ce-c406" type="decrement" value="1">
           <repeats>
-            <repeat childId="6ef4-b403-0861-cac6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+            <repeat childId="6ef4-b403-0861-cac6" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
           </repeats>
         </modifier>
         <modifier field="3c9c-cd2b-ce11-adaf" type="set" value="-">
