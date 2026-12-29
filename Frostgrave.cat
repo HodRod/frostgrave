@@ -10848,82 +10848,82 @@ example, if they have no open item slot).</description>
         </modifier>
         <modifier field="5899-9b3e-1c57-5f6e" type="set" value="+1">
           <conditions>
-            <condition childId="2d5f-fd72-4b3c-5b86" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
+            <condition childId="2d5f-fd72-4b3c-5b86" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
           </conditions>
         </modifier>
         <modifier field="5899-9b3e-1c57-5f6e" type="set" value="+2">
           <conditions>
-            <condition childId="2d5f-fd72-4b3c-5b86" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="2"/>
+            <condition childId="2d5f-fd72-4b3c-5b86" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="2"/>
           </conditions>
         </modifier>
         <modifier field="5899-9b3e-1c57-5f6e" type="set" value="+3">
           <conditions>
-            <condition childId="2d5f-fd72-4b3c-5b86" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="3"/>
+            <condition childId="2d5f-fd72-4b3c-5b86" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="3"/>
           </conditions>
         </modifier>
         <modifier field="5899-9b3e-1c57-5f6e" type="set" value="+4">
           <conditions>
-            <condition childId="2d5f-fd72-4b3c-5b86" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="4"/>
+            <condition childId="2d5f-fd72-4b3c-5b86" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="4"/>
           </conditions>
         </modifier>
         <modifier field="5899-9b3e-1c57-5f6e" type="set" value="+5">
           <conditions>
-            <condition childId="2d5f-fd72-4b3c-5b86" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="5"/>
+            <condition childId="2d5f-fd72-4b3c-5b86" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="5"/>
           </conditions>
         </modifier>
         <modifier field="15cf-50f8-d6e6-e08e" type="set" value="+5">
           <conditions>
-            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
+            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
           </conditions>
         </modifier>
         <modifier field="15cf-50f8-d6e6-e08e" type="set" value="+6">
           <conditions>
-            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="2"/>
+            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="2"/>
           </conditions>
         </modifier>
         <modifier field="15cf-50f8-d6e6-e08e" type="set" value="+7">
           <conditions>
-            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="3"/>
+            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="3"/>
           </conditions>
         </modifier>
         <modifier field="15cf-50f8-d6e6-e08e" type="set" value="+8">
           <conditions>
-            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="4"/>
+            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="4"/>
           </conditions>
         </modifier>
         <modifier field="15cf-50f8-d6e6-e08e" type="set" value="+9">
           <conditions>
-            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="5"/>
+            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="5"/>
           </conditions>
         </modifier>
         <modifier field="15cf-50f8-d6e6-e08e" type="set" value="+10">
           <conditions>
-            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="6"/>
+            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="6"/>
           </conditions>
         </modifier>
         <modifier field="15cf-50f8-d6e6-e08e" type="set" value="+11">
           <conditions>
-            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="7"/>
+            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="7"/>
           </conditions>
         </modifier>
         <modifier field="15cf-50f8-d6e6-e08e" type="set" value="+12">
           <conditions>
-            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="8"/>
+            <condition childId="a139-f674-886a-bfe2" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="8"/>
           </conditions>
         </modifier>
         <modifier field="569f-afd4-0222-6a68" type="increment" value="1">
           <repeats>
-            <repeat childId="f09f-ce49-c47d-df2c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+            <repeat childId="f09f-ce49-c47d-df2c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
           </repeats>
         </modifier>
         <modifier field="95ee-3aae-8190-1dcf" type="append" value="(-0.5)">
           <conditions>
-            <condition childId="52a0-deb8-8fa7-d8ef" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
+            <condition childId="52a0-deb8-8fa7-d8ef" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
           </conditions>
         </modifier>
         <modifier field="95ee-3aae-8190-1dcf" type="append" value="(-1)">
           <conditions>
-            <condition childId="52a0-deb8-8fa7-d8ef" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="2"/>
+            <condition childId="52a0-deb8-8fa7-d8ef" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="equalTo" value="2"/>
           </conditions>
         </modifier>
         <modifier field="95ee-3aae-8190-1dcf" type="append" value="(-1)">
