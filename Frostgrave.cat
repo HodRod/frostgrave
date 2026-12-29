@@ -8342,35 +8342,6 @@ example, if they have no open item slot).</description>
         <characteristic name="Descr." typeId="3c9c-cd2b-ce11-adaf">The target must make an immediate Will Roll with a Target Number equal to the Casting Roll. If failed, the target immediately loses 3 Health and the spellcaster regains 3 Health. The spellcaster gains 3 Health, even if the target had less Health than that remaining. This may not take the spellcaster above their starting Health. This spell has no effect on undead or constructs. A spellcaster may target a member of their own warband – if they do, however, the target immediately (and permanently) leaves the warband and is treated as an uncontrolled creature for the rest of the game.</characteristic>
       </characteristics>
       <modifiers>
-        <modifier field="2364-f26b-88ce-c406" type="append" value="(+4)">
-          <conditionGroups>
-            <conditionGroup type="or">
-              <conditions>
-                <condition childId="c2ea-6b1e-ec1b-d267" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
-                <condition childId="59c2-d727-553a-4971" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
-                <condition childId="702f-2191-1dc9-833d" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
-                <condition childId="3a19-898e-4e2c-f86f" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
-                <condition childId="6d6e-db56-9151-7d85" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
-        </modifier>
-        <modifier field="2364-f26b-88ce-c406" type="append" value="(+2)">
-          <conditionGroups>
-            <conditionGroup type="or">
-              <conditions>
-                <condition childId="92ae-96e6-5aca-f1dc" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
-                <condition childId="d660-5c87-f7e3-e1a5" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
-                <condition childId="6a83-b84e-41c6-e258" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
-        </modifier>
-        <modifier field="2364-f26b-88ce-c406" type="append" value="(+6)">
-          <conditions>
-            <condition childId="e27d-8698-2ac2-fc8f" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
-          </conditions>
-        </modifier>
         <modifier field="3c9c-cd2b-ce11-adaf" type="set" value="-">
           <conditions>
             <condition childId="9d32-52f5-df27-a8b6" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="equalTo" value="1"/>
@@ -35663,6 +35634,35 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
               <repeats>
                 <repeat childId="6ef4-b403-0861-cac6" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="self" shared="true" value="1"/>
               </repeats>
+            </modifier>
+            <modifier field="2364-f26b-88ce-c406" type="append" value="(+2)">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="92ae-96e6-5aca-f1dc" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
+                    <condition childId="d660-5c87-f7e3-e1a5" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
+                    <condition childId="6a83-b84e-41c6-e258" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="2364-f26b-88ce-c406" type="append" value="(+4)">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="c2ea-6b1e-ec1b-d267" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
+                    <condition childId="59c2-d727-553a-4971" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
+                    <condition childId="702f-2191-1dc9-833d" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
+                    <condition childId="3a19-898e-4e2c-f86f" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
+                    <condition childId="6d6e-db56-9151-7d85" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="2364-f26b-88ce-c406" type="append" value="(+6)">
+              <conditions>
+                <condition childId="e27d-8698-2ac2-fc8f" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="primary-category" shared="true" type="equalTo" value="1"/>
+              </conditions>
             </modifier>
           </modifiers>
         </infoLink>
